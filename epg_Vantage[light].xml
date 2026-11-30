@@ -748,7 +748,7 @@
     <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/brandnew.png" />
     <previously-shown />
   </programme>
-  <programme start="20261129150000 +0000" stop="20261129170000 +0000" channel="vantage-music">
+  <programme start="20261129150000 +0000" stop="20261129160000 +0000" channel="vantage-music">
     <title>Alternative Classics</title>
     <sub-title lang="en">Episode #0010</sub-title>
     <desc>A collection of iconic alternative, indie, and grunge music videos.</desc>
@@ -756,7 +756,7 @@
     <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/alternativeclassics.png" />
     <new />
   </programme>
-  <programme start="20261129170000 +0000" stop="20261129180000 +0000" channel="vantage-music">
+  <programme start="20261129160000 +0000" stop="20261129180000 +0000" channel="vantage-music">
     <title>Alternative Planet</title>
     <sub-title lang="en">Episode #0026</sub-title>
     <desc>Two hours dedicated to new and old alternative music.</desc>
@@ -764,14 +764,15 @@
     <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/alt_planet.png" />
     <previously-shown />
   </programme>
-  <programme start="20261129180000 +0000" stop="20261129183000 +0000" channel="vantage-music">
+  <programme start="20261129180000 +0000" stop="20261129190000 +0000" channel="vantage-music">
     <title>music</title>
     <sub-title lang="en">Episode #0003</sub-title>
     <desc>Exploring "music" and their videos.</desc>
     <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/musictheshow.png" />
     <previously-shown />
   </programme>
-  <programme start="20261129180000 +0000" stop="20261129200000 +0000" channel="vantage-music">
+  <programme start="20261129190000 +0000" stop="20261129200000 +0000" channel="vantage-music">
     <title>Vantage Jamz</title>
     <sub-title lang="en">Episode #0029</sub-title>
     <desc>From classic hip-hop to the newest rap beats, Vantage Raps has you covered for an hour of rap &amp; hip-hop music.</desc>
@@ -784,6 +785,7 @@
     <sub-title lang="en">Episode #0010</sub-title>
     <desc>Get in the evening mood with relaxing soft love songs.</desc>
     <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vantageromance.png" />
     <new />
   </programme>
   <programme start="20261129210000 +0000" stop="20261129220000 +0000" channel="vantage-music">
@@ -799,6 +801,7 @@
     <sub-title lang="en">Spain</sub-title>
     <desc>Exploring the planet of music, here's a look at some music videos made in a specific country.</desc>
     <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/madein.png" />
     <new />
   </programme>
   <programme start="20261129230000 +0000" stop="20261130040000 +0000" channel="vantage-music">
@@ -939,16 +942,24 @@
     <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vantage_yearbook.png" />
     <new />
   </programme>
-  <programme start="20261201120000 +0000" stop="20261201230000 +0000" channel="vantage-music">
+  <programme start="20261201120000 +0000" stop="20261201210000 +0000" channel="vantage-music">
     <title>The Vantage Top 100 Music Videos</title>
     <desc>Celebrating one year of Vantage, we look back at the most interesting and unique videos thoughout history</desc>
     <category lang="en">Music</category>
     <new />
   </programme>
+  <programme start="20261201210000 +0000" stop="20261201230000 +0000" channel="vantage-music">
+    <title>Alternative Planet</title>
+    <sub-title lang="en">Episode #0027</sub-title>
+    <desc>Two hours dedicated to new and old alternative music.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/alt_planet.png" />
+    <new />
+  </programme>
   <programme start="20261201230000 +0000" stop="20261202040000 +0000" channel="vantage-music">
     <title>Partyzone Special</title>
-    <sub-title lang="en">Best Of</sub-title>
-    <desc>The party don't stop 'ti breakfast rolls in!</desc>
+    <sub-title lang="en">All-Nighter</sub-title>
+    <desc>Celebrating one year of Vantage, it's a non-stop dance festival until work starts.</desc>
     <category lang="en">Music</category>
     <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/partyzone.jpg" />
     <new />
@@ -1041,6 +1052,7 @@
     <sub-title lang="en">Episode #0010</sub-title>
     <desc>Get in the evening mood with relaxing soft love songs.</desc>
     <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vantageromance.png" />
     <previously-shown />
   </programme>
   <programme start="20261202210000 +0000" stop="20261202220000 +0000" channel="vantage-music">
@@ -1070,13 +1082,15 @@
     <sub-title lang="en">Episode #0004</sub-title>
     <desc>Exploring "music" and their videos.</desc>
     <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/musictheshow.png" />
     <new />
   </programme>
   <programme start="20261203020000 +0000" stop="20261203040000 +0000" channel="vantage-music">
-    <title>UK Top 20</title>
-    <desc>Check in with the latest in the charts from the UK, Compiled by our partners at top40-charts.com</desc>
+    <title>Retro Charts</title>
+    <sub-title lang="en">23rd November 2006</sub-title>
+    <desc>Take a blast though a specific week of chart history. Retro Charts plays the top 20 of a specific week &amp; year.</desc>
     <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/uktop20.jpg" />
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/retrocharts.png" />
     <previously-shown />
   </programme>
   <programme start="20261203040000 +0000" stop="20261203080000 +0000" channel="vantage-music">
@@ -1177,17 +1191,11 @@
     <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/rockzone.png" />
     <new />
   </programme>
-  <programme start="20261203230000 +0000" stop="20261204020000 +0000" channel="vantage-music">
+  <programme start="20261203230000 +0000" stop="20261204040000 +0000" channel="vantage-music">
     <title>Night Videos</title>
     <desc>Whether you can't sleep, doing the night shift, or even if you just want to keep yourself awake, Vantage has non-stop commercial free music all night long.</desc>
     <category lang="en">Music</category>
     <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/nightvideos.png" />
-  </programme>
-  <programme start="20261204020000 +0000" stop="20261204040000 +0000" channel="vantage-music">
-    <title>Australian Top 20</title>
-    <desc>The most played songs from the land down under.</desc>
-    <category lang="en">Music</category>
-    <previously-shown />
   </programme>
   <programme start="20261204040000 +0000" stop="20261204080000 +0000" channel="vantage-music">
     <title>Breakfast with Vantage Music</title>
@@ -1471,7 +1479,7 @@
     <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/brandnew.png" />
     <previously-shown />
   </programme>
-  <programme start="20261206150000 +0000" stop="20261206170000 +0000" channel="vantage-music">
+  <programme start="20261206150000 +0000" stop="20261206160000 +0000" channel="vantage-music">
     <title>Alternative Classics</title>
     <sub-title lang="en">Episode #0011</sub-title>
     <desc>A collection of iconic alternative, indie, and grunge music videos.</desc>
@@ -1479,7 +1487,7 @@
     <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/alternativeclassics.png" />
     <new />
   </programme>
-  <programme start="20261206170000 +0000" stop="20261206180000 +0000" channel="vantage-music">
+  <programme start="20261206160000 +0000" stop="20261206180000 +0000" channel="vantage-music">
     <title>Alternative Planet</title>
     <sub-title lang="en">Episode #0027</sub-title>
     <desc>Two hours dedicated to new and old alternative music.</desc>
@@ -1490,9 +1498,9 @@
   <programme start="20261206180000 +0000" stop="20261206190000 +0000" channel="vantage-music">
     <title>music</title>
     <sub-title lang="en">Episode #0004</sub-title>
-    <desc>Whether you can't sleep, doing the night shift, or even if you just want to keep yourself awake, Vantage has non-stop commercial free music all night long.</desc>
+    <desc>Exploring "music" and their videos.</desc>
     <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the90s.png" />
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/musictheshow.png" />
     <previously-shown />
   </programme>
   <programme start="20261206190000 +0000" stop="20261206200000 +0000" channel="vantage-music">
@@ -1508,6 +1516,7 @@
     <sub-title lang="en">Episode #0011</sub-title>
     <desc>Get in the evening mood with relaxing soft love songs.</desc>
     <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vantageromance.png" />
     <new />
   </programme>
   <programme start="20261206210000 +0000" stop="20261206220000 +0000" channel="vantage-music">
@@ -1523,19 +1532,14 @@
     <sub-title lang="en">Norway</sub-title>
     <desc>Exploring the planet of music, here's a look at some music videos made in a specific country.</desc>
     <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/madein.png" />
     <new />
   </programme>
-  <programme start="20261206230000 +0000" stop="20261207020000 +0000" channel="vantage-music">
+  <programme start="20261206230000 +0000" stop="20261207040000 +0000" channel="vantage-music">
     <title>Night Videos</title>
     <desc>Whether you can't sleep, doing the night shift, or just want to keep yourself awake, Vantage has non-stop commercial free music all night long.</desc>
     <category lang="en">Music</category>
     <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/nightvideos.png" />
-  </programme>
-  <programme start="20261207020000 +0000" stop="20261207040000 +0000" channel="vantage-music">
-    <title>New Zealand Top 20</title>
-    <desc>A rundown of the Top 20 chart hits from over 17,000km away.</desc>
-    <category lang="en">Music</category>
-    <previously-shown />
   </programme>
   <programme start="20261207040000 +0000" stop="20261207080000 +0000" channel="vantage-music">
     <title>Breakfast with Vantage Music</title>
@@ -1841,6 +1845,7 @@
     <sub-title lang="en">Episode #0012</sub-title>
     <desc>Get in the evening mood with relaxing soft love songs.</desc>
     <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vantageromance.png" />
     <previously-shown />
   </programme>
   <programme start="20261209210000 +0000" stop="20261209220000 +0000" channel="vantage-music">
@@ -1870,13 +1875,16 @@
     <sub-title lang="en">Episode #0005</sub-title>
     <desc>Exploring "music" and their videos.</desc>
     <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/musictheshow.png" />
     <new />
   </programme>
   <programme start="20261210020000 +0000" stop="20261210040000 +0000" channel="vantage-music">
-    <title>Night Videos</title>
+    <title>Retro Charts</title>
+    <sub-title lang="en">30th November 2007</sub-title>
     <desc>Whether you can't sleep, doing the night shift, or even if you just want to keep yourself awake, Vantage has non-stop commercial free music all night long.</desc>
     <category lang="en">Music</category>
     <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/nightvideos.png" />
+    <previously-shown />
   </programme>
   <programme start="20261210040000 +0000" stop="20261210080000 +0000" channel="vantage-music">
     <title>Breakfast with Vantage Music</title>
@@ -2264,7 +2272,7 @@
     <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/brandnew.png" />
     <previously-shown />
   </programme>
-  <programme start="20261213150000 +0000" stop="20261213170000 +0000" channel="vantage-music">
+  <programme start="20261213150000 +0000" stop="20261213160000 +0000" channel="vantage-music">
     <title>Alternative Classics</title>
     <sub-title lang="en">Episode #0010</sub-title>
     <desc>A collection of iconic alternative, indie, and grunge music videos.</desc>
@@ -2272,7 +2280,7 @@
     <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/alternativeclassics.png" />
     <new />
   </programme>
-  <programme start="20261213170000 +0000" stop="20261213180000 +0000" channel="vantage-music">
+  <programme start="20261213160000 +0000" stop="20261213180000 +0000" channel="vantage-music">
     <title>Alternative Planet</title>
     <sub-title lang="en">Episode #0026</sub-title>
     <desc>Two hours dedicated to new and old alternative music.</desc>
@@ -2280,14 +2288,15 @@
     <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/alt_planet.png" />
     <previously-shown />
   </programme>
-  <programme start="20261213180000 +0000" stop="20261213183000 +0000" channel="vantage-music">
+  <programme start="20261213180000 +0000" stop="20261213190000 +0000" channel="vantage-music">
     <title>music</title>
     <sub-title lang="en">Episode #0004</sub-title>
     <desc>Exploring "music" and their videos.</desc>
     <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/musictheshow.png" />
     <previously-shown />
   </programme>
-  <programme start="20261213180000 +0000" stop="20261213200000 +0000" channel="vantage-music">
+  <programme start="20261213190000 +0000" stop="20261213200000 +0000" channel="vantage-music">
     <title>Vantage Jamz</title>
     <sub-title lang="en">Episode #0031</sub-title>
     <desc>From classic hip-hop to the newest rap beats, Vantage Raps has you covered for an hour of rap &amp; hip-hop music.</desc>
@@ -2300,6 +2309,7 @@
     <sub-title lang="en">Episode #0010</sub-title>
     <desc>Get in the evening mood with relaxing soft love songs.</desc>
     <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vantageromance.png" />
     <new />
   </programme>
   <programme start="20261213210000 +0000" stop="20261213220000 +0000" channel="vantage-music">
@@ -2315,6 +2325,7 @@
     <sub-title lang="en">France</sub-title>
     <desc>Exploring the planet of music, here's a look at some music videos made in a specific country.</desc>
     <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/madein.png" />
     <new />
   </programme>
   <programme start="20261213230000 +0000" stop="20261214000000 +0000" channel="vantage-music">
@@ -3591,6 +3602,7 @@
     <title>Retro Mix</title>
     <desc>A mix of 70's, 80's &amp; 90's hits featuring the classics you remember and then some.</desc>
     <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/retromix.png" />
   </programme>
   <programme start="20261125180000 +0000" stop="20261125190000 +0000" channel="vantage-classic">
     <title>Vantage Yearbook</title>
@@ -3982,13 +3994,13 @@
     <category lang="en">Music</category>
     <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the90s.png" />
   </programme>
-  <programme start="20261129150000 +0000" stop="20261129180000 +0000" channel="vantage-classic">
+  <programme start="20261129150000 +0000" stop="20261129170000 +0000" channel="vantage-classic">
     <title>The 00's</title>
     <desc>A mix of the hits of 2000's along with some more lesser known artists.</desc>
     <category lang="en">Music</category>
     <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the00s.png" />
   </programme>
-  <programme start="20261129180000 +0000" stop="20261130170000 +0000" channel="vantage-classic">
+  <programme start="20261129170000 +0000" stop="20261129180000 +0000" channel="vantage-classic">
     <title>Vantage Yearbook</title>
     <sub-title lang="en">Year of 1990</sub-title>
     <desc>See the the most common faces in music from a specific year with some lesser known classics you might have forgotten.</desc>
@@ -3996,7 +4008,7 @@
     <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vantage_yearbook.png" />
     <previously-shown />
   </programme>
-  <programme start="20261129170000 +0000" stop="20261129190000 +0000" channel="vantage-classic">
+  <programme start="20261129180000 +0000" stop="20261129190000 +0000" channel="vantage-classic">
     <title>Vantage Yearbook</title>
     <sub-title lang="en">Year of 2000</sub-title>
     <desc>See the the most common faces in music from a specific year with some lesser known classics you might have forgotten.</desc>
@@ -4256,6 +4268,7 @@
     <title>Retro Mix</title>
     <desc>A mix of 70's, 80's &amp; 90's hits featuring the classics you remember and then some.</desc>
     <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/retromix.png" />
   </programme>
   <programme start="20261202180000 +0000" stop="20261202190000 +0000" channel="vantage-classic">
     <title>Vantage Yearbook</title>
@@ -4889,6 +4902,7 @@
     <title>Retro Mix</title>
     <desc>A mix of 70's, 80's &amp; 90's hits featuring the classics you remember and then some.</desc>
     <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/retromix.png" />
   </programme>
   <programme start="20261209180000 +0000" stop="20261209190000 +0000" channel="vantage-classic">
     <title>Vantage Yearbook</title>
