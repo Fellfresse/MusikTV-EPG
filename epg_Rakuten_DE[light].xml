@@ -36,54 +36,6 @@
     <display-name lang="de">Stingray Schlager</display-name>
     <icon src="https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork/0ccef8aa-d9ff-418a-8c9a-aad477561e72.png"></icon>
   </channel>
-  <programme start="20261201000001 +0100" stop="20261201070000 +0100" channel="that-s-70s">
-    <title lang="de">Jingle Bell Rock! Party Hits!</title>
-    <desc lang="de">A festive feast of upbeat Christmas hits to keep your party rocking all night long!</desc>
-  </programme>
-  <programme start="20261201070001 +0100" stop="20261201090000 +0100" channel="that-s-70s">
-    <title lang="de">Essential Xmas Anthems!</title>
-    <desc lang="de">All-time classics and cheesy favourites, these are your essential hits for the festive season!</desc>
-  </programme>
-  <programme start="20261201090001 +0100" stop="20261201110000 +0100" channel="that-s-70s">
-    <title lang="de">Turn Up the Xmas Hits!</title>
-    <desc lang="de">Turn up the volume! It's time to spread some holiday cheer with these huge Christmas hits!</desc>
-  </programme>
-  <programme start="20261201110001 +0100" stop="20261201130000 +0100" channel="that-s-70s">
-    <title lang="de">Santa's Singalong Songs!</title>
-    <desc lang="de">Non-stop sing-along hits to get you in the Christmas spirit!</desc>
-  </programme>
-  <programme start="20261201130001 +0100" stop="20261201140000 +0100" channel="that-s-70s">
-    <title lang="de">21st Century Xmas Hits!</title>
-    <desc lang="de">All the biggest Christmas chart hits, modern classics and cheesy pop from the 21st Century!</desc>
-  </programme>
-  <programme start="20261201140001 +0100" stop="20261201150000 +0100" channel="that-s-70s">
-    <title lang="de">Love Songs At Xmas!</title>
-    <desc lang="de">All the biggest hits and festive feels! Love is in the air this Christmas!</desc>
-  </programme>
-  <programme start="20261201150001 +0100" stop="20261201170000 +0100" channel="that-s-70s">
-    <title lang="de">Xmas Hits Through The Years!</title>
-    <desc lang="de">A sack full of the biggest Christmas chart hits from 1940 - 2019!</desc>
-  </programme>
-  <programme start="20261201170001 +0100" stop="20261201190000 +0100" channel="that-s-70s">
-    <title lang="de">Santa's Soundtrack!</title>
-    <desc lang="de">Joyful, nostalgic and full of festive magic! This is Santa's sleigh ride soundtrack!</desc>
-  </programme>
-  <programme start="20261201190001 +0100" stop="20261201200000 +0100" channel="that-s-70s">
-    <title lang="de">Xmas Hits: The Boys!</title>
-    <desc lang="de">Christmas crooners, rock legends and pop pinups! The boys have got your Christmas playlist covered!</desc>
-  </programme>
-  <programme start="20261201200001 +0100" stop="20261201210000 +0100" channel="that-s-70s">
-    <title lang="de">Xmas Hits: The Girls!</title>
-    <desc lang="de">Sleigh Queens, girl power and huge hits! The girls have got your Christmas playlist covered!</desc>
-  </programme>
-  <programme start="20261201210001 +0100" stop="20261201230000 +0100" channel="that-s-70s">
-    <title lang="de">Cheesy Xmas Tunes!</title>
-    <desc lang="de">The cheesiest Christmas hits known to man, woman and elf!</desc>
-  </programme>
-  <programme start="20261201230001 +0100" stop="20261202000000 +0100" channel="that-s-70s">
-    <title lang="de">100% Xmas Classics!</title>
-    <desc lang="de">Nothing but iconic Christmas hits that make the holidays magical!</desc>
-  </programme>
   <programme start="20261202000001 +0100" stop="20261202010000 +0100" channel="that-s-70s">
     <title lang="de">21st Century Xmas Hits!</title>
     <desc lang="de">All the biggest Christmas chart hits, modern classics and cheesy pop from the 21st Century!</desc>
@@ -200,49 +152,69 @@
     <title lang="de">Greatest Xmas Playlist!</title>
     <desc lang="de">The greatest anthems of all time! These are the songs that make Christmas magical!</desc>
   </programme>
-  <programme start="20261201000001 +0100" stop="20261201070000 +0100" channel="that-s-80s">
-    <title lang="de">Catchiest 80s Hits!</title>
-    <desc lang="de">Non-stop pure pop! These are the sing-along songs that will stick in your head all day!</desc>
+  <programme start="20261204010001 +0100" stop="20261204020000 +0100" channel="that-s-70s">
+    <title lang="de">Xmas Movie Hits!</title>
+    <desc lang="de">Grab the popcorn! It's time to play the best Christmas hits from your favourite festive films!</desc>
   </programme>
-  <programme start="20261201070001 +0100" stop="20261201090000 +0100" channel="that-s-80s">
-    <title lang="de">Forever 80s!</title>
-    <desc lang="de">Dance floor vibes to pop rock anthems, the 80s ruled! We are taking you back with these feel-good tunes.</desc>
+  <programme start="20261204020001 +0100" stop="20261204030000 +0100" channel="that-s-70s">
+    <title lang="de">Magical Xmas Hits!</title>
+    <desc lang="de">Timeless festive favourites to soundtrack your perfect Christmas!</desc>
   </programme>
-  <programme start="20261201090001 +0100" stop="20261201110000 +0100" channel="that-s-80s">
-    <title lang="de">Ultimate 80s Love Songs!</title>
-    <desc lang="de">A swoon-worthy collection of the biggest love songs that ruled the 80s</desc>
+  <programme start="20261204030001 +0100" stop="20261204050000 +0100" channel="that-s-70s">
+    <title lang="de">100% Xmas Classics!</title>
+    <desc lang="de">Nothing but iconic Christmas hits that make the holidays magical!</desc>
   </programme>
-  <programme start="20261201110001 +0100" stop="20261201130000 +0100" channel="that-s-80s">
-    <title lang="de">The Heat Is On! Hot 80s Hits!</title>
-    <desc lang="de">The hottest hits that will take you back to best pop decade ever!</desc>
+  <programme start="20261204050001 +0100" stop="20261204070000 +0100" channel="that-s-70s">
+    <title lang="de">Xmas Hits!</title>
+    <desc lang="de">Step into Christmas with this playlist packed full of nostalgia and feel-good festive hits!</desc>
   </programme>
-  <programme start="20261201130001 +0100" stop="20261201140000 +0100" channel="that-s-80s">
-    <title lang="de">Iconic 80s Voices!</title>
-    <desc lang="de">One note is all it takes! These are the instantly recognisable voices that defined the 80s &amp; beyond!</desc>
+  <programme start="20261204070001 +0100" stop="20261204090000 +0100" channel="that-s-70s">
+    <title lang="de">Biggest Xmas Songs Ever!</title>
+    <desc lang="de">The most iconic Christmas hits for your perfect festive playlist!</desc>
   </programme>
-  <programme start="20261201140001 +0100" stop="20261201150000 +0100" channel="that-s-80s">
-    <title lang="de">80s Movie Magic!</title>
-    <desc lang="de">The coolest 80s songs from the big screen!</desc>
+  <programme start="20261204090001 +0100" stop="20261204110000 +0100" channel="that-s-70s">
+    <title lang="de">All I Want for Xmas Is Hits!</title>
+    <desc lang="de">The soundtrack to your Christmas starts right here with these massive festive hits!</desc>
   </programme>
-  <programme start="20261201150001 +0100" stop="20261201170000 +0100" channel="that-s-80s">
-    <title lang="de">I Want My 80s Hits!</title>
-    <desc lang="de">All the big hits to take you back to the best decade in music</desc>
+  <programme start="20261204110001 +0100" stop="20261204120000 +0100" channel="that-s-70s">
+    <title lang="de">100% Xmas Classics!</title>
+    <desc lang="de">Nothing but iconic Christmas hits that make the holidays magical!</desc>
   </programme>
-  <programme start="20261201170001 +0100" stop="20261201190000 +0100" channel="that-s-80s">
-    <title lang="de">Cheesy 80s Tunes!</title>
-    <desc lang="de">The 80s was full of cheese and we loved it! Here are the biggest full fat anthems.</desc>
+  <programme start="20261204120001 +0100" stop="20261204130000 +0100" channel="that-s-70s">
+    <title lang="de">Rockin' Xmas Hits!</title>
+    <desc lang="de">It's time to rock around the Christmas tree with our selection of rockin' holiday hits!</desc>
   </programme>
-  <programme start="20261201190001 +0100" stop="20261201200000 +0100" channel="that-s-80s">
-    <title lang="de">Greatest 80s Covers!</title>
-    <desc lang="de">Same song new voice! Check out the hottest cover versions of the 80s!</desc>
+  <programme start="20261204130001 +0100" stop="20261204150000 +0100" channel="that-s-70s">
+    <title lang="de">Santa's Soundtrack!</title>
+    <desc lang="de">Joyful, nostalgic and full of festive magic! This is Santa's sleigh ride soundtrack!</desc>
   </programme>
-  <programme start="20261201200001 +0100" stop="20261201220000 +0100" channel="that-s-80s">
-    <title lang="de">80s Thrillers, No Filler!</title>
-    <desc lang="de">All thriller &amp; no filler! This playlist is wall-to-wall 80s anthems guaranteed!</desc>
+  <programme start="20261204150001 +0100" stop="20261204160000 +0100" channel="that-s-70s">
+    <title lang="de">Greatest Xmas Playlist!</title>
+    <desc lang="de">The greatest anthems of all time! These are the songs that make Christmas magical!</desc>
   </programme>
-  <programme start="20261201220001 +0100" stop="20261202000000 +0100" channel="that-s-80s">
-    <title lang="de">Ultimate 80s Mixtape!</title>
-    <desc lang="de">High-energy dance hits to power ballads, this mixtape has everything you need for an 80s party!</desc>
+  <programme start="20261204160001 +0100" stop="20261204170000 +0100" channel="that-s-70s">
+    <title lang="de">21st Century Xmas Hits!</title>
+    <desc lang="de">All the biggest Christmas chart hits, modern classics and cheesy pop from the 21st Century!</desc>
+  </programme>
+  <programme start="20261204170001 +0100" stop="20261204190000 +0100" channel="that-s-70s">
+    <title lang="de">Magical Xmas Hits!</title>
+    <desc lang="de">Timeless festive favourites to soundtrack your perfect Christmas!</desc>
+  </programme>
+  <programme start="20261204190001 +0100" stop="20261204200000 +0100" channel="that-s-70s">
+    <title lang="de">Biggest Xmas Songs Ever!</title>
+    <desc lang="de">The most iconic Christmas hits for your perfect festive playlist!</desc>
+  </programme>
+  <programme start="20261204200001 +0100" stop="20261204210000 +0100" channel="that-s-70s">
+    <title lang="de">Throwback Xmas Party!</title>
+    <desc lang="de">Rewind back in time for the ultimate throwback Christmas Party!</desc>
+  </programme>
+  <programme start="20261204210001 +0100" stop="20261204230000 +0100" channel="that-s-70s">
+    <title lang="de">Santa's Singalong Songs!</title>
+    <desc lang="de">Non-stop sing-along hits to get you in the Christmas spirit!</desc>
+  </programme>
+  <programme start="20261204230001 +0100" stop="20261205010000 +0100" channel="that-s-70s">
+    <title lang="de">Non-Stop Xmas Classics!</title>
+    <desc lang="de">A celebration of hits that have made Christmas magical for generations!</desc>
   </programme>
   <programme start="20261202000001 +0100" stop="20261202020000 +0100" channel="that-s-80s">
     <title lang="de">80s Pop Throwbacks!</title>
@@ -352,45 +324,57 @@
     <title lang="de">80s Pop Gems!</title>
     <desc lang="de">The most perfect pop songs that played on everyones stereo in the 80s</desc>
   </programme>
-  <programme start="20261201000001 +0100" stop="20261201070000 +0100" channel="that-s-rock">
-    <title lang="de">Mosh Pit Madness!</title>
-    <desc lang="de">Huge riffs &amp; high energy! Non-stop huge hits to get you moshing!</desc>
+  <programme start="20261204020001 +0100" stop="20261204040000 +0100" channel="that-s-80s">
+    <title lang="de">Gold! Big 80s Hits!</title>
+    <desc lang="de">Every single track in this playlist is guarenteed to bring you a rush of pure solid gold nostalgia!</desc>
   </programme>
-  <programme start="20261201070001 +0100" stop="20261201090000 +0100" channel="that-s-rock">
-    <title lang="de">We Will Rock You!</title>
-    <desc lang="de">The rock doesn't stop in this power playlist filled with all your fave hits!</desc>
+  <programme start="20261204040001 +0100" stop="20261204050000 +0100" channel="that-s-80s">
+    <title lang="de">Strike A Pose: 80s Fashion icons!</title>
+    <desc lang="de">The trendsetters that defined the decade! Unforgettable outfits, hair and music videos!</desc>
   </programme>
-  <programme start="20261201090001 +0100" stop="20261201110000 +0100" channel="that-s-rock">
-    <title lang="de">Ultimate Rock Workout!</title>
-    <desc lang="de">Hits and riffs perfect for a maximum high energy workout!</desc>
+  <programme start="20261204050001 +0100" stop="20261204070000 +0100" channel="that-s-80s">
+    <title lang="de">80s Pop Pin-Ups!</title>
+    <desc lang="de">Get ready for the pop prince and princesses that sole our hearts and minds in the 1980s</desc>
   </programme>
-  <programme start="20261201110001 +0100" stop="20261201130000 +0100" channel="that-s-rock">
-    <title lang="de">Big Fat Rock Hits!</title>
-    <desc lang="de">Big fat rock hits from 1970 - 2009</desc>
+  <programme start="20261204070001 +0100" stop="20261204090000 +0100" channel="that-s-80s">
+    <title lang="de">Feel Good 80s Hits!</title>
+    <desc lang="de">All the upbeat anthems of the decade to make you feel mighty real!</desc>
   </programme>
-  <programme start="20261201130001 +0100" stop="20261201150000 +0100" channel="that-s-rock">
-    <title lang="de">80s Rock Road Trip!</title>
-    <desc lang="de">Come on a journey through the 80s to celebrate the biggest feelgood rock hits ever!</desc>
+  <programme start="20261204090001 +0100" stop="20261204110000 +0100" channel="that-s-80s">
+    <title lang="de">Big 80s Beats!</title>
+    <desc lang="de">Huge 80s hits for pure feelgood nostalgia vibes!</desc>
   </programme>
-  <programme start="20261201150001 +0100" stop="20261201170000 +0100" channel="that-s-rock">
-    <title lang="de">Turn it Up! Rock Anthems!</title>
-    <desc lang="de">Rock hits that are just too hot to handle! Turn it up for maximum rock overdrive!</desc>
+  <programme start="20261204110001 +0100" stop="20261204130000 +0100" channel="that-s-80s">
+    <title lang="de">80s Heartthrob Hits!</title>
+    <desc lang="de">Crush worthy pop anthems from the hottest pin-ups of the 80s!</desc>
   </programme>
-  <programme start="20261201170001 +0100" stop="20261201180000 +0100" channel="that-s-rock">
-    <title lang="de">Leading Ladies Of Rock!</title>
-    <desc lang="de">Powerhouse vocals &amp; unforgettable style, these are the leading ladies of rock!</desc>
+  <programme start="20261204130001 +0100" stop="20261204150000 +0100" channel="that-s-80s">
+    <title lang="de">80s Essential Hits!</title>
+    <desc lang="de">The only 80s tracks you should have on your playlist! These are the big ones of the decade!</desc>
   </programme>
-  <programme start="20261201180001 +0100" stop="20261201200000 +0100" channel="that-s-rock">
-    <title lang="de">Highway To Hits!</title>
-    <desc lang="de">Turn It up for the biggest rock hits through the decades!</desc>
+  <programme start="20261204150001 +0100" stop="20261204170000 +0100" channel="that-s-80s">
+    <title lang="de">Huge 80s Hits All Day!</title>
+    <desc lang="de">Songs that owned the charts, the dance floors &amp; the decade! We are playing huge 80s hits all day!</desc>
   </programme>
-  <programme start="20261201200001 +0100" stop="20261201220000 +0100" channel="that-s-rock">
-    <title lang="de">Born To Be Wild! Rock Hits!</title>
-    <desc lang="de">Crank it up for these rock 'n' roll power anthems, packed with big choruses &amp; huge attitude!</desc>
+  <programme start="20261204170001 +0100" stop="20261204180000 +0100" channel="that-s-80s">
+    <title lang="de">Iconic 80s Vids!</title>
+    <desc lang="de">A must-see collection of the music videos that defined the decade!</desc>
   </programme>
-  <programme start="20261201220001 +0100" stop="20261202000000 +0100" channel="that-s-rock">
-    <title lang="de">Party Hard! Rock Anthems!</title>
-    <desc lang="de">It's time to party, so crank up our playlist packed with the biggest Rock floorfillers</desc>
+  <programme start="20261204180001 +0100" stop="20261204200000 +0100" channel="that-s-80s">
+    <title lang="de">Let's Dance: 80s Party Anthems!</title>
+    <desc lang="de">Put on your red shoes and dance to the songs that defined the golden age of dance music!</desc>
+  </programme>
+  <programme start="20261204200001 +0100" stop="20261204220000 +0100" channel="that-s-80s">
+    <title lang="de">80s Hottest Bands!</title>
+    <desc lang="de">From rock to pop, these are the bands that were on everyone's stereos in the 80s!</desc>
+  </programme>
+  <programme start="20261204220001 +0100" stop="20261205000000 +0100" channel="that-s-80s">
+    <title lang="de">Biggest 80s Party Ever!</title>
+    <desc lang="de">Lets party like itâ€™s the 80s with all the biggest hits from your favourite throwback artists.</desc>
+  </programme>
+  <programme start="20261205000001 +0100" stop="20261205020000 +0100" channel="that-s-80s">
+    <title lang="de">Supermassive 80s Pop Hits!</title>
+    <desc lang="de">This is the ultimate collection of 80s pop hits!</desc>
   </programme>
   <programme start="20261202000001 +0100" stop="20261202010000 +0100" channel="that-s-rock">
     <title lang="de">70s Rock Megastars!</title>
@@ -508,45 +492,61 @@
     <title lang="de">Anthems That Rock!</title>
     <desc lang="de">The greatest rock anthems of all time are coming your way right now in our huge hits playlist!</desc>
   </programme>
-  <programme start="20261201000001 +0100" stop="20261201070000 +0100" channel="that-s-90s00s">
-    <title lang="de">00s Flashback Party!</title>
-    <desc lang="de">Let's rewind back to the 00s for a playlist packed with club bangers!</desc>
+  <programme start="20261204020001 +0100" stop="20261204030000 +0100" channel="that-s-rock">
+    <title lang="de">Monster Rock Hits!</title>
+    <desc lang="de">Get ready for the biggest rock hits from the 70s &amp; 80s!</desc>
   </programme>
-  <programme start="20261201070001 +0100" stop="20261201090000 +0100" channel="that-s-90s00s">
-    <title lang="de">Back 2 The 90s!</title>
-    <desc lang="de">Let's take a trip back to the 90s &amp; play the decade's biggest hits!</desc>
+  <programme start="20261204030001 +0100" stop="20261204050000 +0100" channel="that-s-rock">
+    <title lang="de">80s Rock Legends!</title>
+    <desc lang="de">Non-stop rock royalty! Check out the biggest legends from the 80s!</desc>
   </programme>
-  <programme start="20261201090001 +0100" stop="20261201110000 +0100" channel="that-s-90s00s">
-    <title lang="de">00s Pop Princesses!</title>
-    <desc lang="de">Iconic voices &amp; unforgettable hits, these are the girls who ruled the 00s!</desc>
+  <programme start="20261204050001 +0100" stop="20261204070000 +0100" channel="that-s-rock">
+    <title lang="de">Best Rock Anthems Ever!</title>
+    <desc lang="de">All your fave rock 'n' roll anthems through the decdes in one power-packed playlist!</desc>
   </programme>
-  <programme start="20261201110001 +0100" stop="20261201130000 +0100" channel="that-s-90s00s">
-    <title lang="de">Truly, Madly, 90s!</title>
-    <desc lang="de">Non stop pop hits from the 90s to give you all the nostalgia feels!</desc>
+  <programme start="20261204070001 +0100" stop="20261204090000 +0100" channel="that-s-rock">
+    <title lang="de">Turn On, Tune In And Rock Out!</title>
+    <desc lang="de">Rock out to our playlist packed with everything from seventies stadium fillers to noughties Nu Metal.</desc>
   </programme>
-  <programme start="20261201130001 +0100" stop="20261201150000 +0100" channel="that-s-90s00s">
-    <title lang="de">Sound Of The 00s Hits!</title>
-    <desc lang="de">This is your 00s soundtrack packed with the hottest bands &amp; biggest voices of the decade!</desc>
+  <programme start="20261204090001 +0100" stop="20261204110000 +0100" channel="that-s-rock">
+    <title lang="de">Feelgood Rock Hits!</title>
+    <desc lang="de">Head banging, sing-along rock hits to make you feel good all day long!</desc>
   </programme>
-  <programme start="20261201150001 +0100" stop="20261201170000 +0100" channel="that-s-90s00s">
-    <title lang="de">Who Runs The World? Girls!</title>
-    <desc lang="de">These are the girls that ruled the world in the 90s and 00s!</desc>
+  <programme start="20261204110001 +0100" stop="20261204130000 +0100" channel="that-s-rock">
+    <title lang="de">Monsters Of Rock!</title>
+    <desc lang="de">Pure rock anthems through the decades. Turn it up loud for these legendary hits!</desc>
   </programme>
-  <programme start="20261201170001 +0100" stop="20261201180000 +0100" channel="that-s-90s00s">
-    <title lang="de">Blockbuster Movie Hits!</title>
-    <desc lang="de">All the biggest songs from your fave movies from 1999 - 2009</desc>
+  <programme start="20261204130001 +0100" stop="20261204150000 +0100" channel="that-s-rock">
+    <title lang="de">Born To Run: Rock Workout!</title>
+    <desc lang="de">Fuelled by energy &amp; huge riffs! This is your ultimate workout playlist!</desc>
   </programme>
-  <programme start="20261201180001 +0100" stop="20261201200000 +0100" channel="that-s-90s00s">
-    <title lang="de">Feel the Flava of the Old Skool!</title>
-    <desc lang="de">A huge collection of throwback R&amp;B Party vibes</desc>
+  <programme start="20261204150001 +0100" stop="20261204170000 +0100" channel="that-s-rock">
+    <title lang="de">Stadium Anthems!</title>
+    <desc lang="de">Lighters up for the biggest rock anthems that packed the stadiums across the globe!</desc>
   </programme>
-  <programme start="20261201200001 +0100" stop="20261201220000 +0100" channel="that-s-90s00s">
-    <title lang="de">Essential 90s Hits!</title>
-    <desc lang="de">Britpop hits to dancefloor fillers, these are all the essential sounds of the 90s!</desc>
+  <programme start="20261204170001 +0100" stop="20261204180000 +0100" channel="that-s-rock">
+    <title lang="de">70s Rock Anthems! </title>
+    <desc lang="de">Get ready to turn up the volume! These are the biggest hits that rocked the 70s!</desc>
   </programme>
-  <programme start="20261201220001 +0100" stop="20261202000000 +0100" channel="that-s-90s00s">
-    <title lang="de">Bringin' Sexy Back: R&amp;B Party!</title>
-    <desc lang="de">We are bringing the party straight to your living room! These are the hottest hits of the 90s &amp; 00s!</desc>
+  <programme start="20261204180001 +0100" stop="20261204200000 +0100" channel="that-s-rock">
+    <title lang="de">Let's Get Rocked!</title>
+    <desc lang="de">Get ready for huge rock hits from 1970 - 2009!</desc>
+  </programme>
+  <programme start="20261204200001 +0100" stop="20261204210000 +0100" channel="that-s-rock">
+    <title lang="de">Glory Days: 80s Rock Anthems!</title>
+    <desc lang="de">We are taking you back to the glory days of rock 'n' roll with these huge hits from the 80s!</desc>
+  </programme>
+  <programme start="20261204210001 +0100" stop="20261204230000 +0100" channel="that-s-rock">
+    <title lang="de">Party Rock Anthems!</title>
+    <desc lang="de">Join us for the biggest rock party on the planet!</desc>
+  </programme>
+  <programme start="20261204230001 +0100" stop="20261205000000 +0100" channel="that-s-rock">
+    <title lang="de">Power Hour!</title>
+    <desc lang="de">Power anthems &amp; power vocals! Crank it up to the max for non-stop huge hits!</desc>
+  </programme>
+  <programme start="20261205000001 +0100" stop="20261205020000 +0100" channel="that-s-rock">
+    <title lang="de">Kings &amp; Queens Of Rock!</title>
+    <desc lang="de">Join us for a VIP playlist from the kings &amp; queens of rock 'n' roll!</desc>
   </programme>
   <programme start="20261202000001 +0100" stop="20261202020000 +0100" channel="that-s-90s00s">
     <title lang="de">Big Fat 90s Hits!</title>
@@ -660,29 +660,57 @@
     <title lang="de">Boom Shake The Room!</title>
     <desc lang="de">Boom Shake the Room!Turn up the volume for the biggest party tracks from the 90s &amp; 00s</desc>
   </programme>
-  <programme start="20261130200001 +0100" stop="20261201010906 +0100" channel="deluxe-deutschpop">
-    <title lang="de">Megahelden</title>
-    <desc lang="de">Mega Laune mit den Megastars.</desc>
+  <programme start="20261204020001 +0100" stop="20261204040000 +0100" channel="that-s-90s00s">
+    <title lang="de">Biggest Girls Of The 90s!</title>
+    <desc lang="de">Girl Power is where it's at right now! This playlist is packed with the biggest females of the 90s!</desc>
   </programme>
-  <programme start="20261201010907 +0100" stop="20261201041625 +0100" channel="deluxe-deutschpop">
-    <title lang="de">Nachtexpress</title>
-    <desc lang="de">Kommt gut durch die Nacht mit euren Stars!</desc>
+  <programme start="20261204040001 +0100" stop="20261204060000 +0100" channel="that-s-90s00s">
+    <title lang="de">Iconic Hits Of The 00s!</title>
+    <desc lang="de">Rewind back to the 00s for the biggest, most iconic tracks of the decade</desc>
   </programme>
-  <programme start="20261201041626 +0100" stop="20261201062455 +0100" channel="deluxe-deutschpop">
-    <title lang="de">Nachtexpress</title>
-    <desc lang="de">Kommt gut durch die Nacht mit euren Stars!</desc>
+  <programme start="20261204060001 +0100" stop="20261204070000 +0100" channel="that-s-90s00s">
+    <title lang="de">90s Pop Boys!</title>
+    <desc lang="de">Let's hear it for the boys who ruled the 90s!</desc>
   </programme>
-  <programme start="20261201062456 +0100" stop="20261201103423 +0100" channel="deluxe-deutschpop">
-    <title lang="de">100% Hits</title>
-    <desc lang="de">Die größten Hits von Schlager bis Deutschpop!</desc>
+  <programme start="20261204070001 +0100" stop="20261204090000 +0100" channel="that-s-90s00s">
+    <title lang="de">We Love 90s Pop!</title>
+    <desc lang="de">Sing-along, feelgood pop anthems to transport you back to the 90s!</desc>
   </programme>
-  <programme start="20261201103424 +0100" stop="20261201144502 +0100" channel="deluxe-deutschpop">
-    <title lang="de">Schlagermix</title>
-    <desc lang="de">Schlager auf Schlager, der Mix zum Durchstarten!</desc>
+  <programme start="20261204090001 +0100" stop="20261204110000 +0100" channel="that-s-90s00s">
+    <title lang="de">Rhythm Of The 90s!</title>
+    <desc lang="de">High-energy dance hits are coming your way right now, so get ready for one huge 90s party!</desc>
   </programme>
-  <programme start="20261201144503 +0100" stop="20261201200000 +0100" channel="deluxe-deutschpop">
-    <title lang="de">Schlager Total</title>
-    <desc lang="de">Die geballte Ladung Schlagerhits.</desc>
+  <programme start="20261204110001 +0100" stop="20261204130000 +0100" channel="that-s-90s00s">
+    <title lang="de">Hung Up On 00s Hits!</title>
+    <desc lang="de">This is the ultimate 00s playlist! Packed with huge hits that defined the decade!</desc>
+  </programme>
+  <programme start="20261204130001 +0100" stop="20261204150000 +0100" channel="that-s-90s00s">
+    <title lang="de">Girls &amp; Boys Of The 90s!</title>
+    <desc lang="de">Iconic hits from the girls &amp; boys that ruled the 90s!</desc>
+  </programme>
+  <programme start="20261204150001 +0100" stop="20261204170000 +0100" channel="that-s-90s00s">
+    <title lang="de">Massive R&amp;B Hits!</title>
+    <desc lang="de">Lock in for a huge playlist packed with the biggest R&amp;B Hits from the 90s and 00s</desc>
+  </programme>
+  <programme start="20261204170001 +0100" stop="20261204180000 +0100" channel="that-s-90s00s">
+    <title lang="de">On Point: Style Icons!</title>
+    <desc lang="de">From Doc Martins to Cargo pants, these are all the iconic looks we were copying in the 90s and 00s</desc>
+  </programme>
+  <programme start="20261204180001 +0100" stop="20261204200000 +0100" channel="that-s-90s00s">
+    <title lang="de">Throwback Karaoke Party!</title>
+    <desc lang="de">Get ready to sing your heart out to the biggest Karaoke tunes from the 90s and 00s</desc>
+  </programme>
+  <programme start="20261204200001 +0100" stop="20261204220000 +0100" channel="that-s-90s00s">
+    <title lang="de">Essential 00s Hits!</title>
+    <desc lang="de">R&amp;B bangers to pop gems, these are all the essential sounds of the 00s!</desc>
+  </programme>
+  <programme start="20261204220001 +0100" stop="20261205000000 +0100" channel="that-s-90s00s">
+    <title lang="de">I Like To Move It! 90s Party!</title>
+    <desc lang="de">Turn up the energy &amp; dance to the greatest sounds of the 90s!</desc>
+  </programme>
+  <programme start="20261205000001 +0100" stop="20261205020000 +0100" channel="that-s-90s00s">
+    <title lang="de">90s A-List Hits!</title>
+    <desc lang="de">The biggest stars &amp; chart-topping hits that defined the 90s!</desc>
   </programme>
   <programme start="20261201200001 +0100" stop="20261202010906 +0100" channel="deluxe-deutschpop">
     <title lang="de">Megahelden</title>
@@ -695,78 +723,6 @@
   <programme start="20261202041626 +0100" stop="20261202062455 +0100" channel="deluxe-deutschpop">
     <title lang="de">Nachtexpress</title>
     <desc lang="de">Kommt gut durch die Nacht mit euren Stars!</desc>
-  </programme>
-  <programme start="20261201010000 +0100" stop="20261201015959 +0100" channel="vevo-pop-de">
-    <title lang="de">Vevo Pop</title>
-  </programme>
-  <programme start="20261201020000 +0100" stop="20261201025959 +0100" channel="vevo-pop-de">
-    <title lang="de">Vevo Pop</title>
-  </programme>
-  <programme start="20261201030000 +0100" stop="20261201035959 +0100" channel="vevo-pop-de">
-    <title lang="de">Vevo Pop</title>
-  </programme>
-  <programme start="20261201040000 +0100" stop="20261201045959 +0100" channel="vevo-pop-de">
-    <title lang="de">Vevo Pop</title>
-  </programme>
-  <programme start="20261201050000 +0100" stop="20261201055959 +0100" channel="vevo-pop-de">
-    <title lang="de">Vevo Pop</title>
-  </programme>
-  <programme start="20261201060000 +0100" stop="20261201065959 +0100" channel="vevo-pop-de">
-    <title lang="de">Vevo Pop</title>
-  </programme>
-  <programme start="20261201070000 +0100" stop="20261201075959 +0100" channel="vevo-pop-de">
-    <title lang="de">Vevo Pop</title>
-  </programme>
-  <programme start="20261201080000 +0100" stop="20261201085959 +0100" channel="vevo-pop-de">
-    <title lang="de">Vevo Pop</title>
-  </programme>
-  <programme start="20261201090000 +0100" stop="20261201095959 +0100" channel="vevo-pop-de">
-    <title lang="de">Vevo Pop</title>
-  </programme>
-  <programme start="20261201100000 +0100" stop="20261201105959 +0100" channel="vevo-pop-de">
-    <title lang="de">Vevo Pop</title>
-  </programme>
-  <programme start="20261201110000 +0100" stop="20261201115959 +0100" channel="vevo-pop-de">
-    <title lang="de">Vevo Pop</title>
-  </programme>
-  <programme start="20261201120000 +0100" stop="20261201125959 +0100" channel="vevo-pop-de">
-    <title lang="de">Vevo Pop</title>
-  </programme>
-  <programme start="20261201130000 +0100" stop="20261201135959 +0100" channel="vevo-pop-de">
-    <title lang="de">Vevo Pop</title>
-  </programme>
-  <programme start="20261201140000 +0100" stop="20261201145959 +0100" channel="vevo-pop-de">
-    <title lang="de">Vevo Pop</title>
-  </programme>
-  <programme start="20261201150000 +0100" stop="20261201155959 +0100" channel="vevo-pop-de">
-    <title lang="de">Vevo Pop</title>
-  </programme>
-  <programme start="20261201160000 +0100" stop="20261201165959 +0100" channel="vevo-pop-de">
-    <title lang="de">Vevo Pop</title>
-  </programme>
-  <programme start="20261201170000 +0100" stop="20261201175959 +0100" channel="vevo-pop-de">
-    <title lang="de">Vevo Pop</title>
-  </programme>
-  <programme start="20261201180000 +0100" stop="20261201185959 +0100" channel="vevo-pop-de">
-    <title lang="de">Vevo Pop</title>
-  </programme>
-  <programme start="20261201190000 +0100" stop="20261201195959 +0100" channel="vevo-pop-de">
-    <title lang="de">Vevo Pop</title>
-  </programme>
-  <programme start="20261201200000 +0100" stop="20261201205959 +0100" channel="vevo-pop-de">
-    <title lang="de">Vevo Pop</title>
-  </programme>
-  <programme start="20261201210000 +0100" stop="20261201215959 +0100" channel="vevo-pop-de">
-    <title lang="de">Vevo Pop</title>
-  </programme>
-  <programme start="20261201220000 +0100" stop="20261201225959 +0100" channel="vevo-pop-de">
-    <title lang="de">Vevo Pop</title>
-  </programme>
-  <programme start="20261201230000 +0100" stop="20261201235959 +0100" channel="vevo-pop-de">
-    <title lang="de">Vevo Pop</title>
-  </programme>
-  <programme start="20261202000000 +0100" stop="20261202005959 +0100" channel="vevo-pop-de">
-    <title lang="de">Vevo Pop</title>
   </programme>
   <programme start="20261202010000 +0100" stop="20261202015959 +0100" channel="vevo-pop-de">
     <title lang="de">Vevo Pop</title>
@@ -912,77 +868,77 @@
   <programme start="20261204000000 +0100" stop="20261204005959 +0100" channel="vevo-pop-de">
     <title lang="de">Vevo Pop</title>
   </programme>
-  <programme start="20261201010000 +0100" stop="20261201015959 +0100" channel="vevo-schlager-pop-de">
-    <title lang="de">Vevo Schlager Pop</title>
+  <programme start="20261204010000 +0100" stop="20261204015959 +0100" channel="vevo-pop-de">
+    <title lang="de">Vevo Pop</title>
   </programme>
-  <programme start="20261201020000 +0100" stop="20261201025959 +0100" channel="vevo-schlager-pop-de">
-    <title lang="de">Vevo Schlager Pop</title>
+  <programme start="20261204020000 +0100" stop="20261204025959 +0100" channel="vevo-pop-de">
+    <title lang="de">Vevo Pop</title>
   </programme>
-  <programme start="20261201030000 +0100" stop="20261201035959 +0100" channel="vevo-schlager-pop-de">
-    <title lang="de">Vevo Schlager Pop</title>
+  <programme start="20261204030000 +0100" stop="20261204035959 +0100" channel="vevo-pop-de">
+    <title lang="de">Vevo Pop</title>
   </programme>
-  <programme start="20261201040000 +0100" stop="20261201045959 +0100" channel="vevo-schlager-pop-de">
-    <title lang="de">Vevo Schlager Pop</title>
+  <programme start="20261204040000 +0100" stop="20261204045959 +0100" channel="vevo-pop-de">
+    <title lang="de">Vevo Pop</title>
   </programme>
-  <programme start="20261201050000 +0100" stop="20261201055959 +0100" channel="vevo-schlager-pop-de">
-    <title lang="de">Vevo Schlager Pop</title>
+  <programme start="20261204050000 +0100" stop="20261204055959 +0100" channel="vevo-pop-de">
+    <title lang="de">Vevo Pop</title>
   </programme>
-  <programme start="20261201060000 +0100" stop="20261201065959 +0100" channel="vevo-schlager-pop-de">
-    <title lang="de">Vevo Schlager Pop</title>
+  <programme start="20261204060000 +0100" stop="20261204065959 +0100" channel="vevo-pop-de">
+    <title lang="de">Vevo Pop</title>
   </programme>
-  <programme start="20261201070000 +0100" stop="20261201075959 +0100" channel="vevo-schlager-pop-de">
-    <title lang="de">Vevo Schlager Pop</title>
+  <programme start="20261204070000 +0100" stop="20261204075959 +0100" channel="vevo-pop-de">
+    <title lang="de">Vevo Pop</title>
   </programme>
-  <programme start="20261201080000 +0100" stop="20261201085959 +0100" channel="vevo-schlager-pop-de">
-    <title lang="de">Vevo Schlager Pop</title>
+  <programme start="20261204080000 +0100" stop="20261204085959 +0100" channel="vevo-pop-de">
+    <title lang="de">Vevo Pop</title>
   </programme>
-  <programme start="20261201090000 +0100" stop="20261201095959 +0100" channel="vevo-schlager-pop-de">
-    <title lang="de">Vevo Schlager Pop</title>
+  <programme start="20261204090000 +0100" stop="20261204095959 +0100" channel="vevo-pop-de">
+    <title lang="de">Vevo Pop</title>
   </programme>
-  <programme start="20261201100000 +0100" stop="20261201105959 +0100" channel="vevo-schlager-pop-de">
-    <title lang="de">Vevo Schlager Pop</title>
+  <programme start="20261204100000 +0100" stop="20261204105959 +0100" channel="vevo-pop-de">
+    <title lang="de">Vevo Pop</title>
   </programme>
-  <programme start="20261201110000 +0100" stop="20261201115959 +0100" channel="vevo-schlager-pop-de">
-    <title lang="de">Vevo Schlager Pop</title>
+  <programme start="20261204110000 +0100" stop="20261204115959 +0100" channel="vevo-pop-de">
+    <title lang="de">Vevo Pop</title>
   </programme>
-  <programme start="20261201120000 +0100" stop="20261201125959 +0100" channel="vevo-schlager-pop-de">
-    <title lang="de">Vevo Schlager Pop</title>
+  <programme start="20261204120000 +0100" stop="20261204125959 +0100" channel="vevo-pop-de">
+    <title lang="de">Vevo Pop</title>
   </programme>
-  <programme start="20261201130000 +0100" stop="20261201135959 +0100" channel="vevo-schlager-pop-de">
-    <title lang="de">Vevo Schlager Pop</title>
+  <programme start="20261204130000 +0100" stop="20261204135959 +0100" channel="vevo-pop-de">
+    <title lang="de">Vevo Pop</title>
   </programme>
-  <programme start="20261201140000 +0100" stop="20261201145959 +0100" channel="vevo-schlager-pop-de">
-    <title lang="de">Vevo Schlager Pop</title>
+  <programme start="20261204140000 +0100" stop="20261204145959 +0100" channel="vevo-pop-de">
+    <title lang="de">Vevo Pop</title>
   </programme>
-  <programme start="20261201150000 +0100" stop="20261201155959 +0100" channel="vevo-schlager-pop-de">
-    <title lang="de">Vevo Schlager Pop</title>
+  <programme start="20261204150000 +0100" stop="20261204155959 +0100" channel="vevo-pop-de">
+    <title lang="de">Vevo Pop</title>
   </programme>
-  <programme start="20261201160000 +0100" stop="20261201165959 +0100" channel="vevo-schlager-pop-de">
-    <title lang="de">Vevo Schlager Pop</title>
+  <programme start="20261204160000 +0100" stop="20261204165959 +0100" channel="vevo-pop-de">
+    <title lang="de">Vevo Pop</title>
   </programme>
-  <programme start="20261201170000 +0100" stop="20261201175959 +0100" channel="vevo-schlager-pop-de">
-    <title lang="de">Vevo Schlager Pop</title>
+  <programme start="20261204170000 +0100" stop="20261204175959 +0100" channel="vevo-pop-de">
+    <title lang="de">Vevo Pop</title>
   </programme>
-  <programme start="20261201180000 +0100" stop="20261201185959 +0100" channel="vevo-schlager-pop-de">
-    <title lang="de">Vevo Schlager Pop</title>
+  <programme start="20261204180000 +0100" stop="20261204185959 +0100" channel="vevo-pop-de">
+    <title lang="de">Vevo Pop</title>
   </programme>
-  <programme start="20261201190000 +0100" stop="20261201195959 +0100" channel="vevo-schlager-pop-de">
-    <title lang="de">Vevo Schlager Pop</title>
+  <programme start="20261204190000 +0100" stop="20261204195959 +0100" channel="vevo-pop-de">
+    <title lang="de">Vevo Pop</title>
   </programme>
-  <programme start="20261201200000 +0100" stop="20261201205959 +0100" channel="vevo-schlager-pop-de">
-    <title lang="de">Vevo Schlager Pop</title>
+  <programme start="20261204200000 +0100" stop="20261204205959 +0100" channel="vevo-pop-de">
+    <title lang="de">Vevo Pop</title>
   </programme>
-  <programme start="20261201210000 +0100" stop="20261201215959 +0100" channel="vevo-schlager-pop-de">
-    <title lang="de">Vevo Schlager Pop</title>
+  <programme start="20261204210000 +0100" stop="20261204215959 +0100" channel="vevo-pop-de">
+    <title lang="de">Vevo Pop</title>
   </programme>
-  <programme start="20261201220000 +0100" stop="20261201225959 +0100" channel="vevo-schlager-pop-de">
-    <title lang="de">Vevo Schlager Pop</title>
+  <programme start="20261204220000 +0100" stop="20261204225959 +0100" channel="vevo-pop-de">
+    <title lang="de">Vevo Pop</title>
   </programme>
-  <programme start="20261201230000 +0100" stop="20261201235959 +0100" channel="vevo-schlager-pop-de">
-    <title lang="de">Vevo Schlager Pop</title>
+  <programme start="20261204230000 +0100" stop="20261204235959 +0100" channel="vevo-pop-de">
+    <title lang="de">Vevo Pop</title>
   </programme>
-  <programme start="20261202000000 +0100" stop="20261202005959 +0100" channel="vevo-schlager-pop-de">
-    <title lang="de">Vevo Schlager Pop</title>
+  <programme start="20261205000000 +0100" stop="20261205005959 +0100" channel="vevo-pop-de">
+    <title lang="de">Vevo Pop</title>
   </programme>
   <programme start="20261202010000 +0100" stop="20261202015959 +0100" channel="vevo-schlager-pop-de">
     <title lang="de">Vevo Schlager Pop</title>
@@ -1128,53 +1084,77 @@
   <programme start="20261204000000 +0100" stop="20261204005959 +0100" channel="vevo-schlager-pop-de">
     <title lang="de">Vevo Schlager Pop</title>
   </programme>
-  <programme start="20261201000001 +0100" stop="20261201020000 +0100" channel="stingray-80s-90s-pop-de">
-    <title lang="de">Stingray 80's &amp; 90's German Pop</title>
-    <desc lang="de">Hier gibt's die größten Hits der 80er und 90er Jahre.</desc>
+  <programme start="20261204010000 +0100" stop="20261204015959 +0100" channel="vevo-schlager-pop-de">
+    <title lang="de">Vevo Schlager Pop</title>
   </programme>
-  <programme start="20261201020001 +0100" stop="20261201040000 +0100" channel="stingray-80s-90s-pop-de">
-    <title lang="de">Stingray 80's &amp; 90's German Pop</title>
-    <desc lang="de">Hier gibt's die größten Hits der 80er und 90er Jahre.</desc>
+  <programme start="20261204020000 +0100" stop="20261204025959 +0100" channel="vevo-schlager-pop-de">
+    <title lang="de">Vevo Schlager Pop</title>
   </programme>
-  <programme start="20261201040001 +0100" stop="20261201060000 +0100" channel="stingray-80s-90s-pop-de">
-    <title lang="de">Stingray 80's &amp; 90's German Pop</title>
-    <desc lang="de">Hier gibt's die größten Hits der 80er und 90er Jahre.</desc>
+  <programme start="20261204030000 +0100" stop="20261204035959 +0100" channel="vevo-schlager-pop-de">
+    <title lang="de">Vevo Schlager Pop</title>
   </programme>
-  <programme start="20261201060001 +0100" stop="20261201080000 +0100" channel="stingray-80s-90s-pop-de">
-    <title lang="de">Stingray 80's &amp; 90's German Pop</title>
-    <desc lang="de">Hier gibt's die größten Hits der 80er und 90er Jahre.</desc>
+  <programme start="20261204040000 +0100" stop="20261204045959 +0100" channel="vevo-schlager-pop-de">
+    <title lang="de">Vevo Schlager Pop</title>
   </programme>
-  <programme start="20261201080001 +0100" stop="20261201100000 +0100" channel="stingray-80s-90s-pop-de">
-    <title lang="de">Stingray 80's &amp; 90's German Pop</title>
-    <desc lang="de">Hier gibt's die größten Hits der 80er und 90er Jahre.</desc>
+  <programme start="20261204050000 +0100" stop="20261204055959 +0100" channel="vevo-schlager-pop-de">
+    <title lang="de">Vevo Schlager Pop</title>
   </programme>
-  <programme start="20261201100001 +0100" stop="20261201120000 +0100" channel="stingray-80s-90s-pop-de">
-    <title lang="de">Stingray 80's &amp; 90's German Pop</title>
-    <desc lang="de">Hier gibt's die größten Hits der 80er und 90er Jahre.</desc>
+  <programme start="20261204060000 +0100" stop="20261204065959 +0100" channel="vevo-schlager-pop-de">
+    <title lang="de">Vevo Schlager Pop</title>
   </programme>
-  <programme start="20261201120001 +0100" stop="20261201140000 +0100" channel="stingray-80s-90s-pop-de">
-    <title lang="de">Stingray 80's &amp; 90's German Pop</title>
-    <desc lang="de">Hier gibt's die größten Hits der 80er und 90er Jahre.</desc>
+  <programme start="20261204070000 +0100" stop="20261204075959 +0100" channel="vevo-schlager-pop-de">
+    <title lang="de">Vevo Schlager Pop</title>
   </programme>
-  <programme start="20261201140001 +0100" stop="20261201160000 +0100" channel="stingray-80s-90s-pop-de">
-    <title lang="de">Stingray 80's &amp; 90's German Pop</title>
-    <desc lang="de">Hier gibt's die größten Hits der 80er und 90er Jahre.</desc>
+  <programme start="20261204080000 +0100" stop="20261204085959 +0100" channel="vevo-schlager-pop-de">
+    <title lang="de">Vevo Schlager Pop</title>
   </programme>
-  <programme start="20261201160001 +0100" stop="20261201180000 +0100" channel="stingray-80s-90s-pop-de">
-    <title lang="de">Stingray 80's &amp; 90's German Pop</title>
-    <desc lang="de">Hier gibt's die größten Hits der 80er und 90er Jahre.</desc>
+  <programme start="20261204090000 +0100" stop="20261204095959 +0100" channel="vevo-schlager-pop-de">
+    <title lang="de">Vevo Schlager Pop</title>
   </programme>
-  <programme start="20261201180001 +0100" stop="20261201200000 +0100" channel="stingray-80s-90s-pop-de">
-    <title lang="de">Stingray 80's &amp; 90's German Pop</title>
-    <desc lang="de">Hier gibt's die größten Hits der 80er und 90er Jahre.</desc>
+  <programme start="20261204100000 +0100" stop="20261204105959 +0100" channel="vevo-schlager-pop-de">
+    <title lang="de">Vevo Schlager Pop</title>
   </programme>
-  <programme start="20261201200001 +0100" stop="20261201220000 +0100" channel="stingray-80s-90s-pop-de">
-    <title lang="de">Stingray 80's &amp; 90's German Pop</title>
-    <desc lang="de">Hier gibt's die größten Hits der 80er und 90er Jahre.</desc>
+  <programme start="20261204110000 +0100" stop="20261204115959 +0100" channel="vevo-schlager-pop-de">
+    <title lang="de">Vevo Schlager Pop</title>
   </programme>
-  <programme start="20261201220001 +0100" stop="20261202000000 +0100" channel="stingray-80s-90s-pop-de">
-    <title lang="de">Stingray 80's &amp; 90's German Pop</title>
-    <desc lang="de">Hier gibt's die größten Hits der 80er und 90er Jahre.</desc>
+  <programme start="20261204120000 +0100" stop="20261204125959 +0100" channel="vevo-schlager-pop-de">
+    <title lang="de">Vevo Schlager Pop</title>
+  </programme>
+  <programme start="20261204130000 +0100" stop="20261204135959 +0100" channel="vevo-schlager-pop-de">
+    <title lang="de">Vevo Schlager Pop</title>
+  </programme>
+  <programme start="20261204140000 +0100" stop="20261204145959 +0100" channel="vevo-schlager-pop-de">
+    <title lang="de">Vevo Schlager Pop</title>
+  </programme>
+  <programme start="20261204150000 +0100" stop="20261204155959 +0100" channel="vevo-schlager-pop-de">
+    <title lang="de">Vevo Schlager Pop</title>
+  </programme>
+  <programme start="20261204160000 +0100" stop="20261204165959 +0100" channel="vevo-schlager-pop-de">
+    <title lang="de">Vevo Schlager Pop</title>
+  </programme>
+  <programme start="20261204170000 +0100" stop="20261204175959 +0100" channel="vevo-schlager-pop-de">
+    <title lang="de">Vevo Schlager Pop</title>
+  </programme>
+  <programme start="20261204180000 +0100" stop="20261204185959 +0100" channel="vevo-schlager-pop-de">
+    <title lang="de">Vevo Schlager Pop</title>
+  </programme>
+  <programme start="20261204190000 +0100" stop="20261204195959 +0100" channel="vevo-schlager-pop-de">
+    <title lang="de">Vevo Schlager Pop</title>
+  </programme>
+  <programme start="20261204200000 +0100" stop="20261204205959 +0100" channel="vevo-schlager-pop-de">
+    <title lang="de">Vevo Schlager Pop</title>
+  </programme>
+  <programme start="20261204210000 +0100" stop="20261204215959 +0100" channel="vevo-schlager-pop-de">
+    <title lang="de">Vevo Schlager Pop</title>
+  </programme>
+  <programme start="20261204220000 +0100" stop="20261204225959 +0100" channel="vevo-schlager-pop-de">
+    <title lang="de">Vevo Schlager Pop</title>
+  </programme>
+  <programme start="20261204230000 +0100" stop="20261204235959 +0100" channel="vevo-schlager-pop-de">
+    <title lang="de">Vevo Schlager Pop</title>
+  </programme>
+  <programme start="20261205000000 +0100" stop="20261205005959 +0100" channel="vevo-schlager-pop-de">
+    <title lang="de">Vevo Schlager Pop</title>
   </programme>
   <programme start="20261202000001 +0100" stop="20261202020000 +0100" channel="stingray-80s-90s-pop-de">
     <title lang="de">Stingray 80's &amp; 90's German Pop</title>
@@ -1276,53 +1256,53 @@
     <title lang="de">Stingray 80's &amp; 90's German Pop</title>
     <desc lang="de">Hier gibt's die größten Hits der 80er und 90er Jahre.</desc>
   </programme>
-  <programme start="20261201000001 +0100" stop="20261201020000 +0100" channel="stingray-schlager-de">
-    <title lang="de">Stingray Schlager</title>
-    <desc lang="de">Die neuesten Schlager, die besten deutschen Hits in einer Playlist. Helene Fischer, Matthias Reim, Andrea Berg, Andreas Gabalier, Maite Kelly, alle sind dabei. Gemischt wird dieser Sound mit den größten Hits früherer Zeiten aus den 70er und 80er und 90er Jahren von Udo Jürgens, Claudia Jung, Roland Kaiser, Katja Ebstein, Marianne Rosenberg, Howard Carpendale, Nicole und allen Ihren Lieblingsstars.</desc>
+  <programme start="20261204020001 +0100" stop="20261204040000 +0100" channel="stingray-80s-90s-pop-de">
+    <title lang="de">Stingray 80's &amp; 90's German Pop</title>
+    <desc lang="de">Hier gibt's die größten Hits der 80er und 90er Jahre.</desc>
   </programme>
-  <programme start="20261201020001 +0100" stop="20261201040000 +0100" channel="stingray-schlager-de">
-    <title lang="de">Stingray Schlager</title>
-    <desc lang="de">Die neuesten Schlager, die besten deutschen Hits in einer Playlist. Helene Fischer, Matthias Reim, Andrea Berg, Andreas Gabalier, Maite Kelly, alle sind dabei. Gemischt wird dieser Sound mit den größten Hits früherer Zeiten aus den 70er und 80er und 90er Jahren von Udo Jürgens, Claudia Jung, Roland Kaiser, Katja Ebstein, Marianne Rosenberg, Howard Carpendale, Nicole und allen Ihren Lieblingsstars.</desc>
+  <programme start="20261204040001 +0100" stop="20261204060000 +0100" channel="stingray-80s-90s-pop-de">
+    <title lang="de">Stingray 80's &amp; 90's German Pop</title>
+    <desc lang="de">Hier gibt's die größten Hits der 80er und 90er Jahre.</desc>
   </programme>
-  <programme start="20261201040001 +0100" stop="20261201060000 +0100" channel="stingray-schlager-de">
-    <title lang="de">Stingray Schlager</title>
-    <desc lang="de">Die neuesten Schlager, die besten deutschen Hits in einer Playlist. Helene Fischer, Matthias Reim, Andrea Berg, Andreas Gabalier, Maite Kelly, alle sind dabei. Gemischt wird dieser Sound mit den größten Hits früherer Zeiten aus den 70er und 80er und 90er Jahren von Udo Jürgens, Claudia Jung, Roland Kaiser, Katja Ebstein, Marianne Rosenberg, Howard Carpendale, Nicole und allen Ihren Lieblingsstars.</desc>
+  <programme start="20261204060001 +0100" stop="20261204080000 +0100" channel="stingray-80s-90s-pop-de">
+    <title lang="de">Stingray 80's &amp; 90's German Pop</title>
+    <desc lang="de">Hier gibt's die größten Hits der 80er und 90er Jahre.</desc>
   </programme>
-  <programme start="20261201060001 +0100" stop="20261201080000 +0100" channel="stingray-schlager-de">
-    <title lang="de">Stingray Schlager</title>
-    <desc lang="de">Die neuesten Schlager, die besten deutschen Hits in einer Playlist. Helene Fischer, Matthias Reim, Andrea Berg, Andreas Gabalier, Maite Kelly, alle sind dabei. Gemischt wird dieser Sound mit den größten Hits früherer Zeiten aus den 70er und 80er und 90er Jahren von Udo Jürgens, Claudia Jung, Roland Kaiser, Katja Ebstein, Marianne Rosenberg, Howard Carpendale, Nicole und allen Ihren Lieblingsstars.</desc>
+  <programme start="20261204080001 +0100" stop="20261204100000 +0100" channel="stingray-80s-90s-pop-de">
+    <title lang="de">Stingray 80's &amp; 90's German Pop</title>
+    <desc lang="de">Hier gibt's die größten Hits der 80er und 90er Jahre.</desc>
   </programme>
-  <programme start="20261201080001 +0100" stop="20261201100000 +0100" channel="stingray-schlager-de">
-    <title lang="de">Stingray Schlager</title>
-    <desc lang="de">Die neuesten Schlager, die besten deutschen Hits in einer Playlist. Helene Fischer, Matthias Reim, Andrea Berg, Andreas Gabalier, Maite Kelly, alle sind dabei. Gemischt wird dieser Sound mit den größten Hits früherer Zeiten aus den 70er und 80er und 90er Jahren von Udo Jürgens, Claudia Jung, Roland Kaiser, Katja Ebstein, Marianne Rosenberg, Howard Carpendale, Nicole und allen Ihren Lieblingsstars.</desc>
+  <programme start="20261204100001 +0100" stop="20261204120000 +0100" channel="stingray-80s-90s-pop-de">
+    <title lang="de">Stingray 80's &amp; 90's German Pop</title>
+    <desc lang="de">Hier gibt's die größten Hits der 80er und 90er Jahre.</desc>
   </programme>
-  <programme start="20261201100001 +0100" stop="20261201120000 +0100" channel="stingray-schlager-de">
-    <title lang="de">Stingray Schlager</title>
-    <desc lang="de">Die neuesten Schlager, die besten deutschen Hits in einer Playlist. Helene Fischer, Matthias Reim, Andrea Berg, Andreas Gabalier, Maite Kelly, alle sind dabei. Gemischt wird dieser Sound mit den größten Hits früherer Zeiten aus den 70er und 80er und 90er Jahren von Udo Jürgens, Claudia Jung, Roland Kaiser, Katja Ebstein, Marianne Rosenberg, Howard Carpendale, Nicole und allen Ihren Lieblingsstars.</desc>
+  <programme start="20261204120001 +0100" stop="20261204140000 +0100" channel="stingray-80s-90s-pop-de">
+    <title lang="de">Stingray 80's &amp; 90's German Pop</title>
+    <desc lang="de">Hier gibt's die größten Hits der 80er und 90er Jahre.</desc>
   </programme>
-  <programme start="20261201120001 +0100" stop="20261201140000 +0100" channel="stingray-schlager-de">
-    <title lang="de">Stingray Schlager</title>
-    <desc lang="de">Die neuesten Schlager, die besten deutschen Hits in einer Playlist. Helene Fischer, Matthias Reim, Andrea Berg, Andreas Gabalier, Maite Kelly, alle sind dabei. Gemischt wird dieser Sound mit den größten Hits früherer Zeiten aus den 70er und 80er und 90er Jahren von Udo Jürgens, Claudia Jung, Roland Kaiser, Katja Ebstein, Marianne Rosenberg, Howard Carpendale, Nicole und allen Ihren Lieblingsstars.</desc>
+  <programme start="20261204140001 +0100" stop="20261204160000 +0100" channel="stingray-80s-90s-pop-de">
+    <title lang="de">Stingray 80's &amp; 90's German Pop</title>
+    <desc lang="de">Hier gibt's die größten Hits der 80er und 90er Jahre.</desc>
   </programme>
-  <programme start="20261201140001 +0100" stop="20261201160000 +0100" channel="stingray-schlager-de">
-    <title lang="de">Stingray Schlager</title>
-    <desc lang="de">Die neuesten Schlager, die besten deutschen Hits in einer Playlist. Helene Fischer, Matthias Reim, Andrea Berg, Andreas Gabalier, Maite Kelly, alle sind dabei. Gemischt wird dieser Sound mit den größten Hits früherer Zeiten aus den 70er und 80er und 90er Jahren von Udo Jürgens, Claudia Jung, Roland Kaiser, Katja Ebstein, Marianne Rosenberg, Howard Carpendale, Nicole und allen Ihren Lieblingsstars.</desc>
+  <programme start="20261204160001 +0100" stop="20261204180000 +0100" channel="stingray-80s-90s-pop-de">
+    <title lang="de">Stingray 80's &amp; 90's German Pop</title>
+    <desc lang="de">Hier gibt's die größten Hits der 80er und 90er Jahre.</desc>
   </programme>
-  <programme start="20261201160001 +0100" stop="20261201180000 +0100" channel="stingray-schlager-de">
-    <title lang="de">Stingray Schlager</title>
-    <desc lang="de">Die neuesten Schlager, die besten deutschen Hits in einer Playlist. Helene Fischer, Matthias Reim, Andrea Berg, Andreas Gabalier, Maite Kelly, alle sind dabei. Gemischt wird dieser Sound mit den größten Hits früherer Zeiten aus den 70er und 80er und 90er Jahren von Udo Jürgens, Claudia Jung, Roland Kaiser, Katja Ebstein, Marianne Rosenberg, Howard Carpendale, Nicole und allen Ihren Lieblingsstars.</desc>
+  <programme start="20261204180001 +0100" stop="20261204200000 +0100" channel="stingray-80s-90s-pop-de">
+    <title lang="de">Stingray 80's &amp; 90's German Pop</title>
+    <desc lang="de">Hier gibt's die größten Hits der 80er und 90er Jahre.</desc>
   </programme>
-  <programme start="20261201180001 +0100" stop="20261201200000 +0100" channel="stingray-schlager-de">
-    <title lang="de">Stingray Schlager</title>
-    <desc lang="de">Die neuesten Schlager, die besten deutschen Hits in einer Playlist. Helene Fischer, Matthias Reim, Andrea Berg, Andreas Gabalier, Maite Kelly, alle sind dabei. Gemischt wird dieser Sound mit den größten Hits früherer Zeiten aus den 70er und 80er und 90er Jahren von Udo Jürgens, Claudia Jung, Roland Kaiser, Katja Ebstein, Marianne Rosenberg, Howard Carpendale, Nicole und allen Ihren Lieblingsstars.</desc>
+  <programme start="20261204200001 +0100" stop="20261204220000 +0100" channel="stingray-80s-90s-pop-de">
+    <title lang="de">Stingray 80's &amp; 90's German Pop</title>
+    <desc lang="de">Hier gibt's die größten Hits der 80er und 90er Jahre.</desc>
   </programme>
-  <programme start="20261201200001 +0100" stop="20261201220000 +0100" channel="stingray-schlager-de">
-    <title lang="de">Stingray Schlager</title>
-    <desc lang="de">Die neuesten Schlager, die besten deutschen Hits in einer Playlist. Helene Fischer, Matthias Reim, Andrea Berg, Andreas Gabalier, Maite Kelly, alle sind dabei. Gemischt wird dieser Sound mit den größten Hits früherer Zeiten aus den 70er und 80er und 90er Jahren von Udo Jürgens, Claudia Jung, Roland Kaiser, Katja Ebstein, Marianne Rosenberg, Howard Carpendale, Nicole und allen Ihren Lieblingsstars.</desc>
+  <programme start="20261204220001 +0100" stop="20261205000000 +0100" channel="stingray-80s-90s-pop-de">
+    <title lang="de">Stingray 80's &amp; 90's German Pop</title>
+    <desc lang="de">Hier gibt's die größten Hits der 80er und 90er Jahre.</desc>
   </programme>
-  <programme start="20261201220001 +0100" stop="20261202000000 +0100" channel="stingray-schlager-de">
-    <title lang="de">Stingray Schlager</title>
-    <desc lang="de">Die neuesten Schlager, die besten deutschen Hits in einer Playlist. Helene Fischer, Matthias Reim, Andrea Berg, Andreas Gabalier, Maite Kelly, alle sind dabei. Gemischt wird dieser Sound mit den größten Hits früherer Zeiten aus den 70er und 80er und 90er Jahren von Udo Jürgens, Claudia Jung, Roland Kaiser, Katja Ebstein, Marianne Rosenberg, Howard Carpendale, Nicole und allen Ihren Lieblingsstars.</desc>
+  <programme start="20261205000001 +0100" stop="20261205020000 +0100" channel="stingray-80s-90s-pop-de">
+    <title lang="de">Stingray 80's &amp; 90's German Pop</title>
+    <desc lang="de">Hier gibt's die größten Hits der 80er und 90er Jahre.</desc>
   </programme>
   <programme start="20261202000001 +0100" stop="20261202020000 +0100" channel="stingray-schlager-de">
     <title lang="de">Stingray Schlager</title>
@@ -1421,6 +1401,54 @@
     <desc lang="de">Die neuesten Schlager, die besten deutschen Hits in einer Playlist. Helene Fischer, Matthias Reim, Andrea Berg, Andreas Gabalier, Maite Kelly, alle sind dabei. Gemischt wird dieser Sound mit den größten Hits früherer Zeiten aus den 70er und 80er und 90er Jahren von Udo Jürgens, Claudia Jung, Roland Kaiser, Katja Ebstein, Marianne Rosenberg, Howard Carpendale, Nicole und allen Ihren Lieblingsstars.</desc>
   </programme>
   <programme start="20261204000001 +0100" stop="20261204020000 +0100" channel="stingray-schlager-de">
+    <title lang="de">Stingray Schlager</title>
+    <desc lang="de">Die neuesten Schlager, die besten deutschen Hits in einer Playlist. Helene Fischer, Matthias Reim, Andrea Berg, Andreas Gabalier, Maite Kelly, alle sind dabei. Gemischt wird dieser Sound mit den größten Hits früherer Zeiten aus den 70er und 80er und 90er Jahren von Udo Jürgens, Claudia Jung, Roland Kaiser, Katja Ebstein, Marianne Rosenberg, Howard Carpendale, Nicole und allen Ihren Lieblingsstars.</desc>
+  </programme>
+  <programme start="20261204020001 +0100" stop="20261204040000 +0100" channel="stingray-schlager-de">
+    <title lang="de">Stingray Schlager</title>
+    <desc lang="de">Die neuesten Schlager, die besten deutschen Hits in einer Playlist. Helene Fischer, Matthias Reim, Andrea Berg, Andreas Gabalier, Maite Kelly, alle sind dabei. Gemischt wird dieser Sound mit den größten Hits früherer Zeiten aus den 70er und 80er und 90er Jahren von Udo Jürgens, Claudia Jung, Roland Kaiser, Katja Ebstein, Marianne Rosenberg, Howard Carpendale, Nicole und allen Ihren Lieblingsstars.</desc>
+  </programme>
+  <programme start="20261204040001 +0100" stop="20261204060000 +0100" channel="stingray-schlager-de">
+    <title lang="de">Stingray Schlager</title>
+    <desc lang="de">Die neuesten Schlager, die besten deutschen Hits in einer Playlist. Helene Fischer, Matthias Reim, Andrea Berg, Andreas Gabalier, Maite Kelly, alle sind dabei. Gemischt wird dieser Sound mit den größten Hits früherer Zeiten aus den 70er und 80er und 90er Jahren von Udo Jürgens, Claudia Jung, Roland Kaiser, Katja Ebstein, Marianne Rosenberg, Howard Carpendale, Nicole und allen Ihren Lieblingsstars.</desc>
+  </programme>
+  <programme start="20261204060001 +0100" stop="20261204080000 +0100" channel="stingray-schlager-de">
+    <title lang="de">Stingray Schlager</title>
+    <desc lang="de">Die neuesten Schlager, die besten deutschen Hits in einer Playlist. Helene Fischer, Matthias Reim, Andrea Berg, Andreas Gabalier, Maite Kelly, alle sind dabei. Gemischt wird dieser Sound mit den größten Hits früherer Zeiten aus den 70er und 80er und 90er Jahren von Udo Jürgens, Claudia Jung, Roland Kaiser, Katja Ebstein, Marianne Rosenberg, Howard Carpendale, Nicole und allen Ihren Lieblingsstars.</desc>
+  </programme>
+  <programme start="20261204080001 +0100" stop="20261204100000 +0100" channel="stingray-schlager-de">
+    <title lang="de">Stingray Schlager</title>
+    <desc lang="de">Die neuesten Schlager, die besten deutschen Hits in einer Playlist. Helene Fischer, Matthias Reim, Andrea Berg, Andreas Gabalier, Maite Kelly, alle sind dabei. Gemischt wird dieser Sound mit den größten Hits früherer Zeiten aus den 70er und 80er und 90er Jahren von Udo Jürgens, Claudia Jung, Roland Kaiser, Katja Ebstein, Marianne Rosenberg, Howard Carpendale, Nicole und allen Ihren Lieblingsstars.</desc>
+  </programme>
+  <programme start="20261204100001 +0100" stop="20261204120000 +0100" channel="stingray-schlager-de">
+    <title lang="de">Stingray Schlager</title>
+    <desc lang="de">Die neuesten Schlager, die besten deutschen Hits in einer Playlist. Helene Fischer, Matthias Reim, Andrea Berg, Andreas Gabalier, Maite Kelly, alle sind dabei. Gemischt wird dieser Sound mit den größten Hits früherer Zeiten aus den 70er und 80er und 90er Jahren von Udo Jürgens, Claudia Jung, Roland Kaiser, Katja Ebstein, Marianne Rosenberg, Howard Carpendale, Nicole und allen Ihren Lieblingsstars.</desc>
+  </programme>
+  <programme start="20261204120001 +0100" stop="20261204140000 +0100" channel="stingray-schlager-de">
+    <title lang="de">Stingray Schlager</title>
+    <desc lang="de">Die neuesten Schlager, die besten deutschen Hits in einer Playlist. Helene Fischer, Matthias Reim, Andrea Berg, Andreas Gabalier, Maite Kelly, alle sind dabei. Gemischt wird dieser Sound mit den größten Hits früherer Zeiten aus den 70er und 80er und 90er Jahren von Udo Jürgens, Claudia Jung, Roland Kaiser, Katja Ebstein, Marianne Rosenberg, Howard Carpendale, Nicole und allen Ihren Lieblingsstars.</desc>
+  </programme>
+  <programme start="20261204140001 +0100" stop="20261204160000 +0100" channel="stingray-schlager-de">
+    <title lang="de">Stingray Schlager</title>
+    <desc lang="de">Die neuesten Schlager, die besten deutschen Hits in einer Playlist. Helene Fischer, Matthias Reim, Andrea Berg, Andreas Gabalier, Maite Kelly, alle sind dabei. Gemischt wird dieser Sound mit den größten Hits früherer Zeiten aus den 70er und 80er und 90er Jahren von Udo Jürgens, Claudia Jung, Roland Kaiser, Katja Ebstein, Marianne Rosenberg, Howard Carpendale, Nicole und allen Ihren Lieblingsstars.</desc>
+  </programme>
+  <programme start="20261204160001 +0100" stop="20261204180000 +0100" channel="stingray-schlager-de">
+    <title lang="de">Stingray Schlager</title>
+    <desc lang="de">Die neuesten Schlager, die besten deutschen Hits in einer Playlist. Helene Fischer, Matthias Reim, Andrea Berg, Andreas Gabalier, Maite Kelly, alle sind dabei. Gemischt wird dieser Sound mit den größten Hits früherer Zeiten aus den 70er und 80er und 90er Jahren von Udo Jürgens, Claudia Jung, Roland Kaiser, Katja Ebstein, Marianne Rosenberg, Howard Carpendale, Nicole und allen Ihren Lieblingsstars.</desc>
+  </programme>
+  <programme start="20261204180001 +0100" stop="20261204200000 +0100" channel="stingray-schlager-de">
+    <title lang="de">Stingray Schlager</title>
+    <desc lang="de">Die neuesten Schlager, die besten deutschen Hits in einer Playlist. Helene Fischer, Matthias Reim, Andrea Berg, Andreas Gabalier, Maite Kelly, alle sind dabei. Gemischt wird dieser Sound mit den größten Hits früherer Zeiten aus den 70er und 80er und 90er Jahren von Udo Jürgens, Claudia Jung, Roland Kaiser, Katja Ebstein, Marianne Rosenberg, Howard Carpendale, Nicole und allen Ihren Lieblingsstars.</desc>
+  </programme>
+  <programme start="20261204200001 +0100" stop="20261204220000 +0100" channel="stingray-schlager-de">
+    <title lang="de">Stingray Schlager</title>
+    <desc lang="de">Die neuesten Schlager, die besten deutschen Hits in einer Playlist. Helene Fischer, Matthias Reim, Andrea Berg, Andreas Gabalier, Maite Kelly, alle sind dabei. Gemischt wird dieser Sound mit den größten Hits früherer Zeiten aus den 70er und 80er und 90er Jahren von Udo Jürgens, Claudia Jung, Roland Kaiser, Katja Ebstein, Marianne Rosenberg, Howard Carpendale, Nicole und allen Ihren Lieblingsstars.</desc>
+  </programme>
+  <programme start="20261204220001 +0100" stop="20261205000000 +0100" channel="stingray-schlager-de">
+    <title lang="de">Stingray Schlager</title>
+    <desc lang="de">Die neuesten Schlager, die besten deutschen Hits in einer Playlist. Helene Fischer, Matthias Reim, Andrea Berg, Andreas Gabalier, Maite Kelly, alle sind dabei. Gemischt wird dieser Sound mit den größten Hits früherer Zeiten aus den 70er und 80er und 90er Jahren von Udo Jürgens, Claudia Jung, Roland Kaiser, Katja Ebstein, Marianne Rosenberg, Howard Carpendale, Nicole und allen Ihren Lieblingsstars.</desc>
+  </programme>
+  <programme start="20261205000001 +0100" stop="20261205020000 +0100" channel="stingray-schlager-de">
     <title lang="de">Stingray Schlager</title>
     <desc lang="de">Die neuesten Schlager, die besten deutschen Hits in einer Playlist. Helene Fischer, Matthias Reim, Andrea Berg, Andreas Gabalier, Maite Kelly, alle sind dabei. Gemischt wird dieser Sound mit den größten Hits früherer Zeiten aus den 70er und 80er und 90er Jahren von Udo Jürgens, Claudia Jung, Roland Kaiser, Katja Ebstein, Marianne Rosenberg, Howard Carpendale, Nicole und allen Ihren Lieblingsstars.</desc>
   </programme>

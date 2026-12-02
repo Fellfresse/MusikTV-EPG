@@ -161,13 +161,6 @@
     <title>50 Songs</title>
     <desc>Le 50 canzoni piu' suonate da Radio DEEJAY</desc>
   </programme>
-  <programme start="20261203220000 +0300" stop="20261203230000 +0300" channel="deejay-tv">
-    <title>Deejay Good Times</title>
-    <desc>I videoclip originali degli anni 70, 80, 90 selected by Gianluca Costella</desc>
-  </programme>
-  <programme start="20261201050000 +0300" stop="20261201060000 +0300" channel="musicbox-classic">
-    <title>Timeless Hits</title>
-  </programme>
   <programme start="20261201060000 +0300" stop="20261201070000 +0300" channel="musicbox-classic">
     <title>Timeless Hits</title>
   </programme>
@@ -359,12 +352,6 @@
   </programme>
   <programme start="20261203210000 +0300" stop="20261203220000 +0300" channel="musicbox-classic">
     <title>Timeless Hits</title>
-  </programme>
-  <programme start="20261203220000 +0300" stop="20261203230000 +0300" channel="musicbox-classic">
-    <title>Timeless Hits</title>
-  </programme>
-  <programme start="20261201050000 +0300" stop="20261201060000 +0300" channel="musicbox-dance">
-    <title>Feel The Beat!</title>
   </programme>
   <programme start="20261201060000 +0300" stop="20261201070000 +0300" channel="musicbox-dance">
     <title>Feel The Beat!</title>
@@ -558,12 +545,6 @@
   <programme start="20261203210000 +0300" stop="20261203220000 +0300" channel="musicbox-dance">
     <title>Feel The Beat!</title>
   </programme>
-  <programme start="20261203220000 +0300" stop="20261203230000 +0300" channel="musicbox-dance">
-    <title>Feel The Beat!</title>
-  </programme>
-  <programme start="20261201050000 +0300" stop="20261201060000 +0300" channel="musicbox-hits">
-    <title>Hot New Music</title>
-  </programme>
   <programme start="20261201060000 +0300" stop="20261201070000 +0300" channel="musicbox-hits">
     <title>Hot New Music</title>
   </programme>
@@ -756,12 +737,6 @@
   <programme start="20261203210000 +0300" stop="20261203220000 +0300" channel="musicbox-hits">
     <title>Hot New Music</title>
   </programme>
-  <programme start="20261203220000 +0300" stop="20261203230000 +0300" channel="musicbox-hits">
-    <title>Hot New Music</title>
-  </programme>
-  <programme start="20261201050000 +0300" stop="20261201060000 +0300" channel="musicbox-sexy">
-    <title>Where Music Is Sexy</title>
-  </programme>
   <programme start="20261201060000 +0300" stop="20261201070000 +0300" channel="musicbox-sexy">
     <title>Where Music Is Sexy</title>
   </programme>
@@ -952,9 +927,6 @@
     <title>Where Music Is Sexy</title>
   </programme>
   <programme start="20261203210000 +0300" stop="20261203220000 +0300" channel="musicbox-sexy">
-    <title>Where Music Is Sexy</title>
-  </programme>
-  <programme start="20261203220000 +0300" stop="20261203230000 +0300" channel="musicbox-sexy">
     <title>Where Music Is Sexy</title>
   </programme>
   <programme start="20261201065900 +0300" stop="20261201095900 +0300" channel="retro-music-tv">
