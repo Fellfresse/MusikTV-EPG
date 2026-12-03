@@ -149,9 +149,6 @@
     <title>La musica di Radio Deejay</title>
     <desc>I videoclip piu' belli, 100% Radio Deejay</desc>
   </programme>
-  <programme start="20261203060000 +0300" stop="20261203070000 +0300" channel="musicbox-classic">
-    <title>Timeless Hits</title>
-  </programme>
   <programme start="20261203070000 +0300" stop="20261203080000 +0300" channel="musicbox-classic">
     <title>Timeless Hits</title>
   </programme>
@@ -340,9 +337,6 @@
   </programme>
   <programme start="20261205210000 +0300" stop="20261205220000 +0300" channel="musicbox-classic">
     <title>Timeless Hits</title>
-  </programme>
-  <programme start="20261203060000 +0300" stop="20261203070000 +0300" channel="musicbox-dance">
-    <title>Feel The Beat!</title>
   </programme>
   <programme start="20261203070000 +0300" stop="20261203080000 +0300" channel="musicbox-dance">
     <title>Feel The Beat!</title>
@@ -533,9 +527,6 @@
   <programme start="20261205210000 +0300" stop="20261205220000 +0300" channel="musicbox-dance">
     <title>Feel The Beat!</title>
   </programme>
-  <programme start="20261203060000 +0300" stop="20261203070000 +0300" channel="musicbox-hits">
-    <title>Hot New Music</title>
-  </programme>
   <programme start="20261203070000 +0300" stop="20261203080000 +0300" channel="musicbox-hits">
     <title>Hot New Music</title>
   </programme>
@@ -724,9 +715,6 @@
   </programme>
   <programme start="20261205210000 +0300" stop="20261205220000 +0300" channel="musicbox-hits">
     <title>Hot New Music</title>
-  </programme>
-  <programme start="20261203060000 +0300" stop="20261203070000 +0300" channel="musicbox-sexy">
-    <title>Where Music Is Sexy</title>
   </programme>
   <programme start="20261203070000 +0300" stop="20261203080000 +0300" channel="musicbox-sexy">
     <title>Where Music Is Sexy</title>
@@ -917,10 +905,6 @@
   <programme start="20261205210000 +0300" stop="20261205220000 +0300" channel="musicbox-sexy">
     <title>Where Music Is Sexy</title>
   </programme>
-  <programme start="20261203065900 +0300" stop="20261203095900 +0300" channel="retro-music-tv">
-    <title>Restart</title>
-    <desc>Hudební energie na celý den. Načerpejte energii na celý den z ranní retro snídaně</desc>
-  </programme>
   <programme start="20261203095900 +0300" stop="20261203110000 +0300" channel="retro-music-tv">
     <title>Retrománie</title>
     <desc>České, slovenské, sousední i z druhého konce světa. Prostě klipová mánie</desc>
@@ -1076,9 +1060,5 @@
   <programme start="20261205213000 +0300" stop="20261205215900 +0300" channel="retro-music-tv">
     <title>Reproduktor</title>
     <desc>Nad dopisy diváků… Hrajeme, jak vy pískáte</desc>
-  </programme>
-  <programme start="20261205215900 +0300" stop="20261206033000 +0300" channel="retro-music-tv">
-    <title>Retro party</title>
-    <desc>Buďte hvězdou parketu. Taneční hity vám vlijí novou krev do žil</desc>
   </programme>
 </tv>
