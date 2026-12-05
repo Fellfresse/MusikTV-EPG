@@ -9,68 +9,6 @@
   <channel id="Trace Caribbean">
     <display-name>Trace Caribbean.fr</display-name>
   </channel>
-  <programme start="20261203230000 +0000" stop="20261203235900 +0000" channel="Stingray iConcerts">
-    <title>Motörhead - Rock Im Park</title>
-  </programme>
-  <programme start="20261203235900 +0000" stop="20261204005800 +0000" channel="Stingray iConcerts">
-    <title>Paul McCartney: A Musicares Tribute</title>
-  </programme>
-  <programme start="20261204005800 +0000" stop="20261204013900 +0000" channel="Stingray iConcerts">
-    <title>Pet Shop Boys: Live at Roskilde 2009</title>
-  </programme>
-  <programme start="20261204013900 +0000" stop="20261204020000 +0000" channel="Stingray iConcerts">
-    <title>iConcerts Hits</title>
-    <episode-num system="xmltv_ns">20..</episode-num>
-  </programme>
-  <programme start="20261204020000 +0000" stop="20261204033300 +0000" channel="Stingray iConcerts">
-    <title>Alabama and Friends - Live at the Ryman</title>
-  </programme>
-  <programme start="20261204033300 +0000" stop="20261204044700 +0000" channel="Stingray iConcerts">
-    <title>The Killers - Live at Rock Am Ring</title>
-  </programme>
-  <programme start="20261204044700 +0000" stop="20261204051000 +0000" channel="Stingray iConcerts">
-    <title>The Black Keys - Live at Austin City Limits</title>
-  </programme>
-  <programme start="20261204051000 +0000" stop="20261204073000 +0000" channel="Stingray iConcerts">
-    <title>Eric Clapton and Steve Winwood : Live from Madison Square Garden</title>
-  </programme>
-  <programme start="20261204073000 +0000" stop="20261204092200 +0000" channel="Stingray iConcerts">
-    <title>Brainiac - Transmissions After Zero</title>
-  </programme>
-  <programme start="20261204092200 +0000" stop="20261204110600 +0000" channel="Stingray iConcerts">
-    <title>Gwen Stefani : This is What the Truth Feels Like Tour 2016</title>
-  </programme>
-  <programme start="20261204110600 +0000" stop="20261204124600 +0000" channel="Stingray iConcerts">
-    <title>Noel Gallagher - Live in London</title>
-  </programme>
-  <programme start="20261204124600 +0000" stop="20261204134200 +0000" channel="Stingray iConcerts">
-    <title>Interpol</title>
-  </programme>
-  <programme start="20261204134200 +0000" stop="20261204141600 +0000" channel="Stingray iConcerts">
-    <title>Charlie Puth : Live at Roundhouse London</title>
-  </programme>
-  <programme start="20261204141600 +0000" stop="20261204154400 +0000" channel="Stingray iConcerts">
-    <title>Jeff Beck - Rock and Roll Party Honoring Les Paul</title>
-  </programme>
-  <programme start="20261204154400 +0000" stop="20261204163800 +0000" channel="Stingray iConcerts">
-    <title>James Taylor - Austin City Limits</title>
-  </programme>
-  <programme start="20261204163800 +0000" stop="20261204172100 +0000" channel="Stingray iConcerts">
-    <title>AC/DC - Circus Krone</title>
-  </programme>
-  <programme start="20261204172100 +0000" stop="20261204191600 +0000" channel="Stingray iConcerts">
-    <title>The Moody Blues : Days of Future Passed Live</title>
-  </programme>
-  <programme start="20261204191600 +0000" stop="20261204201600 +0000" channel="Stingray iConcerts">
-    <title>Jerry Lee Lewis: Jerry Lee Lewis &amp; Friends</title>
-  </programme>
-  <programme start="20261204201600 +0000" stop="20261204225400 +0000" channel="Stingray iConcerts">
-    <title>Foo Fighters - Live in London</title>
-  </programme>
-  <programme start="20261204225400 +0000" stop="20261204230000 +0000" channel="Stingray iConcerts">
-    <title>iConcerts Hits</title>
-    <episode-num system="xmltv_ns">20..</episode-num>
-  </programme>
   <programme start="20261204230000 +0000" stop="20261205002200 +0000" channel="Stingray iConcerts">
     <title>Linkin Park - Live in New York</title>
   </programme>
@@ -79,7 +17,7 @@
   </programme>
   <programme start="20261205012800 +0000" stop="20261205020000 +0000" channel="Stingray iConcerts">
     <title>iConcerts Hits</title>
-    <episode-num system="xmltv_ns">20..</episode-num>
+    <episode-num system="xmltv_ns">25..</episode-num>
   </programme>
   <programme start="20261205020000 +0000" stop="20261205033300 +0000" channel="Stingray iConcerts">
     <title>Alabama and Friends - Live at the Ryman</title>
@@ -121,75 +59,71 @@
   <programme start="20261205215300 +0000" stop="20261205225400 +0000" channel="Stingray iConcerts">
     <title>The Strokes - Live at Landmark Music Festival</title>
   </programme>
-  <programme start="20261203230000 +0000" stop="20261204000000 +0000" channel="Trace Africa">
-    <title>Sounds of 225</title>
-    <episode-num system="xmltv_ns">2..</episode-num>
+  <programme start="20261205225400 +0000" stop="20261205230000 +0000" channel="Stingray iConcerts">
+    <title>iConcerts Hits</title>
+    <episode-num system="xmltv_ns">25..</episode-num>
   </programme>
-  <programme start="20261204000000 +0000" stop="20261204050000 +0000" channel="Trace Africa">
-    <title>La nuit c'est la nuit !</title>
-    <episode-num system="xmltv_ns">2..</episode-num>
+  <programme start="20261205230000 +0000" stop="20261206003700 +0000" channel="Stingray iConcerts">
+    <title>Lynyrd Skynyrd: Pronounced Leh-Nerd Skin-Nerd &amp; Second Helping Live</title>
   </programme>
-  <programme start="20261204050000 +0000" stop="20261204070000 +0000" channel="Trace Africa">
-    <title>Good morning</title>
-    <episode-num system="xmltv_ns">2..</episode-num>
+  <programme start="20261206003700 +0000" stop="20261206012900 +0000" channel="Stingray iConcerts">
+    <title>Foo Fighters: Austin City Limits</title>
   </programme>
-  <programme start="20261204070000 +0000" stop="20261204074500 +0000" channel="Trace Africa">
-    <title>Urban Hit 10 Africa</title>
-    <episode-num system="xmltv_ns">2..</episode-num>
+  <programme start="20261206012900 +0000" stop="20261206020000 +0000" channel="Stingray iConcerts">
+    <title>iConcerts Hits</title>
+    <episode-num system="xmltv_ns">25..</episode-num>
   </programme>
-  <programme start="20261204074500 +0000" stop="20261204080000 +0000" channel="Trace Africa">
-    <title>Hits non stop Africa</title>
-    <episode-num system="xmltv_ns">2..</episode-num>
+  <programme start="20261206020000 +0000" stop="20261206045300 +0000" channel="Stingray iConcerts">
+    <title>Bruce Springsteen, concert : London Calling - Live In Hyde Park</title>
+    <sub-title>Bruce Springsteen et son E Street Band</sub-title>
   </programme>
-  <programme start="20261204080000 +0000" stop="20261204090000 +0000" channel="Trace Africa">
-    <title>Retro</title>
+  <programme start="20261206045300 +0000" stop="20261206055300 +0000" channel="Stingray iConcerts">
+    <title>The Strokes - Live at Landmark Music Festival</title>
   </programme>
-  <programme start="20261204090000 +0000" stop="20261204110000 +0000" channel="Trace Africa">
-    <title>Hits non stop Africa</title>
-    <episode-num system="xmltv_ns">2..</episode-num>
+  <programme start="20261206055300 +0000" stop="20261206060300 +0000" channel="Stingray iConcerts">
+    <title>iConcerts Hits</title>
+    <episode-num system="xmltv_ns">25..</episode-num>
   </programme>
-  <programme start="20261204110000 +0000" stop="20261204140000 +0000" channel="Trace Africa">
-    <title>Ton good mood !</title>
-    <episode-num system="xmltv_ns">2..</episode-num>
+  <programme start="20261206060300 +0000" stop="20261206075900 +0000" channel="Stingray iConcerts">
+    <title>A-ha: MTV Unplugged - Summer Solstice</title>
   </programme>
-  <programme start="20261204140000 +0000" stop="20261204150000 +0000" channel="Trace Africa">
-    <title>Focus</title>
-    <episode-num system="xmltv_ns">20..</episode-num>
+  <programme start="20261206075900 +0000" stop="20261206090000 +0000" channel="Stingray iConcerts">
+    <title>Gregory Porter : Nice Jazz Festival 2012</title>
   </programme>
-  <programme start="20261204150000 +0000" stop="20261204154500 +0000" channel="Trace Africa">
-    <title>Urban Hit 10 Africa</title>
-    <episode-num system="xmltv_ns">2..</episode-num>
+  <programme start="20261206090000 +0000" stop="20261206103300 +0000" channel="Stingray iConcerts">
+    <title>Alabama and Friends - Live at the Ryman</title>
   </programme>
-  <programme start="20261204154500 +0000" stop="20261204160000 +0000" channel="Trace Africa">
-    <title>Hits non stop Africa</title>
-    <episode-num system="xmltv_ns">2..</episode-num>
+  <programme start="20261206103300 +0000" stop="20261206120700 +0000" channel="Stingray iConcerts">
+    <title>Pixies : Pixies Electric: Club Date live in Boston</title>
   </programme>
-  <programme start="20261204160000 +0000" stop="20261204170000 +0000" channel="Trace Africa">
-    <title>Hits &amp; Lyrics Africa</title>
+  <programme start="20261206120700 +0000" stop="20261206130000 +0000" channel="Stingray iConcerts">
+    <title>Beck - Austin City Limits</title>
   </programme>
-  <programme start="20261204170000 +0000" stop="20261204180000 +0000" channel="Trace Africa">
-    <title>Afro vibes</title>
-    <episode-num system="xmltv_ns">2..</episode-num>
+  <programme start="20261206130000 +0000" stop="20261206155300 +0000" channel="Stingray iConcerts">
+    <title>Bruce Springsteen, concert : London Calling - Live In Hyde Park</title>
+    <sub-title>Bruce Springsteen et son E Street Band</sub-title>
   </programme>
-  <programme start="20261204180000 +0000" stop="20261204194500 +0000" channel="Trace Africa">
-    <title>Hit 30 Africa</title>
-    <episode-num system="xmltv_ns">2..</episode-num>
+  <programme start="20261206155300 +0000" stop="20261206165300 +0000" channel="Stingray iConcerts">
+    <title>The Strokes - Live at Landmark Music Festival</title>
   </programme>
-  <programme start="20261204194500 +0000" stop="20261204200000 +0000" channel="Trace Africa">
-    <title>Hits non stop Africa</title>
-    <episode-num system="xmltv_ns">2..</episode-num>
+  <programme start="20261206165300 +0000" stop="20261206170200 +0000" channel="Stingray iConcerts">
+    <title>iConcerts Hits</title>
+    <episode-num system="xmltv_ns">25..</episode-num>
   </programme>
-  <programme start="20261204200000 +0000" stop="20261204210000 +0000" channel="Trace Africa">
-    <title>Trace Live</title>
-    <episode-num system="xmltv_ns">2..</episode-num>
+  <programme start="20261206170200 +0000" stop="20261206182800 +0000" channel="Stingray iConcerts">
+    <title>Linkin Park : Road to Revolution, Live at Milton Keynes</title>
   </programme>
-  <programme start="20261204210000 +0000" stop="20261204220000 +0000" channel="Trace Africa">
-    <title>On s'enjaille !</title>
-    <episode-num system="xmltv_ns">8..</episode-num>
+  <programme start="20261206182800 +0000" stop="20261206190700 +0000" channel="Stingray iConcerts">
+    <title>Bastille - Reading and Leeds Festival</title>
   </programme>
-  <programme start="20261204220000 +0000" stop="20261204230000 +0000" channel="Trace Africa">
-    <title>Trace Video Mix by VJ BDK</title>
-    <episode-num system="xmltv_ns">2..</episode-num>
+  <programme start="20261206190700 +0000" stop="20261206200300 +0000" channel="Stingray iConcerts">
+    <title>Panic! At the Disco - Rock Am Ring</title>
+  </programme>
+  <programme start="20261206200300 +0000" stop="20261206214800 +0000" channel="Stingray iConcerts">
+    <title>Ziggy Marley - Live at the Filmore</title>
+  </programme>
+  <programme start="20261206214800 +0000" stop="20261206224500 +0000" channel="Stingray iConcerts">
+    <title>Of Monsters and Men - Of Monsters and Men - Main Square Festival 2013</title>
   </programme>
   <programme start="20261204230000 +0000" stop="20261205010000 +0000" channel="Trace Africa">
     <title>100% Paiya</title>
@@ -213,6 +147,7 @@
   </programme>
   <programme start="20261205080000 +0000" stop="20261205090000 +0000" channel="Trace Africa">
     <title>Retro</title>
+    <episode-num system="xmltv_ns">2..</episode-num>
   </programme>
   <programme start="20261205090000 +0000" stop="20261205104500 +0000" channel="Trace Africa">
     <title>Hit 30 Africa</title>
@@ -262,71 +197,9 @@
     <title>Trace Video Mix by VJ BDK</title>
     <episode-num system="xmltv_ns">2..</episode-num>
   </programme>
-  <programme start="20261205220000 +0000" stop="20261205230000 +0000" channel="Trace Africa">
-    <title>On s'enjaille !</title>
-    <episode-num system="xmltv_ns">8..</episode-num>
-  </programme>
-  <programme start="20261205230000 +0000" stop="20261206000000 +0000" channel="Trace Africa">
-    <title>Sounds of 223</title>
-    <episode-num system="xmltv_ns">2..</episode-num>
-  </programme>
-  <programme start="20261206000000 +0000" stop="20261206010000 +0000" channel="Trace Africa">
-    <title>La nuit c'est la nuit !</title>
-    <episode-num system="xmltv_ns">2..</episode-num>
-  </programme>
-  <programme start="20261206010000 +0000" stop="20261206024500 +0000" channel="Trace Africa">
-    <title>Hit 30 Africa</title>
-    <episode-num system="xmltv_ns">2..</episode-num>
-  </programme>
-  <programme start="20261206024500 +0000" stop="20261206030000 +0000" channel="Trace Africa">
-    <title>Hits non stop Africa</title>
-    <episode-num system="xmltv_ns">2..</episode-num>
-  </programme>
-  <programme start="20261206030000 +0000" stop="20261206050000 +0000" channel="Trace Africa">
-    <title>La nuit c'est la nuit !</title>
-    <episode-num system="xmltv_ns">2..</episode-num>
-  </programme>
-  <programme start="20261206050000 +0000" stop="20261206070000 +0000" channel="Trace Africa">
-    <title>Good morning</title>
-    <episode-num system="xmltv_ns">2..</episode-num>
-  </programme>
-  <programme start="20261204000000 +0000" stop="20261204050000 +0000" channel="Trace Caribbean">
-    <title>Night session</title>
-    <episode-num system="xmltv_ns">0..</episode-num>
-  </programme>
-  <programme start="20261204050000 +0000" stop="20261204080000 +0000" channel="Trace Caribbean">
-    <title>Good Morning Trace</title>
-    <episode-num system="xmltv_ns">2..</episode-num>
-  </programme>
-  <programme start="20261204080000 +0000" stop="20261204084500 +0000" channel="Trace Caribbean">
-    <title>Hit 10</title>
-  </programme>
-  <programme start="20261204084500 +0000" stop="20261204180000 +0000" channel="Trace Caribbean">
-    <title>Caribbean Vibes</title>
-    <episode-num system="xmltv_ns">2..</episode-num>
-  </programme>
-  <programme start="20261204180000 +0000" stop="20261204184500 +0000" channel="Trace Caribbean">
-    <title>Hit 10</title>
-  </programme>
-  <programme start="20261204184500 +0000" stop="20261204190000 +0000" channel="Trace Caribbean">
-    <title>Caribbean Vibes</title>
-    <episode-num system="xmltv_ns">2..</episode-num>
-  </programme>
-  <programme start="20261204190000 +0000" stop="20261204210000 +0000" channel="Trace Caribbean">
-    <title>Caribbean Vibes</title>
-    <episode-num system="xmltv_ns">2..</episode-num>
-  </programme>
-  <programme start="20261204210000 +0000" stop="20261204220000 +0000" channel="Trace Caribbean">
-    <title>Global hits</title>
-    <episode-num system="xmltv_ns">2..</episode-num>
-  </programme>
-  <programme start="20261204220000 +0000" stop="20261205000000 +0000" channel="Trace Caribbean">
-    <title>Trace classic</title>
-    <episode-num system="xmltv_ns">2..</episode-num>
-  </programme>
   <programme start="20261205000000 +0000" stop="20261205050000 +0000" channel="Trace Caribbean">
     <title>Night session</title>
-    <episode-num system="xmltv_ns">0..</episode-num>
+    <episode-num system="xmltv_ns">2..</episode-num>
   </programme>
   <programme start="20261205050000 +0000" stop="20261205080000 +0000" channel="Trace Caribbean">
     <title>Good Morning Trace</title>
@@ -334,6 +207,7 @@
   </programme>
   <programme start="20261205080000 +0000" stop="20261205084500 +0000" channel="Trace Caribbean">
     <title>Hit 10</title>
+    <episode-num system="xmltv_ns">2..</episode-num>
   </programme>
   <programme start="20261205084500 +0000" stop="20261205090000 +0000" channel="Trace Caribbean">
     <title>Caribbean Vibes</title>
@@ -353,6 +227,7 @@
   </programme>
   <programme start="20261205180000 +0000" stop="20261205184500 +0000" channel="Trace Caribbean">
     <title>Hit 10</title>
+    <episode-num system="xmltv_ns">2..</episode-num>
   </programme>
   <programme start="20261205184500 +0000" stop="20261205190000 +0000" channel="Trace Caribbean">
     <title>Caribbean Vibes</title>
@@ -368,9 +243,45 @@
   </programme>
   <programme start="20261206000000 +0000" stop="20261206050000 +0000" channel="Trace Caribbean">
     <title>Night session</title>
-    <episode-num system="xmltv_ns">0..</episode-num>
+    <episode-num system="xmltv_ns">2..</episode-num>
   </programme>
   <programme start="20261206050000 +0000" stop="20261206080000 +0000" channel="Trace Caribbean">
+    <title>Good Morning Trace</title>
+    <episode-num system="xmltv_ns">2..</episode-num>
+  </programme>
+  <programme start="20261206080000 +0000" stop="20261206090000 +0000" channel="Trace Caribbean">
+    <title>Focus</title>
+    <episode-num system="xmltv_ns">2..</episode-num>
+  </programme>
+  <programme start="20261206090000 +0000" stop="20261206140000 +0000" channel="Trace Caribbean">
+    <title>Bon week-end Trace</title>
+    <episode-num system="xmltv_ns">2..</episode-num>
+  </programme>
+  <programme start="20261206140000 +0000" stop="20261206154500 +0000" channel="Trace Caribbean">
+    <title>Hit 30</title>
+    <episode-num system="xmltv_ns">10..</episode-num>
+  </programme>
+  <programme start="20261206154500 +0000" stop="20261206160000 +0000" channel="Trace Caribbean">
+    <title>Caribbean Vibes</title>
+    <episode-num system="xmltv_ns">2..</episode-num>
+  </programme>
+  <programme start="20261206160000 +0000" stop="20261206190000 +0000" channel="Trace Caribbean">
+    <title>Bon week-end Trace</title>
+    <episode-num system="xmltv_ns">2..</episode-num>
+  </programme>
+  <programme start="20261206190000 +0000" stop="20261206220000 +0000" channel="Trace Caribbean">
+    <title>Caribbean Vibes</title>
+    <episode-num system="xmltv_ns">2..</episode-num>
+  </programme>
+  <programme start="20261206220000 +0000" stop="20261207000000 +0000" channel="Trace Caribbean">
+    <title>Trace classic</title>
+    <episode-num system="xmltv_ns">2..</episode-num>
+  </programme>
+  <programme start="20261207000000 +0000" stop="20261207050000 +0000" channel="Trace Caribbean">
+    <title>Night session</title>
+    <episode-num system="xmltv_ns">2..</episode-num>
+  </programme>
+  <programme start="20261207050000 +0000" stop="20261207080000 +0000" channel="Trace Caribbean">
     <title>Good Morning Trace</title>
     <episode-num system="xmltv_ns">2..</episode-num>
   </programme>
