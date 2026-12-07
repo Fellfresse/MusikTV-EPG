@@ -33,31 +33,101 @@
     <display-name>Retro Music TV</display-name>
     <icon src="https://epg.iptvx.one/picons/retro-music-cz.png" />
   </channel>
-  <programme start="20261207000000 +0300" stop="20261207020000 +0300" channel="deejay-tv">
+  <programme start="20261207110000 +0300" stop="20261207120000 +0300" channel="deejay-tv">
+    <title>Playlist Radio Linetti</title>
+    <desc>Playlist Radio Linetti</desc>
+  </programme>
+  <programme start="20261207120000 +0300" stop="20261207140000 +0300" channel="deejay-tv">
+    <title>Deejay Chiama Italia</title>
+    <desc>Il morning show di Radio DEEJAY con Linus e Nicola Savino</desc>
+  </programme>
+  <programme start="20261207140000 +0300" stop="20261207150000 +0300" channel="deejay-tv">
+    <title>50 Songs</title>
+    <desc>Le 50 canzoni piu' suonate da Radio DEEJAY</desc>
+  </programme>
+  <programme start="20261207150000 +0300" stop="20261207160000 +0300" channel="deejay-tv">
+    <title>Deejay Time</title>
+    <desc>Deejay Time</desc>
+  </programme>
+  <programme start="20261207160000 +0300" stop="20261207180000 +0300" channel="deejay-tv">
+    <title>Summer Camp</title>
+    <desc>Il pomeriggio di Radio Deejay con Nikki, Federico Russo e Francesco Quarna</desc>
+  </programme>
+  <programme start="20261207180000 +0300" stop="20261207190000 +0300" channel="deejay-tv">
+    <title>Gazzology</title>
+    <desc>Con Gianluca Gazzoli</desc>
+  </programme>
+  <programme start="20261207190000 +0300" stop="20261207200000 +0300" channel="deejay-tv">
+    <title>Playlist Pinocchio</title>
+    <desc>Playlist Pinocchio</desc>
+  </programme>
+  <programme start="20261207200000 +0300" stop="20261207220000 +0300" channel="deejay-tv">
+    <title>50 Songs</title>
+    <desc>Le 50 canzoni piu' suonate da Radio DEEJAY</desc>
+  </programme>
+  <programme start="20261207220000 +0300" stop="20261207230000 +0300" channel="deejay-tv">
+    <title>Deejay Good Times</title>
+    <desc>I videoclip originali degli anni 70, 80, 90 selected by Gianluca Costella</desc>
+  </programme>
+  <programme start="20261207230000 +0300" stop="20261208000000 +0300" channel="deejay-tv">
+    <title>Say Waaad</title>
+    <desc>Say Waaad? Say Waaad? con Wad</desc>
+  </programme>
+  <programme start="20261208000000 +0300" stop="20261208020000 +0300" channel="deejay-tv">
+    <title>Deejay Chiama Italia Remix</title>
+    <desc>Il meglio del morning show di Radio DEEJAY con Linus e Nicola Savino (Replica)</desc>
+  </programme>
+  <programme start="20261208020000 +0300" stop="20261208110000 +0300" channel="deejay-tv">
     <title>La musica di Radio Deejay</title>
     <desc>I videoclip piu' belli, 100% Radio Deejay</desc>
   </programme>
-  <programme start="20261207020000 +0300" stop="20261207110000 +0300" channel="deejay-tv">
+  <programme start="20261208110000 +0300" stop="20261208120000 +0300" channel="deejay-tv">
+    <title>Playlist Radio Linetti</title>
+    <desc>Playlist Radio Linetti</desc>
+  </programme>
+  <programme start="20261208120000 +0300" stop="20261208140000 +0300" channel="deejay-tv">
+    <title>Deejay Chiama Italia</title>
+    <desc>Il morning show di Radio DEEJAY con Linus e Nicola Savino</desc>
+  </programme>
+  <programme start="20261208140000 +0300" stop="20261208150000 +0300" channel="deejay-tv">
+    <title>50 Songs</title>
+    <desc>Le 50 canzoni piu' suonate da Radio DEEJAY</desc>
+  </programme>
+  <programme start="20261208150000 +0300" stop="20261208160000 +0300" channel="deejay-tv">
+    <title>Deejay Time</title>
+    <desc>Deejay Time</desc>
+  </programme>
+  <programme start="20261208160000 +0300" stop="20261208180000 +0300" channel="deejay-tv">
+    <title>Summer Camp</title>
+    <desc>Il pomeriggio di Radio Deejay con Nikki, Federico Russo e Francesco Quarna</desc>
+  </programme>
+  <programme start="20261208180000 +0300" stop="20261208190000 +0300" channel="deejay-tv">
+    <title>Gazzology</title>
+    <desc>Con Gianluca Gazzoli</desc>
+  </programme>
+  <programme start="20261208190000 +0300" stop="20261208200000 +0300" channel="deejay-tv">
+    <title>Playlist Pinocchio</title>
+    <desc>Playlist Pinocchio</desc>
+  </programme>
+  <programme start="20261208200000 +0300" stop="20261208220000 +0300" channel="deejay-tv">
+    <title>50 Songs</title>
+    <desc>Le 50 canzoni piu' suonate da Radio DEEJAY</desc>
+  </programme>
+  <programme start="20261208220000 +0300" stop="20261208230000 +0300" channel="deejay-tv">
+    <title>Deejay Good Times</title>
+    <desc>I videoclip originali degli anni 70, 80, 90 selected by Gianluca Costella</desc>
+  </programme>
+  <programme start="20261208230000 +0300" stop="20261209000000 +0300" channel="deejay-tv">
+    <title>Say Waaad</title>
+    <desc>Say Waaad? Say Waaad? con Wad</desc>
+  </programme>
+  <programme start="20261209000000 +0300" stop="20261209020000 +0300" channel="deejay-tv">
+    <title>Deejay Chiama Italia Remix</title>
+    <desc>Il meglio del morning show di Radio DEEJAY con Linus e Nicola Savino (Replica)</desc>
+  </programme>
+  <programme start="20261209020000 +0300" stop="20261209110000 +0300" channel="deejay-tv">
     <title>La musica di Radio Deejay</title>
     <desc>I videoclip piu' belli, 100% Radio Deejay</desc>
-  </programme>
-  <programme start="20261207000000 +0300" stop="20261207010000 +0300" channel="musicbox-classic">
-    <title>Timeless Hits</title>
-  </programme>
-  <programme start="20261207010000 +0300" stop="20261207020000 +0300" channel="musicbox-classic">
-    <title>Timeless Hits</title>
-  </programme>
-  <programme start="20261207020000 +0300" stop="20261207030000 +0300" channel="musicbox-classic">
-    <title>All Night Long</title>
-  </programme>
-  <programme start="20261207030000 +0300" stop="20261207040000 +0300" channel="musicbox-classic">
-    <title>All Night Long</title>
-  </programme>
-  <programme start="20261207040000 +0300" stop="20261207050000 +0300" channel="musicbox-classic">
-    <title>All Night Long</title>
-  </programme>
-  <programme start="20261207050000 +0300" stop="20261207060000 +0300" channel="musicbox-classic">
-    <title>All Night Long</title>
   </programme>
   <programme start="20261207060000 +0300" stop="20261207070000 +0300" channel="musicbox-classic">
     <title>Timeless Hits</title>
@@ -68,11 +138,140 @@
   <programme start="20261207080000 +0300" stop="20261207090000 +0300" channel="musicbox-classic">
     <title>Good Morning, Sunshine</title>
   </programme>
-  <programme start="20261207000000 +0300" stop="20261207010000 +0300" channel="musicbox-dance">
-    <title>Feel The Beat!</title>
+  <programme start="20261207090000 +0300" stop="20261207100000 +0300" channel="musicbox-classic">
+    <title>Good Morning, Sunshine</title>
   </programme>
-  <programme start="20261207010000 +0300" stop="20261207060000 +0300" channel="musicbox-dance">
-    <title>Feel The Beat!</title>
+  <programme start="20261207100000 +0300" stop="20261207110000 +0300" channel="musicbox-classic">
+    <title>Good Morning, Sunshine</title>
+  </programme>
+  <programme start="20261207110000 +0300" stop="20261207120000 +0300" channel="musicbox-classic">
+    <title>Good Morning, Sunshine</title>
+  </programme>
+  <programme start="20261207120000 +0300" stop="20261207130000 +0300" channel="musicbox-classic">
+    <title>Merry Hitsmas</title>
+  </programme>
+  <programme start="20261207130000 +0300" stop="20261207140000 +0300" channel="musicbox-classic">
+    <title>Merry Hitsmas</title>
+  </programme>
+  <programme start="20261207140000 +0300" stop="20261207150000 +0300" channel="musicbox-classic">
+    <title>Merry Hitsmas</title>
+  </programme>
+  <programme start="20261207150000 +0300" stop="20261207160000 +0300" channel="musicbox-classic">
+    <title>Merry Hitsmas</title>
+  </programme>
+  <programme start="20261207160000 +0300" stop="20261207170000 +0300" channel="musicbox-classic">
+    <title>Merry Hitsmas</title>
+  </programme>
+  <programme start="20261207170000 +0300" stop="20261207180000 +0300" channel="musicbox-classic">
+    <title>Merry Hitsmas</title>
+  </programme>
+  <programme start="20261207180000 +0300" stop="20261207190000 +0300" channel="musicbox-classic">
+    <title>Merry Hitsmas</title>
+  </programme>
+  <programme start="20261207190000 +0300" stop="20261207200000 +0300" channel="musicbox-classic">
+    <title>Merry Hitsmas</title>
+  </programme>
+  <programme start="20261207200000 +0300" stop="20261207210000 +0300" channel="musicbox-classic">
+    <title>Merry Hitsmas</title>
+  </programme>
+  <programme start="20261207210000 +0300" stop="20261207220000 +0300" channel="musicbox-classic">
+    <title>Merry Hitsmas</title>
+  </programme>
+  <programme start="20261207220000 +0300" stop="20261207230000 +0300" channel="musicbox-classic">
+    <title>Merry Hitsmas</title>
+  </programme>
+  <programme start="20261207230000 +0300" stop="20261208000000 +0300" channel="musicbox-classic">
+    <title>Merry Hitsmas</title>
+  </programme>
+  <programme start="20261208000000 +0300" stop="20261208010000 +0300" channel="musicbox-classic">
+    <title>Merry Hitsmas</title>
+  </programme>
+  <programme start="20261208010000 +0300" stop="20261208020000 +0300" channel="musicbox-classic">
+    <title>Merry Hitsmas</title>
+  </programme>
+  <programme start="20261208020000 +0300" stop="20261208030000 +0300" channel="musicbox-classic">
+    <title>All Night Long</title>
+  </programme>
+  <programme start="20261208030000 +0300" stop="20261208040000 +0300" channel="musicbox-classic">
+    <title>All Night Long</title>
+  </programme>
+  <programme start="20261208040000 +0300" stop="20261208050000 +0300" channel="musicbox-classic">
+    <title>All Night Long</title>
+  </programme>
+  <programme start="20261208050000 +0300" stop="20261208060000 +0300" channel="musicbox-classic">
+    <title>All Night Long</title>
+  </programme>
+  <programme start="20261208060000 +0300" stop="20261208070000 +0300" channel="musicbox-classic">
+    <title>All Night Long</title>
+  </programme>
+  <programme start="20261208070000 +0300" stop="20261208080000 +0300" channel="musicbox-classic">
+    <title>All Night Long</title>
+  </programme>
+  <programme start="20261208080000 +0300" stop="20261208090000 +0300" channel="musicbox-classic">
+    <title>Good Morning, Sunshine</title>
+  </programme>
+  <programme start="20261208090000 +0300" stop="20261208100000 +0300" channel="musicbox-classic">
+    <title>Good Morning, Sunshine</title>
+  </programme>
+  <programme start="20261208100000 +0300" stop="20261208110000 +0300" channel="musicbox-classic">
+    <title>Good Morning, Sunshine</title>
+  </programme>
+  <programme start="20261208110000 +0300" stop="20261208120000 +0300" channel="musicbox-classic">
+    <title>Good Morning, Sunshine</title>
+  </programme>
+  <programme start="20261208120000 +0300" stop="20261208130000 +0300" channel="musicbox-classic">
+    <title>Merry Hitsmas</title>
+  </programme>
+  <programme start="20261208130000 +0300" stop="20261208140000 +0300" channel="musicbox-classic">
+    <title>Merry Hitsmas</title>
+  </programme>
+  <programme start="20261208140000 +0300" stop="20261208150000 +0300" channel="musicbox-classic">
+    <title>Merry Hitsmas</title>
+  </programme>
+  <programme start="20261208150000 +0300" stop="20261208160000 +0300" channel="musicbox-classic">
+    <title>Merry Hitsmas</title>
+  </programme>
+  <programme start="20261208160000 +0300" stop="20261208170000 +0300" channel="musicbox-classic">
+    <title>Merry Hitsmas</title>
+  </programme>
+  <programme start="20261208170000 +0300" stop="20261208180000 +0300" channel="musicbox-classic">
+    <title>Merry Hitsmas</title>
+  </programme>
+  <programme start="20261208180000 +0300" stop="20261208190000 +0300" channel="musicbox-classic">
+    <title>Merry Hitsmas</title>
+  </programme>
+  <programme start="20261208190000 +0300" stop="20261208200000 +0300" channel="musicbox-classic">
+    <title>Merry Hitsmas</title>
+  </programme>
+  <programme start="20261208200000 +0300" stop="20261208210000 +0300" channel="musicbox-classic">
+    <title>Merry Hitsmas</title>
+  </programme>
+  <programme start="20261208210000 +0300" stop="20261208220000 +0300" channel="musicbox-classic">
+    <title>Merry Hitsmas</title>
+  </programme>
+  <programme start="20261208220000 +0300" stop="20261208230000 +0300" channel="musicbox-classic">
+    <title>Merry Hitsmas</title>
+  </programme>
+  <programme start="20261208230000 +0300" stop="20261209000000 +0300" channel="musicbox-classic">
+    <title>Merry Hitsmas</title>
+  </programme>
+  <programme start="20261209000000 +0300" stop="20261209010000 +0300" channel="musicbox-classic">
+    <title>Merry Hitsmas</title>
+  </programme>
+  <programme start="20261209010000 +0300" stop="20261209020000 +0300" channel="musicbox-classic">
+    <title>Merry Hitsmas</title>
+  </programme>
+  <programme start="20261209020000 +0300" stop="20261209030000 +0300" channel="musicbox-classic">
+    <title>All Night Long</title>
+  </programme>
+  <programme start="20261209030000 +0300" stop="20261209040000 +0300" channel="musicbox-classic">
+    <title>All Night Long</title>
+  </programme>
+  <programme start="20261209040000 +0300" stop="20261209050000 +0300" channel="musicbox-classic">
+    <title>All Night Long</title>
+  </programme>
+  <programme start="20261209050000 +0300" stop="20261209060000 +0300" channel="musicbox-classic">
+    <title>All Night Long</title>
   </programme>
   <programme start="20261207060000 +0300" stop="20261207080000 +0300" channel="musicbox-dance">
     <title>Feel The Beat!</title>
@@ -83,23 +282,140 @@
   <programme start="20261207080000 +0300" stop="20261207090000 +0300" channel="musicbox-dance">
     <title>Morning Beats</title>
   </programme>
-  <programme start="20261207000000 +0300" stop="20261207010000 +0300" channel="musicbox-hits">
-    <title>Hot New Music</title>
+  <programme start="20261207090000 +0300" stop="20261207100000 +0300" channel="musicbox-dance">
+    <title>Morning Beats</title>
   </programme>
-  <programme start="20261207010000 +0300" stop="20261207020000 +0300" channel="musicbox-hits">
-    <title>Hot New Music</title>
+  <programme start="20261207100000 +0300" stop="20261207110000 +0300" channel="musicbox-dance">
+    <title>Morning Beats</title>
   </programme>
-  <programme start="20261207020000 +0300" stop="20261207030000 +0300" channel="musicbox-hits">
-    <title>Night Shift</title>
+  <programme start="20261207110000 +0300" stop="20261207120000 +0300" channel="musicbox-dance">
+    <title>Morning Beats</title>
   </programme>
-  <programme start="20261207030000 +0300" stop="20261207040000 +0300" channel="musicbox-hits">
-    <title>Night Shift</title>
+  <programme start="20261207120000 +0300" stop="20261207130000 +0300" channel="musicbox-dance">
+    <title>All Day Dance</title>
   </programme>
-  <programme start="20261207040000 +0300" stop="20261207050000 +0300" channel="musicbox-hits">
-    <title>Night Shift</title>
+  <programme start="20261207130000 +0300" stop="20261207140000 +0300" channel="musicbox-dance">
+    <title>All Day Dance</title>
   </programme>
-  <programme start="20261207050000 +0300" stop="20261207060000 +0300" channel="musicbox-hits">
-    <title>Night Shift</title>
+  <programme start="20261207140000 +0300" stop="20261207150000 +0300" channel="musicbox-dance">
+    <title>All Day Dance</title>
+  </programme>
+  <programme start="20261207150000 +0300" stop="20261207160000 +0300" channel="musicbox-dance">
+    <title>All Day Dance</title>
+  </programme>
+  <programme start="20261207160000 +0300" stop="20261207170000 +0300" channel="musicbox-dance">
+    <title>All Day Dance</title>
+  </programme>
+  <programme start="20261207170000 +0300" stop="20261207180000 +0300" channel="musicbox-dance">
+    <title>All Day Dance</title>
+  </programme>
+  <programme start="20261207180000 +0300" stop="20261207190000 +0300" channel="musicbox-dance">
+    <title>All Day Dance</title>
+  </programme>
+  <programme start="20261207190000 +0300" stop="20261207200000 +0300" channel="musicbox-dance">
+    <title>Top Dance Chart</title>
+  </programme>
+  <programme start="20261207200000 +0300" stop="20261207210000 +0300" channel="musicbox-dance">
+    <title>All Day Dance</title>
+  </programme>
+  <programme start="20261207210000 +0300" stop="20261207220000 +0300" channel="musicbox-dance">
+    <title>All Day Dance</title>
+  </programme>
+  <programme start="20261207220000 +0300" stop="20261207230000 +0300" channel="musicbox-dance">
+    <title>All Day Dance</title>
+  </programme>
+  <programme start="20261207230000 +0300" stop="20261208000000 +0300" channel="musicbox-dance">
+    <title>All Day Dance</title>
+  </programme>
+  <programme start="20261208000000 +0300" stop="20261208010000 +0300" channel="musicbox-dance">
+    <title>All Day Dance</title>
+  </programme>
+  <programme start="20261208010000 +0300" stop="20261208020000 +0300" channel="musicbox-dance">
+    <title>All Day Dance</title>
+  </programme>
+  <programme start="20261208020000 +0300" stop="20261208030000 +0300" channel="musicbox-dance">
+    <title>Night Club</title>
+  </programme>
+  <programme start="20261208030000 +0300" stop="20261208040000 +0300" channel="musicbox-dance">
+    <title>Night Club</title>
+  </programme>
+  <programme start="20261208040000 +0300" stop="20261208050000 +0300" channel="musicbox-dance">
+    <title>Night Club</title>
+  </programme>
+  <programme start="20261208050000 +0300" stop="20261208060000 +0300" channel="musicbox-dance">
+    <title>Night Club</title>
+  </programme>
+  <programme start="20261208060000 +0300" stop="20261208070000 +0300" channel="musicbox-dance">
+    <title>Night Club</title>
+  </programme>
+  <programme start="20261208070000 +0300" stop="20261208080000 +0300" channel="musicbox-dance">
+    <title>Night Club</title>
+  </programme>
+  <programme start="20261208080000 +0300" stop="20261208090000 +0300" channel="musicbox-dance">
+    <title>Morning Beats</title>
+  </programme>
+  <programme start="20261208090000 +0300" stop="20261208100000 +0300" channel="musicbox-dance">
+    <title>Morning Beats</title>
+  </programme>
+  <programme start="20261208100000 +0300" stop="20261208110000 +0300" channel="musicbox-dance">
+    <title>Morning Beats</title>
+  </programme>
+  <programme start="20261208110000 +0300" stop="20261208120000 +0300" channel="musicbox-dance">
+    <title>Morning Beats</title>
+  </programme>
+  <programme start="20261208120000 +0300" stop="20261208130000 +0300" channel="musicbox-dance">
+    <title>All Day Dance</title>
+  </programme>
+  <programme start="20261208130000 +0300" stop="20261208140000 +0300" channel="musicbox-dance">
+    <title>All Day Dance</title>
+  </programme>
+  <programme start="20261208140000 +0300" stop="20261208150000 +0300" channel="musicbox-dance">
+    <title>All Day Dance</title>
+  </programme>
+  <programme start="20261208150000 +0300" stop="20261208160000 +0300" channel="musicbox-dance">
+    <title>All Day Dance</title>
+  </programme>
+  <programme start="20261208160000 +0300" stop="20261208170000 +0300" channel="musicbox-dance">
+    <title>All Day Dance</title>
+  </programme>
+  <programme start="20261208170000 +0300" stop="20261208180000 +0300" channel="musicbox-dance">
+    <title>All Day Dance</title>
+  </programme>
+  <programme start="20261208180000 +0300" stop="20261208190000 +0300" channel="musicbox-dance">
+    <title>All Day Dance</title>
+  </programme>
+  <programme start="20261208190000 +0300" stop="20261208200000 +0300" channel="musicbox-dance">
+    <title>All Day Dance</title>
+  </programme>
+  <programme start="20261208200000 +0300" stop="20261208210000 +0300" channel="musicbox-dance">
+    <title>All Day Dance</title>
+  </programme>
+  <programme start="20261208210000 +0300" stop="20261208220000 +0300" channel="musicbox-dance">
+    <title>All Day Dance</title>
+  </programme>
+  <programme start="20261208220000 +0300" stop="20261208230000 +0300" channel="musicbox-dance">
+    <title>All Day Dance</title>
+  </programme>
+  <programme start="20261208230000 +0300" stop="20261209000000 +0300" channel="musicbox-dance">
+    <title>All Day Dance</title>
+  </programme>
+  <programme start="20261209000000 +0300" stop="20261209010000 +0300" channel="musicbox-dance">
+    <title>All Day Dance</title>
+  </programme>
+  <programme start="20261209010000 +0300" stop="20261209020000 +0300" channel="musicbox-dance">
+    <title>Top Dance Chart</title>
+  </programme>
+  <programme start="20261209020000 +0300" stop="20261209030000 +0300" channel="musicbox-dance">
+    <title>Night Club</title>
+  </programme>
+  <programme start="20261209030000 +0300" stop="20261209040000 +0300" channel="musicbox-dance">
+    <title>Night Club</title>
+  </programme>
+  <programme start="20261209040000 +0300" stop="20261209050000 +0300" channel="musicbox-dance">
+    <title>Night Club</title>
+  </programme>
+  <programme start="20261209050000 +0300" stop="20261209060000 +0300" channel="musicbox-dance">
+    <title>Night Club</title>
   </programme>
   <programme start="20261207060000 +0300" stop="20261207070000 +0300" channel="musicbox-hits">
     <title>Hot New Music</title>
@@ -110,23 +426,140 @@
   <programme start="20261207080000 +0300" stop="20261207090000 +0300" channel="musicbox-hits">
     <title>AM Hits</title>
   </programme>
-  <programme start="20261207000000 +0300" stop="20261207010000 +0300" channel="musicbox-sexy">
-    <title>Where Music Is Sexy</title>
+  <programme start="20261207090000 +0300" stop="20261207100000 +0300" channel="musicbox-hits">
+    <title>AM Hits</title>
   </programme>
-  <programme start="20261207010000 +0300" stop="20261207020000 +0300" channel="musicbox-sexy">
-    <title>Where Music Is Sexy</title>
+  <programme start="20261207100000 +0300" stop="20261207110000 +0300" channel="musicbox-hits">
+    <title>AM Hits</title>
   </programme>
-  <programme start="20261207020000 +0300" stop="20261207030000 +0300" channel="musicbox-sexy">
-    <title>Night Pleasure</title>
+  <programme start="20261207110000 +0300" stop="20261207120000 +0300" channel="musicbox-hits">
+    <title>AM Hits</title>
   </programme>
-  <programme start="20261207030000 +0300" stop="20261207040000 +0300" channel="musicbox-sexy">
-    <title>Night Pleasure</title>
+  <programme start="20261207120000 +0300" stop="20261207130000 +0300" channel="musicbox-hits">
+    <title>All Day, All Hits</title>
   </programme>
-  <programme start="20261207040000 +0300" stop="20261207050000 +0300" channel="musicbox-sexy">
-    <title>Night Pleasure</title>
+  <programme start="20261207130000 +0300" stop="20261207140000 +0300" channel="musicbox-hits">
+    <title>All Day, All Hits</title>
   </programme>
-  <programme start="20261207050000 +0300" stop="20261207060000 +0300" channel="musicbox-sexy">
-    <title>Night Pleasure</title>
+  <programme start="20261207140000 +0300" stop="20261207150000 +0300" channel="musicbox-hits">
+    <title>All Day, All Hits</title>
+  </programme>
+  <programme start="20261207150000 +0300" stop="20261207160000 +0300" channel="musicbox-hits">
+    <title>All Day, All Hits</title>
+  </programme>
+  <programme start="20261207160000 +0300" stop="20261207170000 +0300" channel="musicbox-hits">
+    <title>All Day, All Hits</title>
+  </programme>
+  <programme start="20261207170000 +0300" stop="20261207180000 +0300" channel="musicbox-hits">
+    <title>All Day, All Hits</title>
+  </programme>
+  <programme start="20261207180000 +0300" stop="20261207190000 +0300" channel="musicbox-hits">
+    <title>All Day, All Hits</title>
+  </programme>
+  <programme start="20261207190000 +0300" stop="20261207200000 +0300" channel="musicbox-hits">
+    <title>All Day, All Hits</title>
+  </programme>
+  <programme start="20261207200000 +0300" stop="20261207213000 +0300" channel="musicbox-hits">
+    <title>Euro Top 20</title>
+  </programme>
+  <programme start="20261207213000 +0300" stop="20261207220000 +0300" channel="musicbox-hits">
+    <title>All Day, All Hits</title>
+  </programme>
+  <programme start="20261207220000 +0300" stop="20261207230000 +0300" channel="musicbox-hits">
+    <title>All Day, All Hits</title>
+  </programme>
+  <programme start="20261207230000 +0300" stop="20261208000000 +0300" channel="musicbox-hits">
+    <title>Loves Pop!</title>
+  </programme>
+  <programme start="20261208000000 +0300" stop="20261208010000 +0300" channel="musicbox-hits">
+    <title>Loves Pop!</title>
+  </programme>
+  <programme start="20261208010000 +0300" stop="20261208020000 +0300" channel="musicbox-hits">
+    <title>Loves Pop!</title>
+  </programme>
+  <programme start="20261208020000 +0300" stop="20261208030000 +0300" channel="musicbox-hits">
+    <title>Night Shift</title>
+  </programme>
+  <programme start="20261208030000 +0300" stop="20261208040000 +0300" channel="musicbox-hits">
+    <title>Night Shift</title>
+  </programme>
+  <programme start="20261208040000 +0300" stop="20261208050000 +0300" channel="musicbox-hits">
+    <title>Night Shift</title>
+  </programme>
+  <programme start="20261208050000 +0300" stop="20261208060000 +0300" channel="musicbox-hits">
+    <title>Night Shift</title>
+  </programme>
+  <programme start="20261208060000 +0300" stop="20261208070000 +0300" channel="musicbox-hits">
+    <title>Night Shift</title>
+  </programme>
+  <programme start="20261208070000 +0300" stop="20261208080000 +0300" channel="musicbox-hits">
+    <title>Night Shift</title>
+  </programme>
+  <programme start="20261208080000 +0300" stop="20261208090000 +0300" channel="musicbox-hits">
+    <title>AM Hits</title>
+  </programme>
+  <programme start="20261208090000 +0300" stop="20261208100000 +0300" channel="musicbox-hits">
+    <title>AM Hits</title>
+  </programme>
+  <programme start="20261208100000 +0300" stop="20261208110000 +0300" channel="musicbox-hits">
+    <title>AM Hits</title>
+  </programme>
+  <programme start="20261208110000 +0300" stop="20261208120000 +0300" channel="musicbox-hits">
+    <title>AM Hits</title>
+  </programme>
+  <programme start="20261208120000 +0300" stop="20261208130000 +0300" channel="musicbox-hits">
+    <title>All Day, All Hits</title>
+  </programme>
+  <programme start="20261208130000 +0300" stop="20261208143000 +0300" channel="musicbox-hits">
+    <title>Euro Top 20</title>
+  </programme>
+  <programme start="20261208143000 +0300" stop="20261208150000 +0300" channel="musicbox-hits">
+    <title>All Day, All Hits</title>
+  </programme>
+  <programme start="20261208150000 +0300" stop="20261208160000 +0300" channel="musicbox-hits">
+    <title>All Day, All Hits</title>
+  </programme>
+  <programme start="20261208160000 +0300" stop="20261208170000 +0300" channel="musicbox-hits">
+    <title>All Day, All Hits</title>
+  </programme>
+  <programme start="20261208170000 +0300" stop="20261208180000 +0300" channel="musicbox-hits">
+    <title>All Day, All Hits</title>
+  </programme>
+  <programme start="20261208180000 +0300" stop="20261208190000 +0300" channel="musicbox-hits">
+    <title>All Day, All Hits</title>
+  </programme>
+  <programme start="20261208190000 +0300" stop="20261208200000 +0300" channel="musicbox-hits">
+    <title>All Day, All Hits</title>
+  </programme>
+  <programme start="20261208200000 +0300" stop="20261208210000 +0300" channel="musicbox-hits">
+    <title>All Day, All Hits</title>
+  </programme>
+  <programme start="20261208210000 +0300" stop="20261208220000 +0300" channel="musicbox-hits">
+    <title>All Day, All Hits</title>
+  </programme>
+  <programme start="20261208220000 +0300" stop="20261208230000 +0300" channel="musicbox-hits">
+    <title>All Day, All Hits</title>
+  </programme>
+  <programme start="20261208230000 +0300" stop="20261209000000 +0300" channel="musicbox-hits">
+    <title>Loves Pop!</title>
+  </programme>
+  <programme start="20261209000000 +0300" stop="20261209010000 +0300" channel="musicbox-hits">
+    <title>Loves Pop!</title>
+  </programme>
+  <programme start="20261209010000 +0300" stop="20261209020000 +0300" channel="musicbox-hits">
+    <title>Loves Pop!</title>
+  </programme>
+  <programme start="20261209020000 +0300" stop="20261209030000 +0300" channel="musicbox-hits">
+    <title>Night Shift</title>
+  </programme>
+  <programme start="20261209030000 +0300" stop="20261209040000 +0300" channel="musicbox-hits">
+    <title>Night Shift</title>
+  </programme>
+  <programme start="20261209040000 +0300" stop="20261209050000 +0300" channel="musicbox-hits">
+    <title>Night Shift</title>
+  </programme>
+  <programme start="20261209050000 +0300" stop="20261209060000 +0300" channel="musicbox-hits">
+    <title>Night Shift</title>
   </programme>
   <programme start="20261207060000 +0300" stop="20261207070000 +0300" channel="musicbox-sexy">
     <title>Where Music Is Sexy</title>
@@ -137,20 +570,255 @@
   <programme start="20261207080000 +0300" stop="20261207090000 +0300" channel="musicbox-sexy">
     <title>Naked Morning</title>
   </programme>
-  <programme start="20261207005900 +0300" stop="20261207020000 +0300" channel="retro-music-tv">
-    <title>Retro love</title>
-    <desc>Láska hraje prim</desc>
+  <programme start="20261207090000 +0300" stop="20261207100000 +0300" channel="musicbox-sexy">
+    <title>Naked Morning</title>
   </programme>
-  <programme start="20261207020000 +0300" stop="20261207030000 +0300" channel="retro-music-tv">
-    <title>Retro love</title>
-    <desc>Láska hraje prim</desc>
+  <programme start="20261207100000 +0300" stop="20261207110000 +0300" channel="musicbox-sexy">
+    <title>Naked Morning</title>
   </programme>
-  <programme start="20261207030000 +0300" stop="20261207065900 +0300" channel="retro-music-tv">
-    <title>Revolution</title>
-    <desc>Na tuhle rockovou klasiku vám nedáme zapomenout!</desc>
+  <programme start="20261207110000 +0300" stop="20261207120000 +0300" channel="musicbox-sexy">
+    <title>Naked Morning</title>
+  </programme>
+  <programme start="20261207120000 +0300" stop="20261207130000 +0300" channel="musicbox-sexy">
+    <title>Pure Sexy</title>
+  </programme>
+  <programme start="20261207130000 +0300" stop="20261207140000 +0300" channel="musicbox-sexy">
+    <title>Pure Sexy</title>
+  </programme>
+  <programme start="20261207140000 +0300" stop="20261207150000 +0300" channel="musicbox-sexy">
+    <title>Pure Sexy</title>
+  </programme>
+  <programme start="20261207150000 +0300" stop="20261207160000 +0300" channel="musicbox-sexy">
+    <title>Pure Sexy</title>
+  </programme>
+  <programme start="20261207160000 +0300" stop="20261207170000 +0300" channel="musicbox-sexy">
+    <title>Pure Sexy</title>
+  </programme>
+  <programme start="20261207170000 +0300" stop="20261207180000 +0300" channel="musicbox-sexy">
+    <title>Pure Sexy</title>
+  </programme>
+  <programme start="20261207180000 +0300" stop="20261207190000 +0300" channel="musicbox-sexy">
+    <title>Pure Sexy</title>
+  </programme>
+  <programme start="20261207190000 +0300" stop="20261207200000 +0300" channel="musicbox-sexy">
+    <title>Pure Sexy</title>
+  </programme>
+  <programme start="20261207200000 +0300" stop="20261207210000 +0300" channel="musicbox-sexy">
+    <title>Pure Sexy</title>
+  </programme>
+  <programme start="20261207210000 +0300" stop="20261207220000 +0300" channel="musicbox-sexy">
+    <title>Pure Sexy</title>
+  </programme>
+  <programme start="20261207220000 +0300" stop="20261207230000 +0300" channel="musicbox-sexy">
+    <title>Pure Sexy</title>
+  </programme>
+  <programme start="20261207230000 +0300" stop="20261208000000 +0300" channel="musicbox-sexy">
+    <title>Pure Sexy</title>
+  </programme>
+  <programme start="20261208000000 +0300" stop="20261208010000 +0300" channel="musicbox-sexy">
+    <title>Pure Sexy</title>
+  </programme>
+  <programme start="20261208010000 +0300" stop="20261208020000 +0300" channel="musicbox-sexy">
+    <title>Pure Sexy</title>
+  </programme>
+  <programme start="20261208020000 +0300" stop="20261208030000 +0300" channel="musicbox-sexy">
+    <title>Night Pleasure</title>
+  </programme>
+  <programme start="20261208030000 +0300" stop="20261208040000 +0300" channel="musicbox-sexy">
+    <title>Night Pleasure</title>
+  </programme>
+  <programme start="20261208040000 +0300" stop="20261208050000 +0300" channel="musicbox-sexy">
+    <title>Night Pleasure</title>
+  </programme>
+  <programme start="20261208050000 +0300" stop="20261208060000 +0300" channel="musicbox-sexy">
+    <title>Night Pleasure</title>
+  </programme>
+  <programme start="20261208060000 +0300" stop="20261208070000 +0300" channel="musicbox-sexy">
+    <title>Night Pleasure</title>
+  </programme>
+  <programme start="20261208070000 +0300" stop="20261208080000 +0300" channel="musicbox-sexy">
+    <title>Night Pleasure</title>
+  </programme>
+  <programme start="20261208080000 +0300" stop="20261208090000 +0300" channel="musicbox-sexy">
+    <title>Naked Morning</title>
+  </programme>
+  <programme start="20261208090000 +0300" stop="20261208100000 +0300" channel="musicbox-sexy">
+    <title>Naked Morning</title>
+  </programme>
+  <programme start="20261208100000 +0300" stop="20261208110000 +0300" channel="musicbox-sexy">
+    <title>Naked Morning</title>
+  </programme>
+  <programme start="20261208110000 +0300" stop="20261208120000 +0300" channel="musicbox-sexy">
+    <title>Naked Morning</title>
+  </programme>
+  <programme start="20261208120000 +0300" stop="20261208130000 +0300" channel="musicbox-sexy">
+    <title>Pure Sexy</title>
+  </programme>
+  <programme start="20261208130000 +0300" stop="20261208140000 +0300" channel="musicbox-sexy">
+    <title>Pure Sexy</title>
+  </programme>
+  <programme start="20261208140000 +0300" stop="20261208150000 +0300" channel="musicbox-sexy">
+    <title>Pure Sexy</title>
+  </programme>
+  <programme start="20261208150000 +0300" stop="20261208160000 +0300" channel="musicbox-sexy">
+    <title>Pure Sexy</title>
+  </programme>
+  <programme start="20261208160000 +0300" stop="20261208170000 +0300" channel="musicbox-sexy">
+    <title>Pure Sexy</title>
+  </programme>
+  <programme start="20261208170000 +0300" stop="20261208180000 +0300" channel="musicbox-sexy">
+    <title>Pure Sexy</title>
+  </programme>
+  <programme start="20261208180000 +0300" stop="20261208190000 +0300" channel="musicbox-sexy">
+    <title>Pure Sexy</title>
+  </programme>
+  <programme start="20261208190000 +0300" stop="20261208200000 +0300" channel="musicbox-sexy">
+    <title>Pure Sexy</title>
+  </programme>
+  <programme start="20261208200000 +0300" stop="20261208210000 +0300" channel="musicbox-sexy">
+    <title>Pure Sexy</title>
+  </programme>
+  <programme start="20261208210000 +0300" stop="20261208220000 +0300" channel="musicbox-sexy">
+    <title>Pure Sexy</title>
+  </programme>
+  <programme start="20261208220000 +0300" stop="20261208230000 +0300" channel="musicbox-sexy">
+    <title>Pure Sexy</title>
+  </programme>
+  <programme start="20261208230000 +0300" stop="20261209000000 +0300" channel="musicbox-sexy">
+    <title>Pure Sexy</title>
+  </programme>
+  <programme start="20261209000000 +0300" stop="20261209010000 +0300" channel="musicbox-sexy">
+    <title>Pure Sexy</title>
+  </programme>
+  <programme start="20261209010000 +0300" stop="20261209020000 +0300" channel="musicbox-sexy">
+    <title>Pure Sexy</title>
+  </programme>
+  <programme start="20261209020000 +0300" stop="20261209030000 +0300" channel="musicbox-sexy">
+    <title>Night Pleasure</title>
+  </programme>
+  <programme start="20261209030000 +0300" stop="20261209040000 +0300" channel="musicbox-sexy">
+    <title>Night Pleasure</title>
+  </programme>
+  <programme start="20261209040000 +0300" stop="20261209050000 +0300" channel="musicbox-sexy">
+    <title>Night Pleasure</title>
+  </programme>
+  <programme start="20261209050000 +0300" stop="20261209060000 +0300" channel="musicbox-sexy">
+    <title>Night Pleasure</title>
   </programme>
   <programme start="20261207065900 +0300" stop="20261207095900 +0300" channel="retro-music-tv">
     <title>Restart</title>
     <desc>Hudební energie na celý den. Načerpejte energii na celý den z ranní retro snídaně</desc>
+  </programme>
+  <programme start="20261207095900 +0300" stop="20261207110000 +0300" channel="retro-music-tv">
+    <title>Retrománie</title>
+    <desc>České, slovenské, sousední i z druhého konce světa. Prostě klipová mánie</desc>
+  </programme>
+  <programme start="20261207110000 +0300" stop="20261207120000 +0300" channel="retro-music-tv">
+    <title>Replay 80'</title>
+    <desc>Kafe a osmdesátky vás zaručeně postaví na nohy</desc>
+  </programme>
+  <programme start="20261207120000 +0300" stop="20261207125900 +0300" channel="retro-music-tv">
+    <title>Replay 90'</title>
+    <desc>Vaše hudební dopoledne s 90's. Devadesátky máte ještě v živé paměti, tak do skoku!</desc>
+  </programme>
+  <programme start="20261207125900 +0300" stop="20261207150000 +0300" channel="retro-music-tv">
+    <title>Refresh</title>
+    <desc>Dopolední proud klipů z let 60., 70., 80., 90. a nového milénia</desc>
+  </programme>
+  <programme start="20261207150000 +0300" stop="20261207163000 +0300" channel="retro-music-tv">
+    <title>Republika</title>
+    <desc>České a slovenské klipy. Zadáno pro česko-slovenské umělce</desc>
+  </programme>
+  <programme start="20261207163000 +0300" stop="20261207180000 +0300" channel="retro-music-tv">
+    <title>Rekreace</title>
+    <desc>Dopřejte si odpočinek u hudebního mixu, který vám udělá dobře</desc>
+  </programme>
+  <programme start="20261207180000 +0300" stop="20261207185900 +0300" channel="retro-music-tv">
+    <title>Repete</title>
+    <desc>2 je víc než 1. Dvojitá porce vaší oblíbené muziky</desc>
+  </programme>
+  <programme start="20261207185900 +0300" stop="20261207200000 +0300" channel="retro-music-tv">
+    <title>Rentgen</title>
+    <desc>Klipový speciál. Rezervováno pro jednoho interpreta, dnes zaostřujeme na: Madonna</desc>
+  </programme>
+  <programme start="20261207200000 +0300" stop="20261207213000 +0300" channel="retro-music-tv">
+    <title>Republika</title>
+    <desc>České a slovenské klipy. Zadáno pro česko-slovenské umělce</desc>
+  </programme>
+  <programme start="20261207213000 +0300" stop="20261207215900 +0300" channel="retro-music-tv">
+    <title>Reproduktor</title>
+    <desc>Nad dopisy diváků… Hrajeme, jak vy pískáte</desc>
+  </programme>
+  <programme start="20261207215900 +0300" stop="20261208000000 +0300" channel="retro-music-tv">
+    <title>Replay 80'</title>
+    <desc>Noc je ještě mladá. Chytněte druhý dech s osmdesátkami</desc>
+  </programme>
+  <programme start="20261208000000 +0300" stop="20261208020000 +0300" channel="retro-music-tv">
+    <title>Retro love</title>
+    <desc>Láska hraje prim</desc>
+  </programme>
+  <programme start="20261208020000 +0300" stop="20261208065900 +0300" channel="retro-music-tv">
+    <title>Revolution</title>
+    <desc>Na tuhle rockovou klasiku vám nedáme zapomenout!</desc>
+  </programme>
+  <programme start="20261208065900 +0300" stop="20261208095900 +0300" channel="retro-music-tv">
+    <title>Restart</title>
+    <desc>Hudební energie na celý den. Načerpejte energii na celý den z ranní retro snídaně</desc>
+  </programme>
+  <programme start="20261208095900 +0300" stop="20261208110000 +0300" channel="retro-music-tv">
+    <title>Retrománie</title>
+    <desc>České, slovenské, sousední i z druhého konce světa. Prostě klipová mánie</desc>
+  </programme>
+  <programme start="20261208110000 +0300" stop="20261208120000 +0300" channel="retro-music-tv">
+    <title>Replay 90'</title>
+    <desc>Vaše hudební dopoledne s 90's. Devadesátky máte ještě v živé paměti, tak do skoku!</desc>
+  </programme>
+  <programme start="20261208120000 +0300" stop="20261208125900 +0300" channel="retro-music-tv">
+    <title>Replay 80'</title>
+    <desc>Kafe a osmdesátky vás zaručeně postaví na nohy</desc>
+  </programme>
+  <programme start="20261208125900 +0300" stop="20261208150000 +0300" channel="retro-music-tv">
+    <title>Refresh</title>
+    <desc>Dopolední proud klipů z let 60., 70., 80., 90. a nového milénia</desc>
+  </programme>
+  <programme start="20261208150000 +0300" stop="20261208163000 +0300" channel="retro-music-tv">
+    <title>Republika</title>
+    <desc>České a slovenské klipy. Zadáno pro česko-slovenské umělce</desc>
+  </programme>
+  <programme start="20261208163000 +0300" stop="20261208180000 +0300" channel="retro-music-tv">
+    <title>Rekreace</title>
+    <desc>Dopřejte si odpočinek u hudebního mixu, který vám udělá dobře</desc>
+  </programme>
+  <programme start="20261208180000 +0300" stop="20261208185900 +0300" channel="retro-music-tv">
+    <title>Repete</title>
+    <desc>2 je víc než 1. Dvojitá porce vaší oblíbené muziky</desc>
+  </programme>
+  <programme start="20261208185900 +0300" stop="20261208193000 +0300" channel="retro-music-tv">
+    <title>Rentgen</title>
+    <desc>Klipový speciál. Rezervováno pro jednoho interpreta, dnes zaostřujeme na: J.A.R</desc>
+  </programme>
+  <programme start="20261208193000 +0300" stop="20261208200000 +0300" channel="retro-music-tv">
+    <title>Retrománie</title>
+    <desc>České, slovenské, sousední i z druhého konce světa. Prostě klipová mánie</desc>
+  </programme>
+  <programme start="20261208200000 +0300" stop="20261208213000 +0300" channel="retro-music-tv">
+    <title>Republika</title>
+    <desc>České a slovenské klipy. Zadáno pro česko-slovenské umělce</desc>
+  </programme>
+  <programme start="20261208213000 +0300" stop="20261208215900 +0300" channel="retro-music-tv">
+    <title>Reproduktor</title>
+    <desc>Nad dopisy diváků… Hrajeme, jak vy pískáte</desc>
+  </programme>
+  <programme start="20261208215900 +0300" stop="20261209000000 +0300" channel="retro-music-tv">
+    <title>Replay 90'</title>
+    <desc>Hudební devadesátky máte ještě v živé paměti, tak do skoku!</desc>
+  </programme>
+  <programme start="20261209000000 +0300" stop="20261209020000 +0300" channel="retro-music-tv">
+    <title>Retro love</title>
+    <desc>Láska hraje prim</desc>
+  </programme>
+  <programme start="20261209020000 +0300" stop="20261209065900 +0300" channel="retro-music-tv">
+    <title>Revolution</title>
+    <desc>Na tuhle rockovou klasiku vám nedáme zapomenout!</desc>
   </programme>
 </tv>
