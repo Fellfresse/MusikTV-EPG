@@ -1,10 +1,16 @@
 name: Bau 2H Teil
 
 on:
+  schedule:
+    # Läuft automatisch alle 2 Stunden (zur vollen Stunde, UTC)
+    - cron: '0 */2 * * *'
   repository_dispatch:
     types:
       - 2-H
   push:
+    # Verhindert unnötige Läufe, wenn sich nur die generierten XML-Dateien ändern
+    paths-ignore:
+      - '**.xml'
   workflow_dispatch:
 
 permissions:
@@ -17,12 +23,14 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    # Sicherheitsnetz: Bricht ab, falls eine API hängt (verhindert unnötigen Verbrauch von Action-Minuten)
+    timeout-minutes: 15
+
     steps:
       - name: Get current date
-        id: date
-        run: echo "RUN_DATE=$(TZ='Europe/Berlin' date +'%d-%m-%Y  %H:%M MEZ')" >> $GITHUB_ENV
+        run: echo "RUN_DATE=$(TZ='Europe/Berlin' date +'%d-%m-%Y %H:%M (%Z)')" >> $GITHUB_ENV
 
-      - name: checkout repo content
+      - name: Checkout repo content
         uses: actions/checkout@v5
 
       - name: Set up Python
@@ -30,22 +38,18 @@ jobs:
         with:
           python-version: "3.10"
 
-      - name: generate Pluto GB[light] EPG
-        run: python "generate_pluto_gb[light].py" --hours 48 --out "epg_Pluto_GB[light].xml"
+      - name: Generate all EPGs in parallel
+        run: |
+          python "generate_pluto_gb[light].py" --hours 48 --out "epg_Pluto_GB[light].xml" &
+          python "generate_pluto_ca[light].py" --hours 48 --out "epg_Pluto_CA[light].xml" &
+          python "generate_pluto_br[light].py" --hours 48 --out "epg_Pluto_BR[light].xml" &
+          python "generate_pluto_us[light].py" --hours 48 --out "epg_Pluto_US[light].xml" &
+          python "generate_plex.buddy_chew_chew[light].py" --out "epg_Plex_BuddyChewChew[light].xml" &
+          
+          # Wartet, bis alle Hintergrundprozesse fertig sind
+          wait
 
-      - name: generate Pluto CA[light] EPG
-        run: python "generate_pluto_ca[light].py" --hours 48 --out "epg_Pluto_CA[light].xml"
-
-      - name: generate Pluto BR[light] EPG
-        run: python "generate_pluto_br[light].py" --hours 48 --out "epg_Pluto_BR[light].xml"
- 
-      - name: generate Pluto US[light] EPG
-        run: python "generate_pluto_us[light].py" --hours 48 --out "epg_Pluto_US[light].xml"
- 
-      - name: generate Plex.buddy_chew_chew[light] EPG
-        run: python "generate_plex.buddy_chew_chew[light].py" --out "epg_Plex_BuddyChewChew[light].xml"
-
-      - name: commit and push files
+      - name: Commit and push files
         run: |
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
