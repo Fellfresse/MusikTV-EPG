@@ -129,6 +129,9 @@
     <title>La musica di Radio Deejay</title>
     <desc>I videoclip piu' belli, 100% Radio Deejay</desc>
   </programme>
+  <programme start="20261214050000 +0300" stop="20261214060000 +0300" channel="musicbox-classic">
+    <title>All Night Long</title>
+  </programme>
   <programme start="20261214060000 +0300" stop="20261214070000 +0300" channel="musicbox-classic">
     <title>All Night Long</title>
   </programme>
@@ -270,8 +273,8 @@
   <programme start="20261216040000 +0300" stop="20261216050000 +0300" channel="musicbox-classic">
     <title>All Night Long</title>
   </programme>
-  <programme start="20261216050000 +0300" stop="20261216060000 +0300" channel="musicbox-classic">
-    <title>All Night Long</title>
+  <programme start="20261214050000 +0300" stop="20261214060000 +0300" channel="musicbox-dance">
+    <title>Night Club</title>
   </programme>
   <programme start="20261214060000 +0300" stop="20261214070000 +0300" channel="musicbox-dance">
     <title>Night Club</title>
@@ -414,8 +417,8 @@
   <programme start="20261216040000 +0300" stop="20261216050000 +0300" channel="musicbox-dance">
     <title>Night Club</title>
   </programme>
-  <programme start="20261216050000 +0300" stop="20261216060000 +0300" channel="musicbox-dance">
-    <title>Night Club</title>
+  <programme start="20261214050000 +0300" stop="20261214060000 +0300" channel="musicbox-hits">
+    <title>Night Shift</title>
   </programme>
   <programme start="20261214060000 +0300" stop="20261214070000 +0300" channel="musicbox-hits">
     <title>Night Shift</title>
@@ -558,8 +561,8 @@
   <programme start="20261216040000 +0300" stop="20261216050000 +0300" channel="musicbox-hits">
     <title>Night Shift</title>
   </programme>
-  <programme start="20261216050000 +0300" stop="20261216060000 +0300" channel="musicbox-hits">
-    <title>Night Shift</title>
+  <programme start="20261214050000 +0300" stop="20261214060000 +0300" channel="musicbox-sexy">
+    <title>Night Pleasure</title>
   </programme>
   <programme start="20261214060000 +0300" stop="20261214070000 +0300" channel="musicbox-sexy">
     <title>Night Pleasure</title>
@@ -700,9 +703,6 @@
     <title>Night Pleasure</title>
   </programme>
   <programme start="20261216040000 +0300" stop="20261216050000 +0300" channel="musicbox-sexy">
-    <title>Night Pleasure</title>
-  </programme>
-  <programme start="20261216050000 +0300" stop="20261216060000 +0300" channel="musicbox-sexy">
     <title>Night Pleasure</title>
   </programme>
   <programme start="20261214065900 +0300" stop="20261214095900 +0300" channel="retro-music-tv">

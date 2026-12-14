@@ -15,797 +15,6 @@
   <channel id="vantage-base">
     <display-name>Vantage Base</display-name>
   </channel>
-  <programme start="20261207040000 +0000" stop="20261207080000 +0000" channel="vantage-music">
-    <title>Breakfast with Vantage Music</title>
-    <desc>Get ready for your day with Vantage Music</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/breakfast.png" />
-  </programme>
-  <programme start="20261207080000 +0000" stop="20261207090000 +0000" channel="vantage-music">
-    <title>The 80's</title>
-    <desc>The start of the music video era, with 80's classics not to be forgotten as well as some you probably have forgotten (for good reason!).</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/itsthe80s.png" />
-  </programme>
-  <programme start="20261207090000 +0000" stop="20261207100000 +0000" channel="vantage-music">
-    <title>The 90's</title>
-    <desc>Britpop, Jamming basslines, Catchy pop, forgotten boy bands with a bit of hip hop. It's the 90's baby.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the90s.png" />
-  </programme>
-  <programme start="20261207100000 +0000" stop="20261207110000 +0000" channel="vantage-music">
-    <title>The 00's</title>
-    <desc>A mix of the hits of 2000's along with some more lesser known artists.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/ultimate2k.png" />
-  </programme>
-  <programme start="20261207110000 +0000" stop="20261207120000 +0000" channel="vantage-music">
-    <title>The 10's</title>
-    <desc>The decade of an explosive rise in EDM and viral streaming videos, we explore what the 2010 decade offered in music.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/nothingbut10s.png" />
-  </programme>
-  <programme start="20261207120000 +0000" stop="20261207123000 +0000" channel="vantage-music">
-    <title>The 20's</title>
-    <desc>Playing nothing but songs from the current decade and fresh releases.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the20s.png" />
-  </programme>
-  <programme start="20261207123000 +0000" stop="20261207134500 +0000" channel="vantage-music">
-    <title>European Top 20</title>
-    <desc>A rundown of the top playing hits across the EU, compiled by our partners at top40-charts.com</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/eurotop20.png" />
-    <new />
-  </programme>
-  <programme start="20261207134500 +0000" stop="20261207140000 +0000" channel="vantage-music">
-    <title>3 From 1</title>
-    <desc>Featuring three theme connected tracks or three from one artist.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/3from1.png" />
-  </programme>
-  <programme start="20261207140000 +0000" stop="20261207150000 +0000" channel="vantage-music">
-    <title>Vantage Rocks</title>
-    <desc>The best rock hits from the past to today.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vantagerocks.png" />
-  </programme>
-  <programme start="20261207150000 +0000" stop="20261207160000 +0000" channel="vantage-music">
-    <title>Dance With Vantage</title>
-    <desc>One hour of non-stop dance to end your work day.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dancewithvantage.png" />
-  </programme>
-  <programme start="20261207160000 +0000" stop="20261207170000 +0000" channel="vantage-music">
-    <title>Vantage beatz</title>
-    <category lang="en">Music</category>
-    <new />
-  </programme>
-  <programme start="20261207170000 +0000" stop="20261207180000 +0000" channel="vantage-music">
-    <title>The 80's</title>
-    <desc>The start of the music video era, with 80's classics not to be forgotten as well as some you probably have forgotten (for good reason!).</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/itsthe80s.png" />
-  </programme>
-  <programme start="20261207180000 +0000" stop="20261207190000 +0000" channel="vantage-music">
-    <title>The 90's</title>
-    <desc>Britpop, Jamming basslines, Catchy pop, forgotten boy bands with a bit of hip hop. It's the 90's baby.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the90s.png" />
-  </programme>
-  <programme start="20261207190000 +0000" stop="20261207200000 +0000" channel="vantage-music">
-    <title>The 00's</title>
-    <desc>A mix of the hits of 2000's along with some more lesser known artists.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/ultimate2k.png" />
-  </programme>
-  <programme start="20261207200000 +0000" stop="20261207210000 +0000" channel="vantage-music">
-    <title>The 10's</title>
-    <desc>The decade of an explosive rise in EDM and viral streaming videos, we explore what the 2010 decade offered in music.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/nothingbut10s.png" />
-  </programme>
-  <programme start="20261207210000 +0000" stop="20261207220000 +0000" channel="vantage-music">
-    <title>The 20's</title>
-    <desc>Playing nothing but songs from the current decade and fresh releases.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the20s.png" />
-  </programme>
-  <programme start="20261207220000 +0000" stop="20261207230000 +0000" channel="vantage-music">
-    <title>brand:new</title>
-    <sub-title lang="en">Episode #0038</sub-title>
-    <desc>A look at this weeks latest music video releases.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/brandnew.png" />
-    <new />
-  </programme>
-  <programme start="20261207230000 +0000" stop="20261208040000 +0000" channel="vantage-music">
-    <title>Night Videos</title>
-    <desc>Whether you can't sleep, doing the night shift, or even if you just want to keep yourself awake, Vantage has non-stop commercial free music all night long.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/nightvideos.png" />
-  </programme>
-  <programme start="20261208040000 +0000" stop="20261208080000 +0000" channel="vantage-music">
-    <title>Breakfast with Vantage Music</title>
-    <desc>Get ready for your day with Vantage Music</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/breakfast.png" />
-  </programme>
-  <programme start="20261208080000 +0000" stop="20261208090000 +0000" channel="vantage-music">
-    <title>The 80's</title>
-    <desc>The start of the music video era, with 80's classics not to be forgotten as well as some you probably have forgotten (for good reason!).</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/itsthe80s.png" />
-  </programme>
-  <programme start="20261208090000 +0000" stop="20261208100000 +0000" channel="vantage-music">
-    <title>The 90's</title>
-    <desc>Britpop, Jamming basslines, Catchy pop, forgotten boy bands with a bit of hip hop. It's the 90's baby.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the90s.png" />
-  </programme>
-  <programme start="20261208100000 +0000" stop="20261208110000 +0000" channel="vantage-music">
-    <title>The 00's</title>
-    <desc>A mix of the hits of 2000's along with some more lesser known artists.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/ultimate2k.png" />
-  </programme>
-  <programme start="20261208110000 +0000" stop="20261208120000 +0000" channel="vantage-music">
-    <title>The 10's</title>
-    <desc>The decade of an explosive rise in EDM and viral streaming videos, we explore what the 2010 decade offered in music.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/nothingbut10s.png" />
-  </programme>
-  <programme start="20261208120000 +0000" stop="20261208123000 +0000" channel="vantage-music">
-    <title>The 20's</title>
-    <desc>Playing nothing but songs from the current decade and fresh releases.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the20s.png" />
-  </programme>
-  <programme start="20261208123000 +0000" stop="20261208134500 +0000" channel="vantage-music">
-    <title>US Top 20</title>
-    <desc>A dive in to the top 20 songs playing in the United States, Compiled by our partners at top40-charts.com</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/ustop20.jpg" />
-    <new />
-  </programme>
-  <programme start="20261208134500 +0000" stop="20261208140000 +0000" channel="vantage-music">
-    <title>3 From 1</title>
-    <desc>https://vantage-resources.lulzy.eu/epg_thumbs/3from1.png</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/3from1.png" />
-  </programme>
-  <programme start="20261208140000 +0000" stop="20261208150000 +0000" channel="vantage-music">
-    <title>Vantage Rocks</title>
-    <desc>The best rock hits from the past to today.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vantagerocks.png" />
-  </programme>
-  <programme start="20261208150000 +0000" stop="20261208160000 +0000" channel="vantage-music">
-    <title>Dance With Vantage</title>
-    <desc>One hour of non-stop dance to end your work day.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dancewithvantage.png" />
-  </programme>
-  <programme start="20261208160000 +0000" stop="20261208170000 +0000" channel="vantage-music">
-    <title>Vantage beatz</title>
-    <category lang="en">Music</category>
-  </programme>
-  <programme start="20261208170000 +0000" stop="20261208180000 +0000" channel="vantage-music">
-    <title>The 80's</title>
-    <desc>The start of the music video era, with 80's classics not to be forgotten as well as some you probably have forgotten (for good reason!).</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/itsthe80s.png" />
-  </programme>
-  <programme start="20261208180000 +0000" stop="20261208190000 +0000" channel="vantage-music">
-    <title>The 90's</title>
-    <desc>Britpop, Jamming basslines, Catchy pop, forgotten boy bands with a bit of hip hop. It's the 90's baby.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the90s.png" />
-  </programme>
-  <programme start="20261208190000 +0000" stop="20261208200000 +0000" channel="vantage-music">
-    <title>The 00's</title>
-    <desc>A mix of the hits of 2000's along with some more lesser known artists.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/ultimate2k.png" />
-  </programme>
-  <programme start="20261208200000 +0000" stop="20261208210000 +0000" channel="vantage-music">
-    <title>Vantage Yearbook</title>
-    <sub-title lang="en">Year of 2003</sub-title>
-    <desc>See the the most common faces in music from a specific year.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vantage_yearbook.png" />
-    <previously-shown />
-  </programme>
-  <programme start="20261208210000 +0000" stop="20261208230000 +0000" channel="vantage-music">
-    <title>Alternative Planet</title>
-    <sub-title lang="en">Episode #0028</sub-title>
-    <desc>Two hours dedicated to new and old alternative music.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/alt_planet.png" />
-    <new />
-  </programme>
-  <programme start="20261208230000 +0000" stop="20261209040000 +0000" channel="vantage-music">
-    <title>Night Videos</title>
-    <desc>Whether you can't sleep, doing the night shift, or even if you just want to keep yourself awake, Vantage has non-stop commercial free music all night long.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/nightvideos.png" />
-  </programme>
-  <programme start="20261209040000 +0000" stop="20261209080000 +0000" channel="vantage-music">
-    <title>Breakfast with Vantage Music</title>
-    <desc>Get ready for your day with Vantage Music</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/breakfast.png" />
-  </programme>
-  <programme start="20261209080000 +0000" stop="20261209090000 +0000" channel="vantage-music">
-    <title>The 80's</title>
-    <desc>The start of the music video era, with 80's classics not to be forgotten as well as some you probably have forgotten (for good reason!).</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/itsthe80s.png" />
-  </programme>
-  <programme start="20261209090000 +0000" stop="20261209100000 +0000" channel="vantage-music">
-    <title>The 90's</title>
-    <desc>Britpop, Jamming basslines, Catchy pop, forgotten boy bands with a bit of hip hop. It's the 90's baby.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the90s.png" />
-  </programme>
-  <programme start="20261209100000 +0000" stop="20261209110000 +0000" channel="vantage-music">
-    <title>The 00's</title>
-    <desc>A mix of the hits of 2000's along with some more lesser known artists.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/ultimate2k.png" />
-  </programme>
-  <programme start="20261209110000 +0000" stop="20261209120000 +0000" channel="vantage-music">
-    <title>The 10's</title>
-    <desc>The decade of an explosive rise in EDM and viral streaming videos, we explore what the 2010 decade offered in music.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/nothingbut10s.png" />
-  </programme>
-  <programme start="20261209120000 +0000" stop="20261209123000 +0000" channel="vantage-music">
-    <title>The 20's</title>
-    <desc>Playing nothing but songs from the current decade and fresh releases.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the20s.png" />
-  </programme>
-  <programme start="20261209123000 +0000" stop="20261209134500 +0000" channel="vantage-music">
-    <title>UK Top 20</title>
-    <desc>Check in with the latest in the charts from the UK, Compiled by our partners at top40-charts.com</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/uktop20.jpg" />
-    <new />
-  </programme>
-  <programme start="20261209134500 +0000" stop="20261209140000 +0000" channel="vantage-music">
-    <title>3 From 1</title>
-    <desc>Featuring three theme caconnected tracks or three from one artist.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/3from1.png" />
-  </programme>
-  <programme start="20261209140000 +0000" stop="20261209150000 +0000" channel="vantage-music">
-    <title>Vantage Rocks</title>
-    <desc>The best rock hits from the past to today.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vantagerocks.png" />
-  </programme>
-  <programme start="20261209150000 +0000" stop="20261209160000 +0000" channel="vantage-music">
-    <title>Dance With Vantage</title>
-    <desc>One hour of non-stop dance to end your work day.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dancewithvantage.png" />
-  </programme>
-  <programme start="20261209160000 +0000" stop="20261209170000 +0000" channel="vantage-music">
-    <title>Vantage beatz</title>
-    <category lang="en">Music</category>
-  </programme>
-  <programme start="20261209170000 +0000" stop="20261209180000 +0000" channel="vantage-music">
-    <title>The 80's</title>
-    <desc>The start of the music video era, with 80's classics not to be forgotten as well as some you probably have forgotten (for good reason!).</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/itsthe80s.png" />
-  </programme>
-  <programme start="20261209180000 +0000" stop="20261209190000 +0000" channel="vantage-music">
-    <title>The 90's</title>
-    <desc>Britpop, Jamming basslines, Catchy pop, forgotten boy bands with a bit of hip hop. It's the 90's baby.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the90s.png" />
-  </programme>
-  <programme start="20261209190000 +0000" stop="20261209200000 +0000" channel="vantage-music">
-    <title>The 00's</title>
-    <desc>A mix of the hits of 2000's along with some more lesser known artists.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/ultimate2k.png" />
-  </programme>
-  <programme start="20261209200000 +0000" stop="20261209210000 +0000" channel="vantage-music">
-    <title>Vantage Romance</title>
-    <sub-title lang="en">Episode #0012</sub-title>
-    <desc>Get in the evening mood with relaxing soft love songs.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vantageromance.png" />
-    <previously-shown />
-  </programme>
-  <programme start="20261209210000 +0000" stop="20261209220000 +0000" channel="vantage-music">
-    <title>Vantage Jamz</title>
-    <sub-title lang="en">Episode #0031</sub-title>
-    <desc>From classic hip-hop to the newest rap beats, Vantage Raps has you covered for an hour of rap &amp; hip-hop music.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vantageraps.png" />
-    <new />
-  </programme>
-  <programme start="20261209220000 +0000" stop="20261209230000 +0000" channel="vantage-music">
-    <title>Vantage Velvet</title>
-    <sub-title lang="en">Episode #0033</sub-title>
-    <desc>Smooth slow jams, R&amp;B and sexy videos to finalise your evening.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vvelvet.png" />
-    <previously-shown />
-  </programme>
-  <programme start="20261209230000 +0000" stop="20261210010000 +0000" channel="vantage-music">
-    <title>Night Videos</title>
-    <desc>Whether you can't sleep, doing the night shift, or even if you just want to keep yourself awake, Vantage has non-stop commercial free music all night long.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/nightvideos.png" />
-  </programme>
-  <programme start="20261210010000 +0000" stop="20261210020000 +0000" channel="vantage-music">
-    <title>music</title>
-    <sub-title lang="en">Episode #0005</sub-title>
-    <desc>Exploring "music" and their videos.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/musictheshow.png" />
-    <new />
-  </programme>
-  <programme start="20261210020000 +0000" stop="20261210040000 +0000" channel="vantage-music">
-    <title>Retro Charts</title>
-    <sub-title lang="en">2nd December 2007</sub-title>
-    <desc>Take a blast though a specific week of chart history. Retro Charts plays the top 20 of a specific week &amp; year.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/retrocharts.png" />
-    <previously-shown />
-  </programme>
-  <programme start="20261210040000 +0000" stop="20261210080000 +0000" channel="vantage-music">
-    <title>Breakfast with Vantage Music</title>
-    <desc>Get ready for your day with Vantage Music</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/breakfast.png" />
-  </programme>
-  <programme start="20261210080000 +0000" stop="20261210090000 +0000" channel="vantage-music">
-    <title>The 80's</title>
-    <desc>The start of the music video era, with 80's classics not to be forgotten as well as some you probably have forgotten (for good reason!).</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/itsthe80s.png" />
-  </programme>
-  <programme start="20261210090000 +0000" stop="20261210100000 +0000" channel="vantage-music">
-    <title>The 90's</title>
-    <desc>Britpop, Jamming basslines, Catchy pop, forgotten boy bands with a bit of hip hop. It's the 90's baby.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the90s.png" />
-  </programme>
-  <programme start="20261210100000 +0000" stop="20261210110000 +0000" channel="vantage-music">
-    <title>The 00's</title>
-    <desc>A mix of the hits of 2000's along with some more lesser known artists.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/ultimate2k.png" />
-  </programme>
-  <programme start="20261210110000 +0000" stop="20261210120000 +0000" channel="vantage-music">
-    <title>The 10's</title>
-    <desc>The decade of an explosive rise in EDM and viral streaming videos, we explore what the 2010 decade offered in music.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/nothingbut10s.png" />
-  </programme>
-  <programme start="20261210120000 +0000" stop="20261210123000 +0000" channel="vantage-music">
-    <title>The 20's</title>
-    <desc>Playing nothing but songs from the current decade and fresh releases.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the20s.png" />
-  </programme>
-  <programme start="20261210123000 +0000" stop="20261210134500 +0000" channel="vantage-music">
-    <title>Australian Top 20</title>
-    <desc>The most played songs from the land down under.</desc>
-    <category lang="en">Music</category>
-    <new />
-  </programme>
-  <programme start="20261210134500 +0000" stop="20261210140000 +0000" channel="vantage-music">
-    <title>3 From 1</title>
-    <desc>Featuring three theme connected tracks or three from one artist.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/3from1.png" />
-  </programme>
-  <programme start="20261210140000 +0000" stop="20261210150000 +0000" channel="vantage-music">
-    <title>Vantage Rocks</title>
-    <desc>The best rock hits from the past to today.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vantagerocks.png" />
-  </programme>
-  <programme start="20261210150000 +0000" stop="20261210160000 +0000" channel="vantage-music">
-    <title>Dance With Vantage</title>
-    <desc>One hour of non-stop dance to end your work day.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dancewithvantage.png" />
-  </programme>
-  <programme start="20261210160000 +0000" stop="20261210170000 +0000" channel="vantage-music">
-    <title>Vantage beatz</title>
-    <category lang="en">Music</category>
-  </programme>
-  <programme start="20261210170000 +0000" stop="20261210180000 +0000" channel="vantage-music">
-    <title>The 80's</title>
-    <desc>The start of the music video era, with 80's classics not to be forgotten as well as some you probably have forgotten (for good reason!).</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/itsthe80s.png" />
-  </programme>
-  <programme start="20261210180000 +0000" stop="20261210190000 +0000" channel="vantage-music">
-    <title>The 90's</title>
-    <desc>Britpop, Jamming basslines, Catchy pop, forgotten boy bands with a bit of hip hop. It's the 90's baby.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the90s.png" />
-  </programme>
-  <programme start="20261210190000 +0000" stop="20261210200000 +0000" channel="vantage-music">
-    <title>The 00's</title>
-    <desc>A mix of the hits of 2000's along with some more lesser known artists.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/ultimate2k.png" />
-  </programme>
-  <programme start="20261210200000 +0000" stop="20261210210000 +0000" channel="vantage-music">
-    <title>Vantage Jukebox</title>
-    <sub-title lang="en">Episode #0040</sub-title>
-    <desc>Drop a coin in the slot, it's your turn on the Vantage jukebox. Playing your requests from the week + live via vantagetv.eu</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vantage_jukebox.jpg" />
-    <new />
-  </programme>
-  <programme start="20261210210000 +0000" stop="20261210230000 +0000" channel="vantage-music">
-    <title>Rockzone</title>
-    <sub-title lang="en">Episode #0045</sub-title>
-    <desc>Your place for new rock videos, classic rock, heavy metal screamers and hard rock anthems.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/rockzone.png" />
-    <new />
-  </programme>
-  <programme start="20261210230000 +0000" stop="20261211040000 +0000" channel="vantage-music">
-    <title>Night Videos</title>
-    <desc>Whether you can't sleep, doing the night shift, or even if you just want to keep yourself awake, Vantage has non-stop commercial free music all night long.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/nightvideos.png" />
-  </programme>
-  <programme start="20261211040000 +0000" stop="20261211080000 +0000" channel="vantage-music">
-    <title>Breakfast with Vantage Music</title>
-    <desc>Get ready for your day with Vantage Music</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/breakfast.png" />
-  </programme>
-  <programme start="20261211080000 +0000" stop="20261211090000 +0000" channel="vantage-music">
-    <title>The 80's</title>
-    <desc>The start of the music video era, with 80's classics not to be forgotten as well as some you probably have forgotten (for good reason!).</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/itsthe80s.png" />
-  </programme>
-  <programme start="20261211090000 +0000" stop="20261211100000 +0000" channel="vantage-music">
-    <title>The 90's</title>
-    <desc>Britpop, Jamming basslines, Catchy pop, forgotten boy bands with a bit of hip hop. It's the 90's baby.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the90s.png" />
-  </programme>
-  <programme start="20261211100000 +0000" stop="20261211110000 +0000" channel="vantage-music">
-    <title>The 00's</title>
-    <desc>A mix of the hits of 2000's along with some more lesser known artists.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/ultimate2k.png" />
-  </programme>
-  <programme start="20261211110000 +0000" stop="20261211120000 +0000" channel="vantage-music">
-    <title>The 10's</title>
-    <desc>The decade of an explosive rise in EDM and viral streaming videos, we explore what the 2010 decade offered in music.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/nothingbut10s.png" />
-  </programme>
-  <programme start="20261211120000 +0000" stop="20261211123000 +0000" channel="vantage-music">
-    <title>The 20's</title>
-    <desc>Playing nothing but songs from the current decade and fresh releases.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the20s.png" />
-  </programme>
-  <programme start="20261211123000 +0000" stop="20261211134500 +0000" channel="vantage-music">
-    <title>New Zealand Top 20</title>
-    <desc>A rundown of the Top 20 chart hits from over 17,000km away.</desc>
-    <category lang="en">Music</category>
-    <new />
-  </programme>
-  <programme start="20261211134500 +0000" stop="20261211140000 +0000" channel="vantage-music">
-    <title>3 From 1</title>
-    <desc>Featuring three theme connected tracks or three from one artist.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/3from1.png" />
-  </programme>
-  <programme start="20261211140000 +0000" stop="20261211150000 +0000" channel="vantage-music">
-    <title>Vantage Rocks</title>
-    <desc>The best rock hits from the past to today.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vantagerocks.png" />
-  </programme>
-  <programme start="20261211150000 +0000" stop="20261211160000 +0000" channel="vantage-music">
-    <title>Dance With Vantage</title>
-    <desc>One hour of non-stop dance to end your work day.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dancewithvantage.png" />
-  </programme>
-  <programme start="20261211160000 +0000" stop="20261211170000 +0000" channel="vantage-music">
-    <title>Vantage beatz</title>
-    <category lang="en">Music</category>
-  </programme>
-  <programme start="20261211170000 +0000" stop="20261211180000 +0000" channel="vantage-music">
-    <title>The 80's</title>
-    <desc>The start of the music video era, with 80's classics not to be forgotten as well as some you probably have forgotten (for good reason!).</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/itsthe80s.png" />
-  </programme>
-  <programme start="20261211180000 +0000" stop="20261211190000 +0000" channel="vantage-music">
-    <title>The 90's</title>
-    <desc>Britpop, Jamming basslines, Catchy pop, forgotten boy bands with a bit of hip hop. It's the 90's baby.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the90s.png" />
-  </programme>
-  <programme start="20261211190000 +0000" stop="20261211200000 +0000" channel="vantage-music">
-    <title>The 00's</title>
-    <desc>A mix of the hits of 2000's along with some more lesser known artists.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/ultimate2k.png" />
-  </programme>
-  <programme start="20261211200000 +0000" stop="20261211210000 +0000" channel="vantage-music">
-    <title>brand:new</title>
-    <sub-title lang="en">Episode #0038</sub-title>
-    <desc>A look at this weeks latest music video releases.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/brandnew.png" />
-    <previously-shown />
-  </programme>
-  <programme start="20261211210000 +0000" stop="20261211230000 +0000" channel="vantage-music">
-    <title>Clubzone</title>
-    <sub-title lang="en">Episode #0059</sub-title>
-    <desc>Two hours of club music to get your night going</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/clubzone.png" />
-    <new />
-  </programme>
-  <programme start="20261211230000 +0000" stop="20261212010000 +0000" channel="vantage-music">
-    <title>Partyzone</title>
-    <sub-title lang="en">Episode #0057</sub-title>
-    <desc>Party all night long with two hours of new and old dance, electronic and trance</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/partyzone.jpg" />
-    <new />
-  </programme>
-  <programme start="20261212010000 +0000" stop="20261212020000 +0000" channel="vantage-music">
-    <title>Chillout Zone</title>
-    <sub-title lang="en">Episode #0034</sub-title>
-    <desc>It's time to deleve into the underground world of electronic music and bizzare, chill videos.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/chillout.png" />
-    <new />
-  </programme>
-  <programme start="20261212020000 +0000" stop="20261212040000 +0000" channel="vantage-music">
-    <title>Dance With Vantage</title>
-    <desc>Two hours of non-stop dance to end your night.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dancewithvantage.png" />
-  </programme>
-  <programme start="20261212040000 +0000" stop="20261212080000 +0000" channel="vantage-music">
-    <title>Breakfast with Vantage Music</title>
-    <desc>Get ready for your day with Vantage Music</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/breakfast.png" />
-  </programme>
-  <programme start="20261212080000 +0000" stop="20261212090000 +0000" channel="vantage-music">
-    <title>The 80's</title>
-    <desc>The start of the music video era, with 80's classics not to be forgotten as well as some you probably have forgotten (for good reason!).</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/itsthe80s.png" />
-  </programme>
-  <programme start="20261212090000 +0000" stop="20261212100000 +0000" channel="vantage-music">
-    <title>The 90's</title>
-    <desc>Britpop, Jamming basslines, Catchy pop, forgotten boy bands with a bit of hip hop. It's the 90's baby.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the90s.png" />
-  </programme>
-  <programme start="20261212100000 +0000" stop="20261212110000 +0000" channel="vantage-music">
-    <title>The 00's</title>
-    <desc>A mix of the hits of 2000's along with some more lesser known artists.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/ultimate2k.png" />
-  </programme>
-  <programme start="20261212110000 +0000" stop="20261212120000 +0000" channel="vantage-music">
-    <title>The 10's</title>
-    <desc>The decade of an explosive rise in EDM and viral streaming videos, we explore what the 2010 decade offered in music.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/nothingbut10s.png" />
-  </programme>
-  <programme start="20261212120000 +0000" stop="20261212123000 +0000" channel="vantage-music">
-    <title>The 20's</title>
-    <desc>Playing nothing but songs from the current decade and fresh releases.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the20s.png" />
-  </programme>
-  <programme start="20261212123000 +0000" stop="20261212134500 +0000" channel="vantage-music">
-    <title>Retro Charts</title>
-    <sub-title lang="en">12th December 2008</sub-title>
-    <desc>Take a blast though a specific week of chart history. Retro Charts plays the top 20 of a specific week &amp; year.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/retrocharts.png" />
-    <previously-shown />
-  </programme>
-  <programme start="20261212134500 +0000" stop="20261212140000 +0000" channel="vantage-music">
-    <title>3 From 1</title>
-    <desc>Featuring three theme connected tracks or three from one artist.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/3from1.png" />
-  </programme>
-  <programme start="20261212140000 +0000" stop="20261212160000 +0000" channel="vantage-music">
-    <title>Rockzone</title>
-    <sub-title lang="en">Episode #0044</sub-title>
-    <desc>Your place for new rock videos, classic rock, heavy metal screamers and hard rock anthems.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/rockzone.png" />
-    <previously-shown />
-  </programme>
-  <programme start="20261212160000 +0000" stop="20261212170000 +0000" channel="vantage-music">
-    <title>Vantage Yearbook</title>
-    <sub-title lang="en">Year of 2004</sub-title>
-    <desc>See the the most common faces in music from a specific year.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vantage_yearbook.png" />
-    <new />
-  </programme>
-  <programme start="20261212170000 +0000" stop="20261212190000 +0000" channel="vantage-music">
-    <title>Vantage Review</title>
-    <sub-title lang="en">2026 in Music: Pop</sub-title>
-    <desc>Join us as we review the freshest hits of the last year with a handpicked selection of choices.</desc>
-    <category lang="en">Music</category>
-    <new />
-  </programme>
-  <programme start="20261212190000 +0000" stop="20261212210000 +0000" channel="vantage-music">
-    <title>Retro Charts</title>
-    <sub-title lang="en">12th December 1996</sub-title>
-    <desc>Take a blast though a specific week of chart history. Retro Charts plays the top 20 of a specific week &amp; year.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/retrocharts.png" />
-    <new />
-  </programme>
-  <programme start="20261212210000 +0000" stop="20261212230000 +0000" channel="vantage-music">
-    <title>Clubzone</title>
-    <sub-title lang="en">Episode #0058</sub-title>
-    <desc>Two hours of club music to get your night going</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/clubzone.png" />
-    <previously-shown />
-  </programme>
-  <programme start="20261212230000 +0000" stop="20261213010000 +0000" channel="vantage-music">
-    <title>Partyzone</title>
-    <sub-title lang="en">Episode #0056</sub-title>
-    <desc>Party all night long with two hours of new and old dance, electronic and trance</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/partyzone.jpg" />
-    <previously-shown />
-  </programme>
-  <programme start="20261213010000 +0000" stop="20261213040000 +0000" channel="vantage-music">
-    <title>The Afterparty</title>
-    <desc>The night's young! We got your dance music needs covered all night long on the afterparty.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/afterparty.png" />
-  </programme>
-  <programme start="20261213040000 +0000" stop="20261213080000 +0000" channel="vantage-music">
-    <title>Breakfast with Vantage Music</title>
-    <desc>Get ready for your day with Vantage Music</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/breakfast.png" />
-  </programme>
-  <programme start="20261213080000 +0000" stop="20261213090000 +0000" channel="vantage-music">
-    <title>The 80's</title>
-    <desc>The start of the music video era, with 80's classics not to be forgotten as well as some you probably have forgotten (for good reason!).</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/itsthe80s.png" />
-  </programme>
-  <programme start="20261213090000 +0000" stop="20261213100000 +0000" channel="vantage-music">
-    <title>The 90's</title>
-    <desc>Britpop, Jamming basslines, Catchy pop, forgotten boy bands with a bit of hip hop. It's the 90's baby.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the90s.png" />
-  </programme>
-  <programme start="20261213100000 +0000" stop="20261213110000 +0000" channel="vantage-music">
-    <title>The 00's</title>
-    <desc>A mix of the hits of 2000's along with some more lesser known artists.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/ultimate2k.png" />
-  </programme>
-  <programme start="20261213110000 +0000" stop="20261213120000 +0000" channel="vantage-music">
-    <title>The 10's</title>
-    <desc>The decade of an explosive rise in EDM and viral streaming videos, we explore what the 2010 decade offered in music.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/nothingbut10s.png" />
-  </programme>
-  <programme start="20261213120000 +0000" stop="20261213123000 +0000" channel="vantage-music">
-    <title>The 20's</title>
-    <desc>Playing nothing but songs from the current decade and fresh releases.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the20s.png" />
-  </programme>
-  <programme start="20261213123000 +0000" stop="20261213134500 +0000" channel="vantage-music">
-    <title>Retro Charts</title>
-    <sub-title lang="en">13th December 1996</sub-title>
-    <desc>Take a blast though a specific week of chart history. Retro Charts plays the top 20 of a specific week &amp; year.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/retrocharts.png" />
-    <previously-shown />
-  </programme>
-  <programme start="20261213134500 +0000" stop="20261213140000 +0000" channel="vantage-music">
-    <title>3 From 1</title>
-    <desc>Featuring three theme connected tracks or three from one artist.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/3from1.png" />
-  </programme>
-  <programme start="20261213140000 +0000" stop="20261213150000 +0000" channel="vantage-music">
-    <title>brand:new</title>
-    <sub-title lang="en">Episode #0038</sub-title>
-    <desc>The start of the music video era, with 80's classics not to be forgotten as well as some you probably have forgotten (for good reason!).</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/brandnew.png" />
-    <previously-shown />
-  </programme>
-  <programme start="20261213150000 +0000" stop="20261213160000 +0000" channel="vantage-music">
-    <title>Alternative Classics</title>
-    <sub-title lang="en">Episode #0010</sub-title>
-    <desc>A collection of iconic alternative, indie, and grunge music videos.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/alternativeclassics.png" />
-    <new />
-  </programme>
-  <programme start="20261213160000 +0000" stop="20261213180000 +0000" channel="vantage-music">
-    <title>Alternative Planet</title>
-    <sub-title lang="en">Episode #0028</sub-title>
-    <desc>Two hours dedicated to new and old alternative music.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/alt_planet.png" />
-    <previously-shown />
-  </programme>
-  <programme start="20261213180000 +0000" stop="20261213190000 +0000" channel="vantage-music">
-    <title>music</title>
-    <sub-title lang="en">Episode #0005</sub-title>
-    <desc>Exploring "music" and their videos.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/musictheshow.png" />
-    <previously-shown />
-  </programme>
-  <programme start="20261213190000 +0000" stop="20261213200000 +0000" channel="vantage-music">
-    <title>Vantage Jamz</title>
-    <sub-title lang="en">Episode #0031</sub-title>
-    <desc>From classic hip-hop to the newest rap beats, Vantage Raps has you covered for an hour of rap &amp; hip-hop music.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vantageraps.png" />
-    <previously-shown />
-  </programme>
-  <programme start="20261213200000 +0000" stop="20261213210000 +0000" channel="vantage-music">
-    <title>Vantage Romance</title>
-    <sub-title lang="en">Episode #0010</sub-title>
-    <desc>Get in the evening mood with relaxing soft love songs.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vantageromance.png" />
-    <new />
-  </programme>
-  <programme start="20261213210000 +0000" stop="20261213220000 +0000" channel="vantage-music">
-    <title>Vantage Velvet</title>
-    <sub-title lang="en">Episode #0033</sub-title>
-    <desc>Smooth slow jams, R&amp;B and sexy videos to finalise your evening.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vvelvet.png" />
-    <new />
-  </programme>
-  <programme start="20261213220000 +0000" stop="20261213230000 +0000" channel="vantage-music">
-    <title>Made In...</title>
-    <sub-title lang="en">France</sub-title>
-    <desc>Exploring the planet of music, here's a look at some music videos made in a specific country.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/madein.png" />
-    <new />
-  </programme>
-  <programme start="20261213230000 +0000" stop="20261214040000 +0000" channel="vantage-music">
-    <title>Night Videos</title>
-    <desc>Whether you can't sleep, doing the night shift, or just want to keep yourself awake, Vantage has non-stop commercial free music all night long.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/nightvideos.png" />
-  </programme>
   <programme start="20261214040000 +0000" stop="20261214080000 +0000" channel="vantage-music">
     <title>Breakfast with Vantage Music</title>
     <desc>Get ready for your day with Vantage Music</desc>
@@ -1592,183 +801,803 @@
     <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/madein.png" />
     <new />
   </programme>
-  <programme start="20261220230000 +0000" stop="20261221000000 +0000" channel="vantage-music">
+  <programme start="20261220230000 +0000" stop="20261221040000 +0000" channel="vantage-music">
     <title>Night Videos</title>
     <desc>Whether you can't sleep, doing the night shift, or just want to keep yourself awake, Vantage has non-stop commercial free music all night long.</desc>
     <category lang="en">Music</category>
     <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/nightvideos.png" />
   </programme>
-  <programme start="20261207010000 +0000" stop="20261207210000 +0000" channel="vantage-dance">
-    <title>Don't Stop The Dance</title>
-    <desc>Non-stop, commercial free dance music to keep you dancing all day &amp; night</desc>
+  <programme start="20261221040000 +0000" stop="20261221080000 +0000" channel="vantage-music">
+    <title>Breakfast with Vantage Music</title>
+    <desc>Get ready for your day with Vantage Music</desc>
     <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dontstopthedance.png" />
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/breakfast.png" />
   </programme>
-  <programme start="20261207210000 +0000" stop="20261207230000 +0000" channel="vantage-dance">
-    <title>The Partyzone Collection</title>
-    <desc>A selection of electronic dance music from the Partyzone show</desc>
+  <programme start="20261221080000 +0000" stop="20261221090000 +0000" channel="vantage-music">
+    <title>The 80's</title>
+    <desc>The start of the music video era, with 80's classics not to be forgotten as well as some you probably have forgotten (for good reason!).</desc>
     <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/itsthe80s.png" />
   </programme>
-  <programme start="20261207230000 +0000" stop="20261208010000 +0000" channel="vantage-dance">
-    <title>Don't Stop The Dance</title>
-    <desc>Non-stop, commercial free dance music to keep you dancing all day &amp; night</desc>
+  <programme start="20261221090000 +0000" stop="20261221100000 +0000" channel="vantage-music">
+    <title>The 90's</title>
+    <desc>Britpop, Jamming basslines, Catchy pop, forgotten boy bands with a bit of hip hop. It's the 90's baby.</desc>
     <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dontstopthedance.png" />
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the90s.png" />
   </programme>
-  <programme start="20261208010000 +0000" stop="20261208210000 +0000" channel="vantage-dance">
-    <title>Don't Stop The Dance</title>
-    <desc>Non-stop, commercial free dance music to keep you dancing all day &amp; night</desc>
+  <programme start="20261221100000 +0000" stop="20261221110000 +0000" channel="vantage-music">
+    <title>The 00's</title>
+    <desc>A mix of the hits of 2000's along with some more lesser known artists.</desc>
     <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dontstopthedance.png" />
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/ultimate2k.png" />
   </programme>
-  <programme start="20261208210000 +0000" stop="20261208230000 +0000" channel="vantage-dance">
-    <title>The Partyzone Collection</title>
-    <desc>A selection of electronic dance music from the Partyzone show</desc>
+  <programme start="20261221110000 +0000" stop="20261221120000 +0000" channel="vantage-music">
+    <title>The 10's</title>
+    <desc>The decade of an explosive rise in EDM and viral streaming videos, we explore what the 2010 decade offered in music.</desc>
     <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/nothingbut10s.png" />
   </programme>
-  <programme start="20261208230000 +0000" stop="20261209010000 +0000" channel="vantage-dance">
-    <title>Don't Stop The Dance</title>
-    <desc>Non-stop, commercial free dance music to keep you dancing all day &amp; night</desc>
+  <programme start="20261221120000 +0000" stop="20261221123000 +0000" channel="vantage-music">
+    <title>The 20's</title>
+    <desc>Playing nothing but songs from the current decade and fresh releases.</desc>
     <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dontstopthedance.png" />
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the20s.png" />
   </programme>
-  <programme start="20261209010000 +0000" stop="20261209210000 +0000" channel="vantage-dance">
-    <title>Don't Stop The Dance</title>
-    <desc>Non-stop, commercial free dance music to keep you dancing all day &amp; night</desc>
+  <programme start="20261221123000 +0000" stop="20261221134500 +0000" channel="vantage-music">
+    <title>European Top 20</title>
+    <sub-title lang="en">7th December 2008</sub-title>
+    <desc>A rundown of the top playing hits across the EU, compiled by our partners at top40-charts.com</desc>
     <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dontstopthedance.png" />
-  </programme>
-  <programme start="20261209210000 +0000" stop="20261209230000 +0000" channel="vantage-dance">
-    <title>The Partyzone Collection</title>
-    <desc>A selection of electronic dance music from the Partyzone show</desc>
-    <category lang="en">Music</category>
-  </programme>
-  <programme start="20261209230000 +0000" stop="20261210010000 +0000" channel="vantage-dance">
-    <title>Don't Stop The Dance</title>
-    <desc>Non-stop, commercial free dance music to keep you dancing all day &amp; night</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dontstopthedance.png" />
-  </programme>
-  <programme start="20261210010000 +0000" stop="20261210210000 +0000" channel="vantage-dance">
-    <title>Don't Stop The Dance</title>
-    <desc>Non-stop, commercial free dance music to keep you dancing all day &amp; night</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dontstopthedance.png" />
-  </programme>
-  <programme start="20261210210000 +0000" stop="20261210230000 +0000" channel="vantage-dance">
-    <title>The Partyzone Collection</title>
-    <desc>A selection of electronic dance music from the Partyzone show</desc>
-    <category lang="en">Music</category>
-  </programme>
-  <programme start="20261210230000 +0000" stop="20261211010000 +0000" channel="vantage-dance">
-    <title>Don't Stop The Dance</title>
-    <desc>Non-stop, commercial free dance music to keep you dancing all day &amp; night</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dontstopthedance.png" />
-  </programme>
-  <programme start="20261211010000 +0000" stop="20261211190000 +0000" channel="vantage-dance">
-    <title>Don't Stop The Dance</title>
-    <desc>Non-stop, commercial free dance music to keep you dancing all day &amp; night</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dontstopthedance.png" />
-  </programme>
-  <programme start="20261211190000 +0000" stop="20261211210000 +0000" channel="vantage-dance">
-    <title>Vantage Club Classics</title>
-    <sub-title lang="en">Simulcast from Vantage Classic</sub-title>
-    <desc>The biggest classic house, trance, and electronic dance floor anthems from the golden era of clubbing.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/clubclassics.jpg" />
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/eurotop20.png" />
     <new />
   </programme>
-  <programme start="20261211210000 +0000" stop="20261211230000 +0000" channel="vantage-dance">
+  <programme start="20261221134500 +0000" stop="20261221140000 +0000" channel="vantage-music">
+    <title>3 From 1</title>
+    <desc>Featuring three theme connected tracks or three from one artist.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/3from1.png" />
+  </programme>
+  <programme start="20261221140000 +0000" stop="20261221150000 +0000" channel="vantage-music">
+    <title>Vantage Rocks</title>
+    <desc>The best rock hits from the past to today.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vantagerocks.png" />
+  </programme>
+  <programme start="20261221150000 +0000" stop="20261221160000 +0000" channel="vantage-music">
+    <title>Dance With Vantage</title>
+    <desc>One hour of non-stop dance to end your work day.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dancewithvantage.png" />
+  </programme>
+  <programme start="20261221160000 +0000" stop="20261221170000 +0000" channel="vantage-music">
+    <title>Vantage beatz</title>
+    <category lang="en">Music</category>
+    <new />
+  </programme>
+  <programme start="20261221170000 +0000" stop="20261221180000 +0000" channel="vantage-music">
+    <title>The 80's</title>
+    <desc>The start of the music video era, with 80's classics not to be forgotten as well as some you probably have forgotten (for good reason!).</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/itsthe80s.png" />
+  </programme>
+  <programme start="20261221180000 +0000" stop="20261221190000 +0000" channel="vantage-music">
+    <title>The 90's</title>
+    <desc>Britpop, Jamming basslines, Catchy pop, forgotten boy bands with a bit of hip hop. It's the 90's baby.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the90s.png" />
+  </programme>
+  <programme start="20261221190000 +0000" stop="20261221200000 +0000" channel="vantage-music">
+    <title>The 00's</title>
+    <desc>A mix of the hits of 2000's along with some more lesser known artists.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/ultimate2k.png" />
+  </programme>
+  <programme start="20261221200000 +0000" stop="20261221210000 +0000" channel="vantage-music">
+    <title>The 10's</title>
+    <desc>The decade of an explosive rise in EDM and viral streaming videos, we explore what the 2010 decade offered in music.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/nothingbut10s.png" />
+  </programme>
+  <programme start="20261221210000 +0000" stop="20261221220000 +0000" channel="vantage-music">
+    <title>The 20's</title>
+    <desc>Playing nothing but songs from the current decade and fresh releases.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the20s.png" />
+  </programme>
+  <programme start="20261221220000 +0000" stop="20261221230000 +0000" channel="vantage-music">
+    <title>brand:new</title>
+    <sub-title lang="en">Episode #0039</sub-title>
+    <desc>A look at this weeks latest music video releases.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/brandnew.png" />
+    <new />
+  </programme>
+  <programme start="20261221230000 +0000" stop="20261222040000 +0000" channel="vantage-music">
+    <title>Night Videos</title>
+    <desc>Whether you can't sleep, doing the night shift, or even if you just want to keep yourself awake, Vantage has non-stop commercial free music all night long.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/nightvideos.png" />
+  </programme>
+  <programme start="20261222040000 +0000" stop="20261222080000 +0000" channel="vantage-music">
+    <title>Breakfast with Vantage Music</title>
+    <desc>Get ready for your day with Vantage Music</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/breakfast.png" />
+  </programme>
+  <programme start="20261222080000 +0000" stop="20261222090000 +0000" channel="vantage-music">
+    <title>The 80's</title>
+    <desc>The start of the music video era, with 80's classics not to be forgotten as well as some you probably have forgotten (for good reason!).</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/itsthe80s.png" />
+  </programme>
+  <programme start="20261222090000 +0000" stop="20261222100000 +0000" channel="vantage-music">
+    <title>The 90's</title>
+    <desc>Britpop, Jamming basslines, Catchy pop, forgotten boy bands with a bit of hip hop. It's the 90's baby.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the90s.png" />
+  </programme>
+  <programme start="20261222100000 +0000" stop="20261222110000 +0000" channel="vantage-music">
+    <title>The 00's</title>
+    <desc>A mix of the hits of 2000's along with some more lesser known artists.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/ultimate2k.png" />
+  </programme>
+  <programme start="20261222110000 +0000" stop="20261222120000 +0000" channel="vantage-music">
+    <title>The 10's</title>
+    <desc>The decade of an explosive rise in EDM and viral streaming videos, we explore what the 2010 decade offered in music.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/nothingbut10s.png" />
+  </programme>
+  <programme start="20261222120000 +0000" stop="20261222123000 +0000" channel="vantage-music">
+    <title>The 20's</title>
+    <desc>Playing nothing but songs from the current decade and fresh releases.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the20s.png" />
+  </programme>
+  <programme start="20261222123000 +0000" stop="20261222134500 +0000" channel="vantage-music">
+    <title>US Top 20</title>
+    <desc>A dive in to the top 20 songs playing in the United States, Compiled by our partners at top40-charts.com</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/ustop20.jpg" />
+    <new />
+  </programme>
+  <programme start="20261222134500 +0000" stop="20261222140000 +0000" channel="vantage-music">
+    <title>3 From 1</title>
+    <desc>https://vantage-resources.lulzy.eu/epg_thumbs/3from1.png</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/3from1.png" />
+  </programme>
+  <programme start="20261222140000 +0000" stop="20261222150000 +0000" channel="vantage-music">
+    <title>Vantage Rocks</title>
+    <desc>The best rock hits from the past to today.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vantagerocks.png" />
+  </programme>
+  <programme start="20261222150000 +0000" stop="20261222160000 +0000" channel="vantage-music">
+    <title>Dance With Vantage</title>
+    <desc>One hour of non-stop dance to end your work day.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dancewithvantage.png" />
+  </programme>
+  <programme start="20261222160000 +0000" stop="20261222170000 +0000" channel="vantage-music">
+    <title>Vantage beatz</title>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261222170000 +0000" stop="20261222180000 +0000" channel="vantage-music">
+    <title>The 80's</title>
+    <desc>The start of the music video era, with 80's classics not to be forgotten as well as some you probably have forgotten (for good reason!).</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/itsthe80s.png" />
+  </programme>
+  <programme start="20261222180000 +0000" stop="20261222190000 +0000" channel="vantage-music">
+    <title>The 90's</title>
+    <desc>Britpop, Jamming basslines, Catchy pop, forgotten boy bands with a bit of hip hop. It's the 90's baby.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the90s.png" />
+  </programme>
+  <programme start="20261222190000 +0000" stop="20261222200000 +0000" channel="vantage-music">
+    <title>The 00's</title>
+    <desc>A mix of the hits of 2000's along with some more lesser known artists.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/ultimate2k.png" />
+  </programme>
+  <programme start="20261222200000 +0000" stop="20261222210000 +0000" channel="vantage-music">
+    <title>Vantage Yearbook</title>
+    <sub-title lang="en">Year of 2004</sub-title>
+    <desc>See the the most common faces in music from a specific year.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vantage_yearbook.png" />
+    <previously-shown />
+  </programme>
+  <programme start="20261222210000 +0000" stop="20261222230000 +0000" channel="vantage-music">
+    <title>Alternative Planet</title>
+    <sub-title lang="en">Episode #0029</sub-title>
+    <desc>Two hours dedicated to new and old alternative music.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/alt_planet.png" />
+    <new />
+  </programme>
+  <programme start="20261222230000 +0000" stop="20261223040000 +0000" channel="vantage-music">
+    <title>Night Videos</title>
+    <desc>Whether you can't sleep, doing the night shift, or even if you just want to keep yourself awake, Vantage has non-stop commercial free music all night long.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/nightvideos.png" />
+  </programme>
+  <programme start="20261223040000 +0000" stop="20261223080000 +0000" channel="vantage-music">
+    <title>Breakfast with Vantage Music</title>
+    <desc>Get ready for your day with Vantage Music</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/breakfast.png" />
+  </programme>
+  <programme start="20261223080000 +0000" stop="20261223090000 +0000" channel="vantage-music">
+    <title>The 80's</title>
+    <desc>The start of the music video era, with 80's classics not to be forgotten as well as some you probably have forgotten (for good reason!).</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/itsthe80s.png" />
+  </programme>
+  <programme start="20261223090000 +0000" stop="20261223100000 +0000" channel="vantage-music">
+    <title>The 90's</title>
+    <desc>Britpop, Jamming basslines, Catchy pop, forgotten boy bands with a bit of hip hop. It's the 90's baby.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the90s.png" />
+  </programme>
+  <programme start="20261223100000 +0000" stop="20261223110000 +0000" channel="vantage-music">
+    <title>The 00's</title>
+    <desc>A mix of the hits of 2000's along with some more lesser known artists.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/ultimate2k.png" />
+  </programme>
+  <programme start="20261223110000 +0000" stop="20261223120000 +0000" channel="vantage-music">
+    <title>The 10's</title>
+    <desc>The decade of an explosive rise in EDM and viral streaming videos, we explore what the 2010 decade offered in music.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/nothingbut10s.png" />
+  </programme>
+  <programme start="20261223120000 +0000" stop="20261223123000 +0000" channel="vantage-music">
+    <title>The 20's</title>
+    <desc>Playing nothing but songs from the current decade and fresh releases.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the20s.png" />
+  </programme>
+  <programme start="20261223123000 +0000" stop="20261223134500 +0000" channel="vantage-music">
+    <title>UK Top 20</title>
+    <desc>Check in with the latest in the charts from the UK, Compiled by our partners at top40-charts.com</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/uktop20.jpg" />
+    <new />
+  </programme>
+  <programme start="20261223134500 +0000" stop="20261223140000 +0000" channel="vantage-music">
+    <title>3 From 1</title>
+    <desc>Featuring three theme caconnected tracks or three from one artist.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/3from1.png" />
+  </programme>
+  <programme start="20261223140000 +0000" stop="20261223150000 +0000" channel="vantage-music">
+    <title>Vantage Rocks</title>
+    <desc>The best rock hits from the past to today.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vantagerocks.png" />
+  </programme>
+  <programme start="20261223150000 +0000" stop="20261223160000 +0000" channel="vantage-music">
+    <title>Dance With Vantage</title>
+    <desc>One hour of non-stop dance to end your work day.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dancewithvantage.png" />
+  </programme>
+  <programme start="20261223160000 +0000" stop="20261223170000 +0000" channel="vantage-music">
+    <title>Vantage beatz</title>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261223170000 +0000" stop="20261223180000 +0000" channel="vantage-music">
+    <title>The 80's</title>
+    <desc>The start of the music video era, with 80's classics not to be forgotten as well as some you probably have forgotten (for good reason!).</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/itsthe80s.png" />
+  </programme>
+  <programme start="20261223180000 +0000" stop="20261223190000 +0000" channel="vantage-music">
+    <title>The 90's</title>
+    <desc>Britpop, Jamming basslines, Catchy pop, forgotten boy bands with a bit of hip hop. It's the 90's baby.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the90s.png" />
+  </programme>
+  <programme start="20261223190000 +0000" stop="20261223200000 +0000" channel="vantage-music">
+    <title>The 00's</title>
+    <desc>A mix of the hits of 2000's along with some more lesser known artists.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/ultimate2k.png" />
+  </programme>
+  <programme start="20261223200000 +0000" stop="20261223210000 +0000" channel="vantage-music">
+    <title>Vantage Romance</title>
+    <sub-title lang="en">Episode #0013</sub-title>
+    <desc>Get in the evening mood with relaxing soft love songs.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vantageromance.png" />
+    <previously-shown />
+  </programme>
+  <programme start="20261223210000 +0000" stop="20261223220000 +0000" channel="vantage-music">
+    <title>Vantage Jamz</title>
+    <sub-title lang="en">Episode #0032</sub-title>
+    <desc>From classic hip-hop to the newest rap beats, Vantage Raps has you covered for an hour of rap &amp; hip-hop music.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vantageraps.png" />
+    <new />
+  </programme>
+  <programme start="20261223220000 +0000" stop="20261223230000 +0000" channel="vantage-music">
+    <title>Vantage Velvet</title>
+    <sub-title lang="en">Episode #0033</sub-title>
+    <desc>Smooth slow jams, R&amp;B and sexy videos to finalise your evening.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vvelvet.png" />
+    <previously-shown />
+  </programme>
+  <programme start="20261223230000 +0000" stop="20261224010000 +0000" channel="vantage-music">
+    <title>Night Videos</title>
+    <desc>Whether you can't sleep, doing the night shift, or even if you just want to keep yourself awake, Vantage has non-stop commercial free music all night long.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/nightvideos.png" />
+  </programme>
+  <programme start="20261224010000 +0000" stop="20261224020000 +0000" channel="vantage-music">
+    <title>music</title>
+    <sub-title lang="en">Episode #0005</sub-title>
+    <desc>Exploring "music" and their videos.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/musictheshow.png" />
+    <new />
+  </programme>
+  <programme start="20261224020000 +0000" stop="20261224040000 +0000" channel="vantage-music">
+    <title>Retro Charts</title>
+    <sub-title lang="en">12th December 2008</sub-title>
+    <desc>Take a blast though a specific week of chart history. Retro Charts plays the top 20 of a specific week &amp; year.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/retrocharts.png" />
+    <previously-shown />
+  </programme>
+  <programme start="20261224040000 +0000" stop="20261224080000 +0000" channel="vantage-music">
+    <title>Breakfast with Vantage Music</title>
+    <desc>Get ready for your day with Vantage Music</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/breakfast.png" />
+  </programme>
+  <programme start="20261224080000 +0000" stop="20261224090000 +0000" channel="vantage-music">
+    <title>The 80's</title>
+    <desc>The start of the music video era, with 80's classics not to be forgotten as well as some you probably have forgotten (for good reason!).</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/itsthe80s.png" />
+  </programme>
+  <programme start="20261224090000 +0000" stop="20261224100000 +0000" channel="vantage-music">
+    <title>The 90's</title>
+    <desc>Britpop, Jamming basslines, Catchy pop, forgotten boy bands with a bit of hip hop. It's the 90's baby.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the90s.png" />
+  </programme>
+  <programme start="20261224100000 +0000" stop="20261224110000 +0000" channel="vantage-music">
+    <title>The 00's</title>
+    <desc>A mix of the hits of 2000's along with some more lesser known artists.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/ultimate2k.png" />
+  </programme>
+  <programme start="20261224110000 +0000" stop="20261224120000 +0000" channel="vantage-music">
+    <title>The 10's</title>
+    <desc>The decade of an explosive rise in EDM and viral streaming videos, we explore what the 2010 decade offered in music.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/nothingbut10s.png" />
+  </programme>
+  <programme start="20261224120000 +0000" stop="20261224123000 +0000" channel="vantage-music">
+    <title>The 20's</title>
+    <desc>Playing nothing but songs from the current decade and fresh releases.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the20s.png" />
+  </programme>
+  <programme start="20261224123000 +0000" stop="20261224134500 +0000" channel="vantage-music">
+    <title>Australian Top 20</title>
+    <desc>The most played songs from the land down under.</desc>
+    <category lang="en">Music</category>
+    <new />
+  </programme>
+  <programme start="20261224134500 +0000" stop="20261224140000 +0000" channel="vantage-music">
+    <title>3 From 1</title>
+    <desc>Featuring three theme connected tracks or three from one artist.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/3from1.png" />
+  </programme>
+  <programme start="20261224140000 +0000" stop="20261224150000 +0000" channel="vantage-music">
+    <title>Vantage Rocks</title>
+    <desc>The best rock hits from the past to today.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vantagerocks.png" />
+  </programme>
+  <programme start="20261224150000 +0000" stop="20261224160000 +0000" channel="vantage-music">
+    <title>Dance With Vantage</title>
+    <desc>One hour of non-stop dance to end your work day.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dancewithvantage.png" />
+  </programme>
+  <programme start="20261224160000 +0000" stop="20261224170000 +0000" channel="vantage-music">
+    <title>Vantage beatz</title>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261224170000 +0000" stop="20261224180000 +0000" channel="vantage-music">
+    <title>The 80's</title>
+    <desc>The start of the music video era, with 80's classics not to be forgotten as well as some you probably have forgotten (for good reason!).</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/itsthe80s.png" />
+  </programme>
+  <programme start="20261224180000 +0000" stop="20261224190000 +0000" channel="vantage-music">
+    <title>The 90's</title>
+    <desc>Britpop, Jamming basslines, Catchy pop, forgotten boy bands with a bit of hip hop. It's the 90's baby.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the90s.png" />
+  </programme>
+  <programme start="20261224190000 +0000" stop="20261224200000 +0000" channel="vantage-music">
+    <title>The 00's</title>
+    <desc>A mix of the hits of 2000's along with some more lesser known artists.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/ultimate2k.png" />
+  </programme>
+  <programme start="20261224200000 +0000" stop="20261224210000 +0000" channel="vantage-music">
+    <title>Vantage Jukebox</title>
+    <sub-title lang="en">Episode #0041</sub-title>
+    <desc>Drop a coin in the slot, it's your turn on the Vantage jukebox. Playing your requests from the week + live via vantagetv.eu</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vantage_jukebox.jpg" />
+    <new />
+  </programme>
+  <programme start="20261224210000 +0000" stop="20261224230000 +0000" channel="vantage-music">
+    <title>Rockzone</title>
+    <sub-title lang="en">Episode #0046</sub-title>
+    <desc>Your place for new rock videos, classic rock, heavy metal screamers and hard rock anthems.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/rockzone.png" />
+    <new />
+  </programme>
+  <programme start="20261224230000 +0000" stop="20261225040000 +0000" channel="vantage-music">
+    <title>Night Videos</title>
+    <desc>Whether you can't sleep, doing the night shift, or even if you just want to keep yourself awake, Vantage has non-stop commercial free music all night long.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/nightvideos.png" />
+  </programme>
+  <programme start="20261225040000 +0000" stop="20261225080000 +0000" channel="vantage-music">
+    <title>Breakfast with Vantage Music</title>
+    <desc>Get ready for your day with Vantage Music</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/breakfast.png" />
+  </programme>
+  <programme start="20261225080000 +0000" stop="20261225090000 +0000" channel="vantage-music">
+    <title>The 80's</title>
+    <desc>The start of the music video era, with 80's classics not to be forgotten as well as some you probably have forgotten (for good reason!).</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/itsthe80s.png" />
+  </programme>
+  <programme start="20261225090000 +0000" stop="20261225100000 +0000" channel="vantage-music">
+    <title>The 90's</title>
+    <desc>Britpop, Jamming basslines, Catchy pop, forgotten boy bands with a bit of hip hop. It's the 90's baby.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the90s.png" />
+  </programme>
+  <programme start="20261225100000 +0000" stop="20261225110000 +0000" channel="vantage-music">
+    <title>The 00's</title>
+    <desc>A mix of the hits of 2000's along with some more lesser known artists.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/ultimate2k.png" />
+  </programme>
+  <programme start="20261225110000 +0000" stop="20261225120000 +0000" channel="vantage-music">
+    <title>The 10's</title>
+    <desc>The decade of an explosive rise in EDM and viral streaming videos, we explore what the 2010 decade offered in music.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/nothingbut10s.png" />
+  </programme>
+  <programme start="20261225120000 +0000" stop="20261225123000 +0000" channel="vantage-music">
+    <title>The 20's</title>
+    <desc>Playing nothing but songs from the current decade and fresh releases.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the20s.png" />
+  </programme>
+  <programme start="20261225123000 +0000" stop="20261225134500 +0000" channel="vantage-music">
+    <title>New Zealand Top 20</title>
+    <desc>A rundown of the Top 20 chart hits from over 17,000km away.</desc>
+    <category lang="en">Music</category>
+    <new />
+  </programme>
+  <programme start="20261225134500 +0000" stop="20261225140000 +0000" channel="vantage-music">
+    <title>3 From 1</title>
+    <desc>Featuring three theme connected tracks or three from one artist.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/3from1.png" />
+  </programme>
+  <programme start="20261225140000 +0000" stop="20261225150000 +0000" channel="vantage-music">
+    <title>Vantage Rocks</title>
+    <desc>The best rock hits from the past to today.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vantagerocks.png" />
+  </programme>
+  <programme start="20261225150000 +0000" stop="20261225160000 +0000" channel="vantage-music">
+    <title>Dance With Vantage</title>
+    <desc>One hour of non-stop dance to end your work day.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dancewithvantage.png" />
+  </programme>
+  <programme start="20261225160000 +0000" stop="20261225170000 +0000" channel="vantage-music">
+    <title>Vantage beatz</title>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261225170000 +0000" stop="20261225180000 +0000" channel="vantage-music">
+    <title>The 80's</title>
+    <desc>The start of the music video era, with 80's classics not to be forgotten as well as some you probably have forgotten (for good reason!).</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/itsthe80s.png" />
+  </programme>
+  <programme start="20261225180000 +0000" stop="20261225190000 +0000" channel="vantage-music">
+    <title>The 90's</title>
+    <desc>Britpop, Jamming basslines, Catchy pop, forgotten boy bands with a bit of hip hop. It's the 90's baby.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the90s.png" />
+  </programme>
+  <programme start="20261225190000 +0000" stop="20261225200000 +0000" channel="vantage-music">
+    <title>The 00's</title>
+    <desc>A mix of the hits of 2000's along with some more lesser known artists.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/ultimate2k.png" />
+  </programme>
+  <programme start="20261225200000 +0000" stop="20261225210000 +0000" channel="vantage-music">
+    <title>brand:new</title>
+    <sub-title lang="en">Episode #0039</sub-title>
+    <desc>A look at this weeks latest music video releases.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/brandnew.png" />
+    <previously-shown />
+  </programme>
+  <programme start="20261225210000 +0000" stop="20261225230000 +0000" channel="vantage-music">
     <title>Clubzone</title>
-    <sub-title lang="en">Simulcast from Vantage Music</sub-title>
+    <sub-title lang="en">Episode #0060</sub-title>
     <desc>Two hours of club music to get your night going</desc>
     <category lang="en">Music</category>
     <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/clubzone.png" />
     <new />
   </programme>
-  <programme start="20261211230000 +0000" stop="20261212010000 +0000" channel="vantage-dance">
+  <programme start="20261225230000 +0000" stop="20261226010000 +0000" channel="vantage-music">
     <title>Partyzone</title>
-    <sub-title lang="en">Simulcast from Vantage Music</sub-title>
+    <sub-title lang="en">Episode #0058</sub-title>
     <desc>Party all night long with two hours of new and old dance, electronic and trance</desc>
     <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/partyzone.png" />
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/partyzone.jpg" />
     <new />
   </programme>
-  <programme start="20261212010000 +0000" stop="20261212040000 +0000" channel="vantage-dance">
-    <title>The Afterparty</title>
-    <desc>The night's young! We got your dance music needs covered all night long on the afterparty.</desc>
+  <programme start="20261226010000 +0000" stop="20261226020000 +0000" channel="vantage-music">
+    <title>Chillout Zone</title>
+    <sub-title lang="en">Episode #0035</sub-title>
+    <desc>It's time to deleve into the underground world of electronic music and bizzare, chill videos.</desc>
     <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/afterparty.png" />
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/chillout.png" />
+    <new />
   </programme>
-  <programme start="20261212040000 +0000" stop="20261212190000 +0000" channel="vantage-dance">
-    <title>Don't Stop The Dance</title>
-    <desc>Non-stop, commercial free dance music to keep you dancing all day &amp; night</desc>
+  <programme start="20261226020000 +0000" stop="20261226040000 +0000" channel="vantage-music">
+    <title>Dance With Vantage</title>
+    <desc>Two hours of non-stop dance to end your night.</desc>
     <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dontstopthedance.png" />
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dancewithvantage.png" />
   </programme>
-  <programme start="20261212190000 +0000" stop="20261212210000 +0000" channel="vantage-dance">
-    <title>Vantage Club Classics</title>
-    <sub-title lang="en">Simulcast from Vantage Classic</sub-title>
-    <desc>The biggest classic house, trance, and electronic dance floor anthems from the golden era of clubbing.</desc>
+  <programme start="20261226040000 +0000" stop="20261226080000 +0000" channel="vantage-music">
+    <title>Breakfast with Vantage Music</title>
+    <desc>Get ready for your day with Vantage Music</desc>
     <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/clubclassics.jpg" />
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/breakfast.png" />
+  </programme>
+  <programme start="20261226080000 +0000" stop="20261226090000 +0000" channel="vantage-music">
+    <title>The 80's</title>
+    <desc>The start of the music video era, with 80's classics not to be forgotten as well as some you probably have forgotten (for good reason!).</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/itsthe80s.png" />
+  </programme>
+  <programme start="20261226090000 +0000" stop="20261226100000 +0000" channel="vantage-music">
+    <title>The 90's</title>
+    <desc>Britpop, Jamming basslines, Catchy pop, forgotten boy bands with a bit of hip hop. It's the 90's baby.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the90s.png" />
+  </programme>
+  <programme start="20261226100000 +0000" stop="20261226110000 +0000" channel="vantage-music">
+    <title>The 00's</title>
+    <desc>A mix of the hits of 2000's along with some more lesser known artists.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/ultimate2k.png" />
+  </programme>
+  <programme start="20261226110000 +0000" stop="20261226120000 +0000" channel="vantage-music">
+    <title>The 10's</title>
+    <desc>The decade of an explosive rise in EDM and viral streaming videos, we explore what the 2010 decade offered in music.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/nothingbut10s.png" />
+  </programme>
+  <programme start="20261226120000 +0000" stop="20261226123000 +0000" channel="vantage-music">
+    <title>The 20's</title>
+    <desc>Playing nothing but songs from the current decade and fresh releases.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the20s.png" />
+  </programme>
+  <programme start="20261226123000 +0000" stop="20261226134500 +0000" channel="vantage-music">
+    <title>Retro Charts</title>
+    <sub-title lang="en">19th December 2009</sub-title>
+    <desc>Take a blast though a specific week of chart history. Retro Charts plays the top 20 of a specific week &amp; year.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/retrocharts.png" />
     <previously-shown />
   </programme>
-  <programme start="20261212210000 +0000" stop="20261212230000 +0000" channel="vantage-dance">
+  <programme start="20261226134500 +0000" stop="20261226140000 +0000" channel="vantage-music">
+    <title>3 From 1</title>
+    <desc>Featuring three theme connected tracks or three from one artist.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/3from1.png" />
+  </programme>
+  <programme start="20261226140000 +0000" stop="20261226160000 +0000" channel="vantage-music">
+    <title>Rockzone</title>
+    <sub-title lang="en">Episode #0045</sub-title>
+    <desc>Your place for new rock videos, classic rock, heavy metal screamers and hard rock anthems.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/rockzone.png" />
+    <previously-shown />
+  </programme>
+  <programme start="20261226160000 +0000" stop="20261226170000 +0000" channel="vantage-music">
+    <title>Vantage Yearbook</title>
+    <sub-title lang="en">Year of 2005</sub-title>
+    <desc>See the the most common faces in music from a specific year.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vantage_yearbook.png" />
+    <new />
+  </programme>
+  <programme start="20261226170000 +0000" stop="20261226190000 +0000" channel="vantage-music">
+    <title>Vantage Review</title>
+    <sub-title lang="en">2026 in Music: Rock</sub-title>
+    <desc>Join us as we review the freshest hits of the last year with a handpicked selection of choices.</desc>
+    <category lang="en">Music</category>
+    <new />
+  </programme>
+  <programme start="20261226190000 +0000" stop="20261226210000 +0000" channel="vantage-music">
+    <title>Retro Charts</title>
+    <sub-title lang="en">19th December 1997</sub-title>
+    <desc>Take a blast though a specific week of chart history. Retro Charts plays the top 20 of a specific week &amp; year.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/retrocharts.png" />
+    <new />
+  </programme>
+  <programme start="20261226210000 +0000" stop="20261226230000 +0000" channel="vantage-music">
     <title>Clubzone</title>
-    <sub-title lang="en">Simulcast from Vantage Music</sub-title>
+    <sub-title lang="en">Episode #0059</sub-title>
     <desc>Two hours of club music to get your night going</desc>
     <category lang="en">Music</category>
     <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/clubzone.png" />
     <previously-shown />
   </programme>
-  <programme start="20261212230000 +0000" stop="20261213010000 +0000" channel="vantage-dance">
+  <programme start="20261226230000 +0000" stop="20261227010000 +0000" channel="vantage-music">
     <title>Partyzone</title>
-    <sub-title lang="en">Simulcast from Vantage Music</sub-title>
+    <sub-title lang="en">Episode #0057</sub-title>
     <desc>Party all night long with two hours of new and old dance, electronic and trance</desc>
     <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/partyzone.png" />
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/partyzone.jpg" />
     <previously-shown />
   </programme>
-  <programme start="20261213010000 +0000" stop="20261213040000 +0000" channel="vantage-dance">
+  <programme start="20261227010000 +0000" stop="20261227040000 +0000" channel="vantage-music">
     <title>The Afterparty</title>
-    <sub-title lang="en">Simulcast from Vantage Music</sub-title>
     <desc>The night's young! We got your dance music needs covered all night long on the afterparty.</desc>
     <category lang="en">Music</category>
     <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/afterparty.png" />
   </programme>
-  <programme start="20261213040000 +0000" stop="20261213100000 +0000" channel="vantage-dance">
-    <title>Don't Stop The Dance</title>
-    <desc>Non-stop, commercial free dance music to keep you dancing all day &amp; night</desc>
+  <programme start="20261227040000 +0000" stop="20261227080000 +0000" channel="vantage-music">
+    <title>Breakfast with Vantage Music</title>
+    <desc>Get ready for your day with Vantage Music</desc>
     <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dontstopthedance.png" />
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/breakfast.png" />
   </programme>
-  <programme start="20261213100000 +0000" stop="20261213110000 +0000" channel="vantage-dance">
-    <title>Vantage Club Classics</title>
-    <sub-title lang="en">Simulcast from Vantage Classic</sub-title>
-    <desc>The biggest classic house, trance, and electronic dance floor anthems from the golden era of clubbing.</desc>
+  <programme start="20261227080000 +0000" stop="20261227090000 +0000" channel="vantage-music">
+    <title>The 80's</title>
+    <desc>The start of the music video era, with 80's classics not to be forgotten as well as some you probably have forgotten (for good reason!).</desc>
     <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/clubclassics.jpg" />
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/itsthe80s.png" />
+  </programme>
+  <programme start="20261227090000 +0000" stop="20261227100000 +0000" channel="vantage-music">
+    <title>The 90's</title>
+    <desc>Britpop, Jamming basslines, Catchy pop, forgotten boy bands with a bit of hip hop. It's the 90's baby.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the90s.png" />
+  </programme>
+  <programme start="20261227100000 +0000" stop="20261227110000 +0000" channel="vantage-music">
+    <title>The 00's</title>
+    <desc>A mix of the hits of 2000's along with some more lesser known artists.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/ultimate2k.png" />
+  </programme>
+  <programme start="20261227110000 +0000" stop="20261227120000 +0000" channel="vantage-music">
+    <title>The 10's</title>
+    <desc>The decade of an explosive rise in EDM and viral streaming videos, we explore what the 2010 decade offered in music.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/nothingbut10s.png" />
+  </programme>
+  <programme start="20261227120000 +0000" stop="20261227123000 +0000" channel="vantage-music">
+    <title>The 20's</title>
+    <desc>Playing nothing but songs from the current decade and fresh releases.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the20s.png" />
+  </programme>
+  <programme start="20261227123000 +0000" stop="20261227134500 +0000" channel="vantage-music">
+    <title>Retro Charts</title>
+    <sub-title lang="en">19th December 1997</sub-title>
+    <desc>Take a blast though a specific week of chart history. Retro Charts plays the top 20 of a specific week &amp; year.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/retrocharts.png" />
     <previously-shown />
   </programme>
-  <programme start="20261213110000 +0000" stop="20261213210000 +0000" channel="vantage-dance">
-    <title>Don't Stop The Dance</title>
-    <desc>Non-stop, commercial free dance music to keep you dancing all day &amp; night</desc>
+  <programme start="20261227134500 +0000" stop="20261227140000 +0000" channel="vantage-music">
+    <title>3 From 1</title>
+    <desc>Featuring three theme connected tracks or three from one artist.</desc>
     <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dontstopthedance.png" />
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/3from1.png" />
   </programme>
-  <programme start="20261213210000 +0000" stop="20261213230000 +0000" channel="vantage-dance">
-    <title>The Partyzone Collection</title>
-    <desc>A selection of electronic dance music from the Partyzone show</desc>
+  <programme start="20261227140000 +0000" stop="20261227150000 +0000" channel="vantage-music">
+    <title>brand:new</title>
+    <sub-title lang="en">Episode #0039</sub-title>
+    <desc>The start of the music video era, with 80's classics not to be forgotten as well as some you probably have forgotten (for good reason!).</desc>
     <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/brandnew.png" />
+    <previously-shown />
   </programme>
-  <programme start="20261213230000 +0000" stop="20261214010000 +0000" channel="vantage-dance">
-    <title>Don't Stop The Dance</title>
-    <desc>Non-stop, commercial free dance music to keep you dancing all day &amp; night</desc>
+  <programme start="20261227150000 +0000" stop="20261227160000 +0000" channel="vantage-music">
+    <title>Alternative Classics</title>
+    <sub-title lang="en">Episode #0010</sub-title>
+    <desc>A collection of iconic alternative, indie, and grunge music videos.</desc>
     <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dontstopthedance.png" />
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/alternativeclassics.png" />
+    <new />
+  </programme>
+  <programme start="20261227160000 +0000" stop="20261227180000 +0000" channel="vantage-music">
+    <title>Alternative Planet</title>
+    <sub-title lang="en">Episode #0026</sub-title>
+    <desc>Two hours dedicated to new and old alternative music.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/alt_planet.png" />
+    <previously-shown />
+  </programme>
+  <programme start="20261227180000 +0000" stop="20261227190000 +0000" channel="vantage-music">
+    <title>music</title>
+    <sub-title lang="en">Episode #0004</sub-title>
+    <desc>Exploring "music" and their videos.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/musictheshow.png" />
+    <previously-shown />
+  </programme>
+  <programme start="20261227190000 +0000" stop="20261227200000 +0000" channel="vantage-music">
+    <title>Vantage Jamz</title>
+    <sub-title lang="en">Episode #0031</sub-title>
+    <desc>From classic hip-hop to the newest rap beats, Vantage Raps has you covered for an hour of rap &amp; hip-hop music.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vantageraps.png" />
+    <previously-shown />
+  </programme>
+  <programme start="20261227200000 +0000" stop="20261227210000 +0000" channel="vantage-music">
+    <title>Vantage Romance</title>
+    <sub-title lang="en">Episode #0010</sub-title>
+    <desc>Get in the evening mood with relaxing soft love songs.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vantageromance.png" />
+    <new />
+  </programme>
+  <programme start="20261227210000 +0000" stop="20261227220000 +0000" channel="vantage-music">
+    <title>Vantage Velvet</title>
+    <sub-title lang="en">Episode #0033</sub-title>
+    <desc>Smooth slow jams, R&amp;B and sexy videos to finalise your evening.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vvelvet.png" />
+    <new />
+  </programme>
+  <programme start="20261227220000 +0000" stop="20261227230000 +0000" channel="vantage-music">
+    <title>Made In...</title>
+    <sub-title lang="en">France</sub-title>
+    <desc>Exploring the planet of music, here's a look at some music videos made in a specific country.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/madein.png" />
+    <new />
+  </programme>
+  <programme start="20261227230000 +0000" stop="20261228000000 +0000" channel="vantage-music">
+    <title>Night Videos</title>
+    <desc>Whether you can't sleep, doing the night shift, or just want to keep yourself awake, Vantage has non-stop commercial free music all night long.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/nightvideos.png" />
   </programme>
   <programme start="20261214010000 +0000" stop="20261214210000 +0000" channel="vantage-dance">
     <title>Don't Stop The Dance</title>
@@ -2114,176 +1943,6 @@
     <category lang="en">Music</category>
     <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dontstopthedance.png" />
   </programme>
-  <programme start="20261207010000 +0000" stop="20261207130000 +0000" channel="vantage-rock">
-    <title>Don't Stop The Rock</title>
-    <desc>Non-stop, commercial free rock to keep your day rocking.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dontstoptherock.jpg" />
-  </programme>
-  <programme start="20261207130000 +0000" stop="20261208010000 +0000" channel="vantage-rock">
-    <title>Don't Stop The Rock</title>
-    <desc>Non-stop, commercial free rock to keep your day rocking.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dontstoptherock.jpg" />
-  </programme>
-  <programme start="20261208010000 +0000" stop="20261208190000 +0000" channel="vantage-rock">
-    <title>Don't Stop The Rock</title>
-    <desc>Non-stop, commercial free rock to keep your day rocking.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dontstoptherock.jpg" />
-  </programme>
-  <programme start="20261208190000 +0000" stop="20261208210000 +0000" channel="vantage-rock">
-    <title>Alternative Classics</title>
-    <sub-title lang="en">Simulcast with Vantage Classic</sub-title>
-    <desc>A collection of iconic alternative, indie, and grunge music videos.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/alternativeclassics.png" />
-    <new />
-  </programme>
-  <programme start="20261208210000 +0000" stop="20261208230000 +0000" channel="vantage-rock">
-    <title>Alternative Planet</title>
-    <sub-title lang="en">Simulcast with Vantage Music</sub-title>
-    <desc>Two hours dedicated to new and old alternative music.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/alt_planet.png" />
-    <new />
-  </programme>
-  <programme start="20261208230000 +0000" stop="20261209010000 +0000" channel="vantage-rock">
-    <title>Don't Stop The Rock</title>
-    <desc>Non-stop, commercial free rock to keep your day rocking.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dontstoptherock.jpg" />
-  </programme>
-  <programme start="20261209010000 +0000" stop="20261209130000 +0000" channel="vantage-rock">
-    <title>Don't Stop The Rock</title>
-    <desc>Non-stop, commercial free rock to keep your day rocking.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dontstoptherock.jpg" />
-  </programme>
-  <programme start="20261209130000 +0000" stop="20261210010000 +0000" channel="vantage-rock">
-    <title>Don't Stop The Rock</title>
-    <desc>Non-stop, commercial free rock to keep your day rocking.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dontstoptherock.jpg" />
-  </programme>
-  <programme start="20261210010000 +0000" stop="20261210190000 +0000" channel="vantage-rock">
-    <title>Don't Stop The Rock</title>
-    <desc>Non-stop, commercial free rock to keep your day rocking.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dontstoptherock.jpg" />
-  </programme>
-  <programme start="20261210190000 +0000" stop="20261210210000 +0000" channel="vantage-rock">
-    <title>Vantage Rock Classics</title>
-    <sub-title lang="en">Simulcast with Vantage Classic</sub-title>
-    <desc>Exploring the great classics of rock thoughout the 70s, 80s, 90s and 2000's.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/rockclassics.png" />
-    <new />
-  </programme>
-  <programme start="20261210210000 +0000" stop="20261210230000 +0000" channel="vantage-rock">
-    <title>Rockzone</title>
-    <sub-title lang="en">Simulcast with Vantage Music</sub-title>
-    <desc>Your place for rock classics, heavy metal screamers and hard rock anthems.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/rockzone.png" />
-    <new />
-  </programme>
-  <programme start="20261210230000 +0000" stop="20261211010000 +0000" channel="vantage-rock">
-    <title>Don't Stop The Rock</title>
-    <desc>Non-stop, commercial free rock to keep your day rocking.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dontstoptherock.jpg" />
-  </programme>
-  <programme start="20261211010000 +0000" stop="20261211130000 +0000" channel="vantage-rock">
-    <title>Don't Stop The Rock</title>
-    <desc>Non-stop, commercial free rock to keep your day rocking.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dontstoptherock.jpg" />
-  </programme>
-  <programme start="20261211130000 +0000" stop="20261212010000 +0000" channel="vantage-rock">
-    <title>Don't Stop The Rock</title>
-    <desc>Non-stop, commercial free rock to keep your day rocking.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dontstoptherock.jpg" />
-  </programme>
-  <programme start="20261212010000 +0000" stop="20261212140000 +0000" channel="vantage-rock">
-    <title>Don't Stop The Rock</title>
-    <desc>Non-stop, commercial free rock to keep your day rocking.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dontstoptherock.jpg" />
-  </programme>
-  <programme start="20261212140000 +0000" stop="20261212160000 +0000" channel="vantage-rock">
-    <title>Rockzone</title>
-    <sub-title lang="en">Simulcast with Vantage Music</sub-title>
-    <desc>Non-stop, commercial free rock to keep your day rocking.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dontstoptherock.jpg" />
-    <previously-shown />
-  </programme>
-  <programme start="20261212160000 +0000" stop="20261212190000 +0000" channel="vantage-rock">
-    <title>Don't Stop The Rock</title>
-    <desc>Non-stop, commercial free rock to keep your day rocking.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dontstoptherock.jpg" />
-  </programme>
-  <programme start="20261212190000 +0000" stop="20261212210000 +0000" channel="vantage-rock">
-    <title>Vantage Rock Classics</title>
-    <sub-title lang="en">Simulcast with Vantage Classic</sub-title>
-    <desc>Exploring the great classics of rock thoughout the 70s, 80s, 90s and 2000's.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/rockclassics.png" />
-    <previously-shown />
-  </programme>
-  <programme start="20261212210000 +0000" stop="20261212220000 +0000" channel="vantage-rock">
-    <title>Alternative Classics</title>
-    <sub-title lang="en">Simulcast with Vantage Classic</sub-title>
-    <desc>A collection of iconic alternative, indie, and grunge music videos.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/alternativeclassics.png" />
-    <previously-shown />
-  </programme>
-  <programme start="20261212220000 +0000" stop="20261212230000 +0000" channel="vantage-rock">
-    <title>Alternative Classics</title>
-    <sub-title lang="en">Simulcast with Vantage Classic</sub-title>
-    <desc>A collection of iconic alternative, indie, and grunge music videos.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/alternativeclassics.png" />
-    <previously-shown />
-  </programme>
-  <programme start="20261212230000 +0000" stop="20261213010000 +0000" channel="vantage-rock">
-    <title>Don't Stop The Rock</title>
-    <desc>Non-stop, commercial free rock to keep your day rocking.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dontstoptherock.jpg" />
-  </programme>
-  <programme start="20261213010000 +0000" stop="20261213150000 +0000" channel="vantage-rock">
-    <title>Don't Stop The Rock</title>
-    <desc>Non-stop, commercial free rock to keep your day rocking.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dontstoptherock.jpg" />
-  </programme>
-  <programme start="20261213150000 +0000" stop="20261213160000 +0000" channel="vantage-rock">
-    <title>Alternative Classics</title>
-    <sub-title lang="en">Simulcast with Vantage Music</sub-title>
-    <desc>A collection of iconic alternative, indie, and grunge music videos.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/alternativeclassics.png" />
-    <previously-shown />
-  </programme>
-  <programme start="20261213160000 +0000" stop="20261213180000 +0000" channel="vantage-rock">
-    <title>Alternative Planet</title>
-    <sub-title lang="en">Simulcast with Vantage Music</sub-title>
-    <desc>Two hours dedicated to new and old alternative music.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/alt_planet.png" />
-    <previously-shown />
-  </programme>
-  <programme start="20261213180000 +0000" stop="20261214010000 +0000" channel="vantage-rock">
-    <title>Don't Stop The Rock</title>
-    <desc>Non-stop, commercial free rock to keep your day rocking.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dontstoptherock.jpg" />
-  </programme>
   <programme start="20261214010000 +0000" stop="20261214130000 +0000" channel="vantage-rock">
     <title>Don't Stop The Rock</title>
     <desc>Non-stop, commercial free rock to keep your day rocking.</desc>
@@ -2623,640 +2282,6 @@
     <desc>Non-stop, commercial free rock to keep your day rocking.</desc>
     <category lang="en">Music</category>
     <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dontstoptherock.jpg" />
-  </programme>
-  <programme start="20261207000000 +0000" stop="20261207040000 +0000" channel="vantage-classic">
-    <title>Retro Mix</title>
-    <desc>A mix of 70's, 80's &amp; 90's hits featuring the classics you remember and then some.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/retromix.png" />
-  </programme>
-  <programme start="20261207040000 +0000" stop="20261207060000 +0000" channel="vantage-classic">
-    <title>Wake Up To The 80s</title>
-    <desc>Get ready for your day with some 80's classics!</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/wakeupto80s.png" />
-  </programme>
-  <programme start="20261207060000 +0000" stop="20261207080000 +0000" channel="vantage-classic">
-    <title>Wake Up To The 90s</title>
-    <desc>Get ready for your day with some 90's classics!</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/wakeupto90s.png" />
-  </programme>
-  <programme start="20261207080000 +0000" stop="20261207100000 +0000" channel="vantage-classic">
-    <title>Wake Up To The 00s</title>
-    <desc>Get ready for your day with some 00's classics!</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/wakeupto00s.png" />
-  </programme>
-  <programme start="20261207100000 +0000" stop="20261207120000 +0000" channel="vantage-classic">
-    <title>The 80's</title>
-    <desc>The start of the music video era, with 80's classics not to be forgotten as well as some you probably have forgotten (for good reason!).</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the80s.png" />
-  </programme>
-  <programme start="20261207120000 +0000" stop="20261207140000 +0000" channel="vantage-classic">
-    <title>The 90's</title>
-    <desc>Britpop, Jamming basslines, Catchy pop, forgotten boy bands with a bit of hip hop. It's the 90's baby.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the90s.png" />
-  </programme>
-  <programme start="20261207140000 +0000" stop="20261207160000 +0000" channel="vantage-classic">
-    <title>The 00's</title>
-    <desc>A mix of the hits of 2000's along with some more lesser known artists.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the00s.png" />
-  </programme>
-  <programme start="20261207160000 +0000" stop="20261207180000 +0000" channel="vantage-classic">
-    <title>Retro Mix</title>
-    <desc>A mix of 70's, 80's &amp; 90's hits featuring the classics you remember and then some.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/retromix.png" />
-  </programme>
-  <programme start="20261207180000 +0000" stop="20261207190000 +0000" channel="vantage-classic">
-    <title>Vantage Yearbook</title>
-    <sub-title lang="en">Year of 1980</sub-title>
-    <desc>See the the most common faces in music from a specific year with some lesser known classics you might have forgotten.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vantage_yearbook.png" />
-    <previously-shown />
-  </programme>
-  <programme start="20261207190000 +0000" stop="20261207210000 +0000" channel="vantage-classic">
-    <title>Retro Charts</title>
-    <sub-title lang="en">4th December 1995</sub-title>
-    <desc>Take a blast though a specific week of chart history. Retro Charts plays the top 20 of a specific week &amp; year.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/retrocharts.png" />
-    <new />
-  </programme>
-  <programme start="20261207210000 +0000" stop="20261207220000 +0000" channel="vantage-classic">
-    <title>The 80's</title>
-    <desc>The start of the music video era, with 80's classics not to be forgotten as well as some you probably have forgotten (for good reason!).</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the80s.png" />
-  </programme>
-  <programme start="20261207220000 +0000" stop="20261207230000 +0000" channel="vantage-classic">
-    <title>The 90's</title>
-    <desc>Britpop, Jamming basslines, Catchy pop, forgotten boy bands with a bit of hip hop. It's the 90's baby.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the90s.png" />
-  </programme>
-  <programme start="20261207230000 +0000" stop="20261208000000 +0000" channel="vantage-classic">
-    <title>The 00's</title>
-    <desc>A mix of the hits of 2000's along with some more lesser known artists.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the00s.png" />
-  </programme>
-  <programme start="20261208000000 +0000" stop="20261208040000 +0000" channel="vantage-classic">
-    <title>Retro Mix</title>
-    <desc>A mix of 70's, 80's &amp; 90's hits featuring the classics you remember and then some.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/retromix.png" />
-  </programme>
-  <programme start="20261208040000 +0000" stop="20261208060000 +0000" channel="vantage-classic">
-    <title>Wake Up To The 80s</title>
-    <desc>Get ready for your day with some 80's classics!</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/wakeupto80s.png" />
-  </programme>
-  <programme start="20261208060000 +0000" stop="20261208080000 +0000" channel="vantage-classic">
-    <title>Wake Up To The 90s</title>
-    <desc>Get ready for your day with some 90's classics!</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/wakeupto90s.png" />
-  </programme>
-  <programme start="20261208080000 +0000" stop="20261208100000 +0000" channel="vantage-classic">
-    <title>Wake Up To The 00s</title>
-    <desc>Get ready for your day with some 00's classics!</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/wakeupto00s.png" />
-  </programme>
-  <programme start="20261208100000 +0000" stop="20261208120000 +0000" channel="vantage-classic">
-    <title>The 80's</title>
-    <desc>The start of the music video era, with 80's classics not to be forgotten as well as some you probably have forgotten (for good reason!).</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the80s.png" />
-  </programme>
-  <programme start="20261208120000 +0000" stop="20261208140000 +0000" channel="vantage-classic">
-    <title>The 90's</title>
-    <desc>Britpop, Jamming basslines, Catchy pop, forgotten boy bands with a bit of hip hop. It's the 90's baby.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the90s.png" />
-  </programme>
-  <programme start="20261208140000 +0000" stop="20261208160000 +0000" channel="vantage-classic">
-    <title>The 00's</title>
-    <desc>A mix of the hits of 2000's along with some more lesser known artists.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the00s.png" />
-  </programme>
-  <programme start="20261208160000 +0000" stop="20261208180000 +0000" channel="vantage-classic">
-    <title>Retro Mix</title>
-    <desc>A mix of 70's, 80's &amp; 90's hits featuring the classics you remember and then some.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/retromix.png" />
-  </programme>
-  <programme start="20261208180000 +0000" stop="20261208190000 +0000" channel="vantage-classic">
-    <title>Vantage Yearbook</title>
-    <sub-title lang="en">Year of 1981</sub-title>
-    <desc>See the the most common faces in music from a specific year with some lesser known classics you might have forgotten.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vantage_yearbook.png" />
-    <previously-shown />
-  </programme>
-  <programme start="20261208190000 +0000" stop="20261208200000 +0000" channel="vantage-classic">
-    <title>Alternative Classics</title>
-    <sub-title lang="en">Episode #0012</sub-title>
-    <desc>A collection of iconic alternative, indie, and grunge music videos.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/alternativeclassics.png" />
-    <new />
-  </programme>
-  <programme start="20261208200000 +0000" stop="20261208210000 +0000" channel="vantage-classic">
-    <title>Alternative Classics</title>
-    <sub-title lang="en">Episode #0011</sub-title>
-    <desc>A collection of iconic alternative, indie, and grunge music videos.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/alternativeclassics.png" />
-    <previously-shown />
-  </programme>
-  <programme start="20261208210000 +0000" stop="20261208220000 +0000" channel="vantage-classic">
-    <title>The 80's</title>
-    <desc>The start of the music video era, with 80's classics not to be forgotten as well as some you probably have forgotten (for good reason!).</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the80s.png" />
-  </programme>
-  <programme start="20261208220000 +0000" stop="20261208230000 +0000" channel="vantage-classic">
-    <title>The 90's</title>
-    <desc>Britpop, Jamming basslines, Catchy pop, forgotten boy bands with a bit of hip hop. It's the 90's baby.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the90s.png" />
-  </programme>
-  <programme start="20261208230000 +0000" stop="20261209000000 +0000" channel="vantage-classic">
-    <title>The 00's</title>
-    <desc>A mix of the hits of 2000's along with some more lesser known artists.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the00s.png" />
-  </programme>
-  <programme start="20261209000000 +0000" stop="20261209040000 +0000" channel="vantage-classic">
-    <title>Retro Mix</title>
-    <desc>A mix of 70's, 80's &amp; 90's hits featuring the classics you remember and then some.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/retromix.png" />
-  </programme>
-  <programme start="20261209040000 +0000" stop="20261209060000 +0000" channel="vantage-classic">
-    <title>Wake Up To The 80s</title>
-    <desc>Get ready for your day with some 80's classics!</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/wakeupto80s.png" />
-  </programme>
-  <programme start="20261209060000 +0000" stop="20261209080000 +0000" channel="vantage-classic">
-    <title>Wake Up To The 90s</title>
-    <desc>Get ready for your day with some 90's classics!</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/wakeupto90s.png" />
-  </programme>
-  <programme start="20261209080000 +0000" stop="20261209100000 +0000" channel="vantage-classic">
-    <title>Wake Up To The 00s</title>
-    <desc>Get ready for your day with some 00's classics!</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/wakeupto00s.png" />
-  </programme>
-  <programme start="20261209100000 +0000" stop="20261209120000 +0000" channel="vantage-classic">
-    <title>The 80's</title>
-    <desc>The start of the music video era, with 80's classics not to be forgotten as well as some you probably have forgotten (for good reason!).</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the80s.png" />
-  </programme>
-  <programme start="20261209120000 +0000" stop="20261209140000 +0000" channel="vantage-classic">
-    <title>The 90's</title>
-    <desc>Britpop, Jamming basslines, Catchy pop, forgotten boy bands with a bit of hip hop. It's the 90's baby.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the90s.png" />
-  </programme>
-  <programme start="20261209140000 +0000" stop="20261209160000 +0000" channel="vantage-classic">
-    <title>The 00's</title>
-    <desc>A mix of the hits of 2000's along with some more lesser known artists.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the00s.png" />
-  </programme>
-  <programme start="20261209160000 +0000" stop="20261209180000 +0000" channel="vantage-classic">
-    <title>Retro Mix</title>
-    <desc>A mix of 70's, 80's &amp; 90's hits featuring the classics you remember and then some.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/retromix.png" />
-  </programme>
-  <programme start="20261209180000 +0000" stop="20261209190000 +0000" channel="vantage-classic">
-    <title>Vantage Yearbook</title>
-    <sub-title lang="en">Year of 1982</sub-title>
-    <desc>See the the most common faces in music from a specific year with some lesser known classics you might have forgotten.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vantage_yearbook.png" />
-    <previously-shown />
-  </programme>
-  <programme start="20261209190000 +0000" stop="20261209200000 +0000" channel="vantage-classic">
-    <title>Vantage Rap Classics</title>
-    <sub-title lang="en">Episode #0013</sub-title>
-    <desc>A blast of classic hip-hop from the 80's &amp; 90s.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/classicraps.png" />
-    <new />
-  </programme>
-  <programme start="20261209200000 +0000" stop="20261209210000 +0000" channel="vantage-classic">
-    <title>Vantage Rap Classics</title>
-    <sub-title lang="en">Episode #0011</sub-title>
-    <desc>A blast of classic hip-hop from the 80's &amp; 90s.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/classicraps.png" />
-    <previously-shown />
-  </programme>
-  <programme start="20261209210000 +0000" stop="20261209220000 +0000" channel="vantage-classic">
-    <title>The 80's</title>
-    <desc>The start of the music video era, with 80's classics not to be forgotten as well as some you probably have forgotten (for good reason!).</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the80s.png" />
-  </programme>
-  <programme start="20261209220000 +0000" stop="20261209230000 +0000" channel="vantage-classic">
-    <title>The 90's</title>
-    <desc>Britpop, Jamming basslines, Catchy pop, forgotten boy bands with a bit of hip hop. It's the 90's baby.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the90s.png" />
-  </programme>
-  <programme start="20261209230000 +0000" stop="20261210000000 +0000" channel="vantage-classic">
-    <title>The 00's</title>
-    <desc>A mix of the hits of 2000's along with some more lesser known artists.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the00s.png" />
-  </programme>
-  <programme start="20261210000000 +0000" stop="20261210040000 +0000" channel="vantage-classic">
-    <title>Retro Mix</title>
-    <desc>A mix of 70's, 80's &amp; 90's hits featuring the classics you remember and then some.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/retromix.png" />
-  </programme>
-  <programme start="20261210040000 +0000" stop="20261210060000 +0000" channel="vantage-classic">
-    <title>Wake Up To The 80s</title>
-    <desc>Get ready for your day with some 80's classics!</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/wakeupto80s.png" />
-  </programme>
-  <programme start="20261210060000 +0000" stop="20261210080000 +0000" channel="vantage-classic">
-    <title>Wake Up To The 90s</title>
-    <desc>Get ready for your day with some 90's classics!</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/wakeupto90s.png" />
-  </programme>
-  <programme start="20261210080000 +0000" stop="20261210100000 +0000" channel="vantage-classic">
-    <title>Wake Up To The 00s</title>
-    <desc>Get ready for your day with some 00's classics!</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/wakeupto00s.png" />
-  </programme>
-  <programme start="20261210100000 +0000" stop="20261210120000 +0000" channel="vantage-classic">
-    <title>The 80's</title>
-    <desc>The start of the music video era, with 80's classics not to be forgotten as well as some you probably have forgotten (for good reason!).</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the80s.png" />
-  </programme>
-  <programme start="20261210120000 +0000" stop="20261210140000 +0000" channel="vantage-classic">
-    <title>The 90's</title>
-    <desc>Britpop, Jamming basslines, Catchy pop, forgotten boy bands with a bit of hip hop. It's the 90's baby.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the90s.png" />
-  </programme>
-  <programme start="20261210140000 +0000" stop="20261210160000 +0000" channel="vantage-classic">
-    <title>The 00's</title>
-    <desc>A mix of the hits of 2000's along with some more lesser known artists.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the00s.png" />
-  </programme>
-  <programme start="20261210160000 +0000" stop="20261210180000 +0000" channel="vantage-classic">
-    <title>Retro Mix</title>
-    <desc>A mix of 70's, 80's &amp; 90's hits featuring the classics you remember and then some.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/retromix.png" />
-  </programme>
-  <programme start="20261210180000 +0000" stop="20261210190000 +0000" channel="vantage-classic">
-    <title>Vantage Yearbook</title>
-    <sub-title lang="en">Year of 1983</sub-title>
-    <desc>See the the most common faces in music from a specific year with some lesser known classics you might have forgotten.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vantage_yearbook.png" />
-    <previously-shown />
-  </programme>
-  <programme start="20261210190000 +0000" stop="20261210210000 +0000" channel="vantage-classic">
-    <title>Vantage Rock Classics</title>
-    <sub-title lang="en">Episode #0010</sub-title>
-    <desc>Exploring the great classics of rock thoughout the 70s, 80s, 90s and 2000's.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/rockclassics.png" />
-    <new />
-  </programme>
-  <programme start="20261210210000 +0000" stop="20261210220000 +0000" channel="vantage-classic">
-    <title>The 80's</title>
-    <desc>The start of the music video era, with 80's classics not to be forgotten as well as some you probably have forgotten (for good reason!).</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the80s.png" />
-  </programme>
-  <programme start="20261210220000 +0000" stop="20261210230000 +0000" channel="vantage-classic">
-    <title>The 90's</title>
-    <desc>Britpop, Jamming basslines, Catchy pop, forgotten boy bands with a bit of hip hop. It's the 90's baby.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the90s.png" />
-  </programme>
-  <programme start="20261210230000 +0000" stop="20261211000000 +0000" channel="vantage-classic">
-    <title>The 00's</title>
-    <desc>A mix of the hits of 2000's along with some more lesser known artists.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the00s.png" />
-  </programme>
-  <programme start="20261211000000 +0000" stop="20261211040000 +0000" channel="vantage-classic">
-    <title>Retro Mix</title>
-    <desc>A mix of 70's, 80's &amp; 90's hits featuring the classics you remember and then some.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/retromix.png" />
-  </programme>
-  <programme start="20261211040000 +0000" stop="20261211060000 +0000" channel="vantage-classic">
-    <title>Wake Up To The 80s</title>
-    <desc>Get ready for your day with some 80's classics!</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/wakeupto80s.png" />
-  </programme>
-  <programme start="20261211060000 +0000" stop="20261211080000 +0000" channel="vantage-classic">
-    <title>Wake Up To The 90s</title>
-    <desc>Get ready for your day with some 90's classics!</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/wakeupto90s.png" />
-  </programme>
-  <programme start="20261211080000 +0000" stop="20261211100000 +0000" channel="vantage-classic">
-    <title>Wake Up To The 00s</title>
-    <desc>Get ready for your day with some 00's classics!</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/wakeupto00s.png" />
-  </programme>
-  <programme start="20261211100000 +0000" stop="20261211120000 +0000" channel="vantage-classic">
-    <title>The 80's</title>
-    <desc>The start of the music video era, with 80's classics not to be forgotten as well as some you probably have forgotten (for good reason!).</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the80s.png" />
-  </programme>
-  <programme start="20261211120000 +0000" stop="20261211140000 +0000" channel="vantage-classic">
-    <title>The 90's</title>
-    <desc>Britpop, Jamming basslines, Catchy pop, forgotten boy bands with a bit of hip hop. It's the 90's baby.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the90s.png" />
-  </programme>
-  <programme start="20261211140000 +0000" stop="20261211160000 +0000" channel="vantage-classic">
-    <title>The 00's</title>
-    <desc>A mix of the hits of 2000's along with some more lesser known artists.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the00s.png" />
-  </programme>
-  <programme start="20261211160000 +0000" stop="20261211180000 +0000" channel="vantage-classic">
-    <title>Retro Mix</title>
-    <desc>A mix of 70's, 80's &amp; 90's hits featuring the classics you remember and then some.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/retromix.png" />
-  </programme>
-  <programme start="20261211180000 +0000" stop="20261211190000 +0000" channel="vantage-classic">
-    <title>Vantage Yearbook</title>
-    <sub-title lang="en">Year of 1984</sub-title>
-    <desc>See the the most common faces in music from a specific year with some lesser known classics you might have forgotten.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vantage_yearbook.png" />
-    <previously-shown />
-  </programme>
-  <programme start="20261211190000 +0000" stop="20261211210000 +0000" channel="vantage-classic">
-    <title>Vantage Club Classics</title>
-    <sub-title lang="en">Episode #0012</sub-title>
-    <desc>The biggest classic house, trance, and electronic dance floor anthems from the golden era of clubbing.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/clubclassics.jpg" />
-    <new />
-  </programme>
-  <programme start="20261211210000 +0000" stop="20261211220000 +0000" channel="vantage-classic">
-    <title>The 80's</title>
-    <desc>The start of the music video era, with 80's classics not to be forgotten as well as some you probably have forgotten (for good reason!).</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the80s.png" />
-  </programme>
-  <programme start="20261211220000 +0000" stop="20261211230000 +0000" channel="vantage-classic">
-    <title>The 90's</title>
-    <desc>Britpop, Jamming basslines, Catchy pop, forgotten boy bands with a bit of hip hop. It's the 90's baby.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the90s.png" />
-  </programme>
-  <programme start="20261211230000 +0000" stop="20261212000000 +0000" channel="vantage-classic">
-    <title>The 00's</title>
-    <desc>A mix of the hits of 2000's along with some more lesser known artists.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the00s.png" />
-  </programme>
-  <programme start="20261212000000 +0000" stop="20261212040000 +0000" channel="vantage-classic">
-    <title>Retro Mix</title>
-    <desc>A mix of 70's, 80's &amp; 90's hits featuring the classics you remember and then some.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/retromix.png" />
-  </programme>
-  <programme start="20261212040000 +0000" stop="20261212060000 +0000" channel="vantage-classic">
-    <title>Wake Up To The 80s</title>
-    <desc>Get ready for your day with some 80's classics!</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/wakeupto80s.png" />
-  </programme>
-  <programme start="20261212060000 +0000" stop="20261212080000 +0000" channel="vantage-classic">
-    <title>Wake Up To The 90s</title>
-    <desc>Get ready for your day with some 90's classics!</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/wakeupto90s.png" />
-  </programme>
-  <programme start="20261212080000 +0000" stop="20261212100000 +0000" channel="vantage-classic">
-    <title>Wake Up To The 00s</title>
-    <desc>Get ready for your day with some 00's classics!</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/wakeupto00s.png" />
-  </programme>
-  <programme start="20261212100000 +0000" stop="20261212120000 +0000" channel="vantage-classic">
-    <title>The 80's</title>
-    <desc>The start of the music video era, with 80's classics not to be forgotten as well as some you probably have forgotten (for good reason!).</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the80s.png" />
-  </programme>
-  <programme start="20261212120000 +0000" stop="20261212140000 +0000" channel="vantage-classic">
-    <title>The 90's</title>
-    <desc>Britpop, Jamming basslines, Catchy pop, forgotten boy bands with a bit of hip hop. It's the 90's baby.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the90s.png" />
-  </programme>
-  <programme start="20261212140000 +0000" stop="20261212160000 +0000" channel="vantage-classic">
-    <title>The 00's</title>
-    <desc>A mix of the hits of 2000's along with some more lesser known artists.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the00s.png" />
-  </programme>
-  <programme start="20261212160000 +0000" stop="20261212170000 +0000" channel="vantage-classic">
-    <title>Vantage Collection</title>
-    <sub-title lang="en">Kylie Minogue</sub-title>
-    <desc>Take a dive into the Vantage collections with a curated unique theme each show.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vantagecollection.jpg" />
-    <new />
-  </programme>
-  <programme start="20261212170000 +0000" stop="20261212190000 +0000" channel="vantage-classic">
-    <title>Retro Charts</title>
-    <sub-title lang="en">4th December 1995</sub-title>
-    <desc>Take a blast though a specific week of chart history. Retro Charts plays the top 20 of a specific week &amp; year.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/retrocharts.png" />
-    <previously-shown />
-  </programme>
-  <programme start="20261212190000 +0000" stop="20261212210000 +0000" channel="vantage-classic">
-    <title>Vantage Club Classics</title>
-    <sub-title lang="en">Episode #0002</sub-title>
-    <desc>The biggest classic house, trance, and electronic dance floor anthems from the golden era of clubbing.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/clubclassics.jpg" />
-    <previously-shown />
-  </programme>
-  <programme start="20261212210000 +0000" stop="20261212230000 +0000" channel="vantage-classic">
-    <title>Vantage Rock Classics</title>
-    <sub-title lang="en">Episode #0010</sub-title>
-    <desc>Exploring the great classics of rock thoughout the 70s, 80s, 90s and 2000's.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/rockclassics.png" />
-    <previously-shown />
-  </programme>
-  <programme start="20261212230000 +0000" stop="20261213000000 +0000" channel="vantage-classic">
-    <title>Alternative Classics</title>
-    <sub-title lang="en">Episode #0012</sub-title>
-    <desc>A collection of iconic alternative, indie, and grunge music videos.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/alternativeclassics.png" />
-    <previously-shown />
-  </programme>
-  <programme start="20261213000000 +0000" stop="20261213010000 +0000" channel="vantage-classic">
-    <title>Vantage Rap Classics</title>
-    <sub-title lang="en">Episode #0012</sub-title>
-    <desc>A blast of classic hip-hop from the 80's &amp; 90s.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/classicraps.png" />
-    <previously-shown />
-  </programme>
-  <programme start="20261213010000 +0000" stop="20261213020000 +0000" channel="vantage-classic">
-    <title>Vantage Chillout Classics</title>
-    <sub-title lang="en">Episode #0005</sub-title>
-    <desc>Relax and unwind with a chill mix of timeless ambient, lounge, and downtempo classics.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/classicschilled.png" />
-    <previously-shown />
-  </programme>
-  <programme start="20261213020000 +0000" stop="20261213030000 +0000" channel="vantage-classic">
-    <title>Vantage Chillout Classics</title>
-    <sub-title lang="en">Episode #0006</sub-title>
-    <desc>Relax and unwind with a chill mix of timeless ambient, lounge, and downtempo classics.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/classicschilled.png" />
-    <previously-shown />
-  </programme>
-  <programme start="20261213030000 +0000" stop="20261213040000 +0000" channel="vantage-classic">
-    <title>Vantage Collection</title>
-    <sub-title lang="en">Kylie Minogue</sub-title>
-    <desc>Take a dive into the Vantage collections with a curated unique theme each show.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vantagecollection.jpg" />
-    <previously-shown />
-  </programme>
-  <programme start="20261213040000 +0000" stop="20261213060000 +0000" channel="vantage-classic">
-    <title>Wake Up To The 80s</title>
-    <desc>Get ready for your day with some 80's classics!</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/wakeupto80s.png" />
-  </programme>
-  <programme start="20261213060000 +0000" stop="20261213080000 +0000" channel="vantage-classic">
-    <title>Wake Up To The 90s</title>
-    <desc>Get ready for your day with some 90's classics!</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/wakeupto90s.png" />
-  </programme>
-  <programme start="20261213080000 +0000" stop="20261213100000 +0000" channel="vantage-classic">
-    <title>Wake Up To The 00s</title>
-    <desc>Get ready for your day with some 00's classics!</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/wakeupto00s.png" />
-  </programme>
-  <programme start="20261213100000 +0000" stop="20261213110000 +0000" channel="vantage-classic">
-    <title>Vantage Club Classics</title>
-    <sub-title lang="en">Episode #0003</sub-title>
-    <desc>The biggest classic house, trance, and electronic dance floor anthems from the golden era of clubbing.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/clubclassics.jpg" />
-    <previously-shown />
-  </programme>
-  <programme start="20261213110000 +0000" stop="20261213130000 +0000" channel="vantage-classic">
-    <title>The 80's</title>
-    <desc>The start of the music video era, with 80's classics not to be forgotten as well as some you probably have forgotten (for good reason!).</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the80s.png" />
-  </programme>
-  <programme start="20261213130000 +0000" stop="20261213150000 +0000" channel="vantage-classic">
-    <title>The 90's</title>
-    <desc>Britpop, Jamming basslines, Catchy pop, forgotten boy bands with a bit of hip hop. It's the 90's baby.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the90s.png" />
-  </programme>
-  <programme start="20261213150000 +0000" stop="20261213180000 +0000" channel="vantage-classic">
-    <title>The 00's</title>
-    <desc>A mix of the hits of 2000's along with some more lesser known artists.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the00s.png" />
-  </programme>
-  <programme start="20261213180000 +0000" stop="20261214170000 +0000" channel="vantage-classic">
-    <title>Vantage Yearbook</title>
-    <sub-title lang="en">Year of 1992</sub-title>
-    <desc>See the the most common faces in music from a specific year with some lesser known classics you might have forgotten.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vantage_yearbook.png" />
-    <previously-shown />
-  </programme>
-  <programme start="20261213170000 +0000" stop="20261213190000 +0000" channel="vantage-classic">
-    <title>Vantage Yearbook</title>
-    <sub-title lang="en">Year of 2002</sub-title>
-    <desc>See the the most common faces in music from a specific year with some lesser known classics you might have forgotten.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vantage_yearbook.png" />
-    <new />
-  </programme>
-  <programme start="20261213190000 +0000" stop="20261213200000 +0000" channel="vantage-classic">
-    <title>Vantage Chillout Classics</title>
-    <sub-title lang="en">Episode #0012</sub-title>
-    <desc>Relax and unwind with a chill mix of timeless ambient, lounge, and downtempo classics.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/classicschilled.png" />
-    <new />
-  </programme>
-  <programme start="20261213200000 +0000" stop="20261213210000 +0000" channel="vantage-classic">
-    <title>Vantage Chillout Classics</title>
-    <sub-title lang="en">Episode #0010</sub-title>
-    <desc>Relax and unwind with a chill mix of timeless ambient, lounge, and downtempo classics.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/classicschilled.png" />
-    <previously-shown />
-  </programme>
-  <programme start="20261213210000 +0000" stop="20261213220000 +0000" channel="vantage-classic">
-    <title>The 80's</title>
-    <desc>The start of the music video era, with 80's classics not to be forgotten as well as some you probably have forgotten (for good reason!).</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the80s.png" />
-  </programme>
-  <programme start="20261213220000 +0000" stop="20261213230000 +0000" channel="vantage-classic">
-    <title>The 90's</title>
-    <desc>Britpop, Jamming basslines, Catchy pop, forgotten boy bands with a bit of hip hop. It's the 90's baby.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the90s.png" />
-  </programme>
-  <programme start="20261213230000 +0000" stop="20261214000000 +0000" channel="vantage-classic">
-    <title>The 00's</title>
-    <desc>A mix of the hits of 2000's along with some more lesser known artists.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the00s.png" />
   </programme>
   <programme start="20261214000000 +0000" stop="20261214040000 +0000" channel="vantage-classic">
     <title>Retro Mix</title>
@@ -3892,188 +2917,638 @@
     <category lang="en">Music</category>
     <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the00s.png" />
   </programme>
-  <programme start="20261207040000 +0000" stop="20261207060000 +0000" channel="vantage-base">
-    <title>Wake Up To 80's Beats</title>
+  <programme start="20261221000000 +0000" stop="20261221040000 +0000" channel="vantage-classic">
+    <title>Retro Mix</title>
+    <desc>A mix of 70's, 80's &amp; 90's hits featuring the classics you remember and then some.</desc>
     <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/retromix.png" />
   </programme>
-  <programme start="20261207060000 +0000" stop="20261207080000 +0000" channel="vantage-base">
-    <title>Wake Up To 90's Beats</title>
+  <programme start="20261221040000 +0000" stop="20261221060000 +0000" channel="vantage-classic">
+    <title>Wake Up To The 80s</title>
+    <desc>Get ready for your day with some 80's classics!</desc>
     <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/wakeupto80s.png" />
   </programme>
-  <programme start="20261207080000 +0000" stop="20261207120000 +0000" channel="vantage-base">
-    <title>Wake Up To 00's Beats</title>
+  <programme start="20261221060000 +0000" stop="20261221080000 +0000" channel="vantage-classic">
+    <title>Wake Up To The 90s</title>
+    <desc>Get ready for your day with some 90's classics!</desc>
     <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/wakeupto90s.png" />
   </programme>
-  <programme start="20261207120000 +0000" stop="20261207140000 +0000" channel="vantage-base">
-    <title>Beatz</title>
+  <programme start="20261221080000 +0000" stop="20261221100000 +0000" channel="vantage-classic">
+    <title>Wake Up To The 00s</title>
+    <desc>Get ready for your day with some 00's classics!</desc>
     <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/wakeupto00s.png" />
   </programme>
-  <programme start="20261207140000 +0000" stop="20261207160000 +0000" channel="vantage-base">
-    <title>00's Beats</title>
+  <programme start="20261221100000 +0000" stop="20261221120000 +0000" channel="vantage-classic">
+    <title>The 80's</title>
+    <desc>The start of the music video era, with 80's classics not to be forgotten as well as some you probably have forgotten (for good reason!).</desc>
     <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the80s.png" />
   </programme>
-  <programme start="20261207160000 +0000" stop="20261208040000 +0000" channel="vantage-base">
-    <title>Beatz</title>
+  <programme start="20261221120000 +0000" stop="20261221140000 +0000" channel="vantage-classic">
+    <title>The 90's</title>
+    <desc>Britpop, Jamming basslines, Catchy pop, forgotten boy bands with a bit of hip hop. It's the 90's baby.</desc>
     <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the90s.png" />
   </programme>
-  <programme start="20261208040000 +0000" stop="20261208060000 +0000" channel="vantage-base">
-    <title>Wake Up To 80's Beats</title>
+  <programme start="20261221140000 +0000" stop="20261221160000 +0000" channel="vantage-classic">
+    <title>The 00's</title>
+    <desc>A mix of the hits of 2000's along with some more lesser known artists.</desc>
     <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the00s.png" />
   </programme>
-  <programme start="20261208060000 +0000" stop="20261208080000 +0000" channel="vantage-base">
-    <title>Wake Up To 90's Beats</title>
+  <programme start="20261221160000 +0000" stop="20261221180000 +0000" channel="vantage-classic">
+    <title>Retro Mix</title>
+    <desc>A mix of 70's, 80's &amp; 90's hits featuring the classics you remember and then some.</desc>
     <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/retromix.png" />
   </programme>
-  <programme start="20261208080000 +0000" stop="20261208120000 +0000" channel="vantage-base">
-    <title>Wake Up To 00's Beats</title>
+  <programme start="20261221180000 +0000" stop="20261221190000 +0000" channel="vantage-classic">
+    <title>Vantage Yearbook</title>
+    <sub-title lang="en">Year of 1985</sub-title>
+    <desc>See the the most common faces in music from a specific year with some lesser known classics you might have forgotten.</desc>
     <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vantage_yearbook.png" />
+    <previously-shown />
   </programme>
-  <programme start="20261208120000 +0000" stop="20261208140000 +0000" channel="vantage-base">
-    <title>Beatz</title>
+  <programme start="20261221190000 +0000" stop="20261221210000 +0000" channel="vantage-classic">
+    <title>Retro Charts</title>
+    <sub-title lang="en">12th December 1996</sub-title>
+    <desc>Take a blast though a specific week of chart history. Retro Charts plays the top 20 of a specific week &amp; year.</desc>
     <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/retrocharts.png" />
+    <new />
   </programme>
-  <programme start="20261208140000 +0000" stop="20261208160000 +0000" channel="vantage-base">
-    <title>00's Beats</title>
+  <programme start="20261221210000 +0000" stop="20261221220000 +0000" channel="vantage-classic">
+    <title>The 80's</title>
+    <desc>The start of the music video era, with 80's classics not to be forgotten as well as some you probably have forgotten (for good reason!).</desc>
     <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the80s.png" />
   </programme>
-  <programme start="20261208160000 +0000" stop="20261209040000 +0000" channel="vantage-base">
-    <title>Beatz</title>
+  <programme start="20261221220000 +0000" stop="20261221230000 +0000" channel="vantage-classic">
+    <title>The 90's</title>
+    <desc>Britpop, Jamming basslines, Catchy pop, forgotten boy bands with a bit of hip hop. It's the 90's baby.</desc>
     <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the90s.png" />
   </programme>
-  <programme start="20261209040000 +0000" stop="20261209060000 +0000" channel="vantage-base">
-    <title>Wake Up To 80's Beats</title>
+  <programme start="20261221230000 +0000" stop="20261222000000 +0000" channel="vantage-classic">
+    <title>The 00's</title>
+    <desc>A mix of the hits of 2000's along with some more lesser known artists.</desc>
     <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the00s.png" />
   </programme>
-  <programme start="20261209060000 +0000" stop="20261209080000 +0000" channel="vantage-base">
-    <title>Wake Up To 90's Beats</title>
+  <programme start="20261222000000 +0000" stop="20261222040000 +0000" channel="vantage-classic">
+    <title>Retro Mix</title>
+    <desc>A mix of 70's, 80's &amp; 90's hits featuring the classics you remember and then some.</desc>
     <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/retromix.png" />
   </programme>
-  <programme start="20261209080000 +0000" stop="20261209120000 +0000" channel="vantage-base">
-    <title>Wake Up To 00's Beats</title>
+  <programme start="20261222040000 +0000" stop="20261222060000 +0000" channel="vantage-classic">
+    <title>Wake Up To The 80s</title>
+    <desc>Get ready for your day with some 80's classics!</desc>
     <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/wakeupto80s.png" />
   </programme>
-  <programme start="20261209120000 +0000" stop="20261209140000 +0000" channel="vantage-base">
-    <title>Beatz</title>
+  <programme start="20261222060000 +0000" stop="20261222080000 +0000" channel="vantage-classic">
+    <title>Wake Up To The 90s</title>
+    <desc>Get ready for your day with some 90's classics!</desc>
     <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/wakeupto90s.png" />
   </programme>
-  <programme start="20261209140000 +0000" stop="20261209160000 +0000" channel="vantage-base">
-    <title>00's Beats</title>
+  <programme start="20261222080000 +0000" stop="20261222100000 +0000" channel="vantage-classic">
+    <title>Wake Up To The 00s</title>
+    <desc>Get ready for your day with some 00's classics!</desc>
     <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/wakeupto00s.png" />
   </programme>
-  <programme start="20261209160000 +0000" stop="20261209210000 +0000" channel="vantage-base">
-    <title>Beatz</title>
+  <programme start="20261222100000 +0000" stop="20261222120000 +0000" channel="vantage-classic">
+    <title>The 80's</title>
+    <desc>The start of the music video era, with 80's classics not to be forgotten as well as some you probably have forgotten (for good reason!).</desc>
     <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the80s.png" />
   </programme>
-  <programme start="20261209210000 +0000" stop="20261209220000 +0000" channel="vantage-base">
-    <title>Vantage Jamz</title>
-    <desc>From classic hip-hop to the newest rap beats, Vantage Raps has you covered for an hour of rap &amp; hip-hop music.</desc>
+  <programme start="20261222120000 +0000" stop="20261222140000 +0000" channel="vantage-classic">
+    <title>The 90's</title>
+    <desc>Britpop, Jamming basslines, Catchy pop, forgotten boy bands with a bit of hip hop. It's the 90's baby.</desc>
     <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vantageraps.png" />
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the90s.png" />
   </programme>
-  <programme start="20261209220000 +0000" stop="20261209230000 +0000" channel="vantage-base">
-    <title>Vantage Velvet</title>
-    <desc>Smooth slow jams, R&amp;B and sexy videos to finalise your evening.</desc>
+  <programme start="20261222140000 +0000" stop="20261222160000 +0000" channel="vantage-classic">
+    <title>The 00's</title>
+    <desc>A mix of the hits of 2000's along with some more lesser known artists.</desc>
     <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vvelvet.png" />
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the00s.png" />
   </programme>
-  <programme start="20261209230000 +0000" stop="20261210040000 +0000" channel="vantage-base">
-    <title>Beatz</title>
+  <programme start="20261222160000 +0000" stop="20261222180000 +0000" channel="vantage-classic">
+    <title>Retro Mix</title>
+    <desc>A mix of 70's, 80's &amp; 90's hits featuring the classics you remember and then some.</desc>
     <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/retromix.png" />
   </programme>
-  <programme start="20261210040000 +0000" stop="20261210060000 +0000" channel="vantage-base">
-    <title>Wake Up To 80's Beats</title>
+  <programme start="20261222180000 +0000" stop="20261222190000 +0000" channel="vantage-classic">
+    <title>Vantage Yearbook</title>
+    <sub-title lang="en">Year of 1986</sub-title>
+    <desc>See the the most common faces in music from a specific year with some lesser known classics you might have forgotten.</desc>
     <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vantage_yearbook.png" />
+    <previously-shown />
   </programme>
-  <programme start="20261210060000 +0000" stop="20261210080000 +0000" channel="vantage-base">
-    <title>Wake Up To 90's Beats</title>
+  <programme start="20261222190000 +0000" stop="20261222200000 +0000" channel="vantage-classic">
+    <title>Alternative Classics</title>
+    <sub-title lang="en">Episode #0013</sub-title>
+    <desc>A collection of iconic alternative, indie, and grunge music videos.</desc>
     <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/alternativeclassics.png" />
+    <new />
   </programme>
-  <programme start="20261210080000 +0000" stop="20261210120000 +0000" channel="vantage-base">
-    <title>Wake Up To 00's Beats</title>
+  <programme start="20261222200000 +0000" stop="20261222210000 +0000" channel="vantage-classic">
+    <title>Alternative Classics</title>
+    <sub-title lang="en">Episode #0012</sub-title>
+    <desc>A collection of iconic alternative, indie, and grunge music videos.</desc>
     <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/alternativeclassics.png" />
+    <previously-shown />
   </programme>
-  <programme start="20261210120000 +0000" stop="20261210140000 +0000" channel="vantage-base">
-    <title>Beatz</title>
+  <programme start="20261222210000 +0000" stop="20261222220000 +0000" channel="vantage-classic">
+    <title>The 80's</title>
+    <desc>The start of the music video era, with 80's classics not to be forgotten as well as some you probably have forgotten (for good reason!).</desc>
     <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the80s.png" />
   </programme>
-  <programme start="20261210140000 +0000" stop="20261210160000 +0000" channel="vantage-base">
-    <title>00's Beats</title>
+  <programme start="20261222220000 +0000" stop="20261222230000 +0000" channel="vantage-classic">
+    <title>The 90's</title>
+    <desc>Britpop, Jamming basslines, Catchy pop, forgotten boy bands with a bit of hip hop. It's the 90's baby.</desc>
     <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the90s.png" />
   </programme>
-  <programme start="20261210160000 +0000" stop="20261211040000 +0000" channel="vantage-base">
-    <title>Beatz</title>
+  <programme start="20261222230000 +0000" stop="20261223000000 +0000" channel="vantage-classic">
+    <title>The 00's</title>
+    <desc>A mix of the hits of 2000's along with some more lesser known artists.</desc>
     <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the00s.png" />
   </programme>
-  <programme start="20261211040000 +0000" stop="20261211060000 +0000" channel="vantage-base">
-    <title>Wake Up To 80's Beats</title>
+  <programme start="20261223000000 +0000" stop="20261223040000 +0000" channel="vantage-classic">
+    <title>Retro Mix</title>
+    <desc>A mix of 70's, 80's &amp; 90's hits featuring the classics you remember and then some.</desc>
     <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/retromix.png" />
   </programme>
-  <programme start="20261211060000 +0000" stop="20261211080000 +0000" channel="vantage-base">
-    <title>Wake Up To 90's Beats</title>
+  <programme start="20261223040000 +0000" stop="20261223060000 +0000" channel="vantage-classic">
+    <title>Wake Up To The 80s</title>
+    <desc>Get ready for your day with some 80's classics!</desc>
     <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/wakeupto80s.png" />
   </programme>
-  <programme start="20261211080000 +0000" stop="20261211120000 +0000" channel="vantage-base">
-    <title>Wake Up To 00's Beats</title>
+  <programme start="20261223060000 +0000" stop="20261223080000 +0000" channel="vantage-classic">
+    <title>Wake Up To The 90s</title>
+    <desc>Get ready for your day with some 90's classics!</desc>
     <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/wakeupto90s.png" />
   </programme>
-  <programme start="20261211120000 +0000" stop="20261211140000 +0000" channel="vantage-base">
-    <title>Beatz</title>
+  <programme start="20261223080000 +0000" stop="20261223100000 +0000" channel="vantage-classic">
+    <title>Wake Up To The 00s</title>
+    <desc>Get ready for your day with some 00's classics!</desc>
     <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/wakeupto00s.png" />
   </programme>
-  <programme start="20261211140000 +0000" stop="20261211160000 +0000" channel="vantage-base">
-    <title>00's Beats</title>
+  <programme start="20261223100000 +0000" stop="20261223120000 +0000" channel="vantage-classic">
+    <title>The 80's</title>
+    <desc>The start of the music video era, with 80's classics not to be forgotten as well as some you probably have forgotten (for good reason!).</desc>
     <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the80s.png" />
   </programme>
-  <programme start="20261211160000 +0000" stop="20261212040000 +0000" channel="vantage-base">
-    <title>Beatz</title>
+  <programme start="20261223120000 +0000" stop="20261223140000 +0000" channel="vantage-classic">
+    <title>The 90's</title>
+    <desc>Britpop, Jamming basslines, Catchy pop, forgotten boy bands with a bit of hip hop. It's the 90's baby.</desc>
     <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the90s.png" />
   </programme>
-  <programme start="20261212040000 +0000" stop="20261212060000 +0000" channel="vantage-base">
-    <title>Wake Up To 80's Beats</title>
+  <programme start="20261223140000 +0000" stop="20261223160000 +0000" channel="vantage-classic">
+    <title>The 00's</title>
+    <desc>A mix of the hits of 2000's along with some more lesser known artists.</desc>
     <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the00s.png" />
   </programme>
-  <programme start="20261212060000 +0000" stop="20261212080000 +0000" channel="vantage-base">
-    <title>Wake Up To 90's Beats</title>
+  <programme start="20261223160000 +0000" stop="20261223180000 +0000" channel="vantage-classic">
+    <title>Retro Mix</title>
+    <desc>A mix of 70's, 80's &amp; 90's hits featuring the classics you remember and then some.</desc>
     <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/retromix.png" />
   </programme>
-  <programme start="20261212080000 +0000" stop="20261212120000 +0000" channel="vantage-base">
-    <title>Wake Up To 00's Beats</title>
+  <programme start="20261223180000 +0000" stop="20261223190000 +0000" channel="vantage-classic">
+    <title>Vantage Yearbook</title>
+    <sub-title lang="en">Year of 1987</sub-title>
+    <desc>See the the most common faces in music from a specific year with some lesser known classics you might have forgotten.</desc>
     <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vantage_yearbook.png" />
+    <previously-shown />
   </programme>
-  <programme start="20261212120000 +0000" stop="20261212140000 +0000" channel="vantage-base">
-    <title>Beatz</title>
+  <programme start="20261223190000 +0000" stop="20261223200000 +0000" channel="vantage-classic">
+    <title>Vantage Rap Classics</title>
+    <sub-title lang="en">Episode #0014</sub-title>
+    <desc>A blast of classic hip-hop from the 80's &amp; 90s.</desc>
     <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/classicraps.png" />
+    <new />
   </programme>
-  <programme start="20261212140000 +0000" stop="20261212160000 +0000" channel="vantage-base">
-    <title>00's Beats</title>
+  <programme start="20261223200000 +0000" stop="20261223210000 +0000" channel="vantage-classic">
+    <title>Vantage Rap Classics</title>
+    <sub-title lang="en">Episode #0012</sub-title>
+    <desc>A blast of classic hip-hop from the 80's &amp; 90s.</desc>
     <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/classicraps.png" />
+    <previously-shown />
   </programme>
-  <programme start="20261212160000 +0000" stop="20261213040000 +0000" channel="vantage-base">
-    <title>Beatz</title>
+  <programme start="20261223210000 +0000" stop="20261223220000 +0000" channel="vantage-classic">
+    <title>The 80's</title>
+    <desc>The start of the music video era, with 80's classics not to be forgotten as well as some you probably have forgotten (for good reason!).</desc>
     <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the80s.png" />
   </programme>
-  <programme start="20261213040000 +0000" stop="20261213060000 +0000" channel="vantage-base">
-    <title>Wake Up To 80's Beats</title>
+  <programme start="20261223220000 +0000" stop="20261223230000 +0000" channel="vantage-classic">
+    <title>The 90's</title>
+    <desc>Britpop, Jamming basslines, Catchy pop, forgotten boy bands with a bit of hip hop. It's the 90's baby.</desc>
     <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the90s.png" />
   </programme>
-  <programme start="20261213060000 +0000" stop="20261213080000 +0000" channel="vantage-base">
-    <title>Wake Up To 90's Beats</title>
+  <programme start="20261223230000 +0000" stop="20261224000000 +0000" channel="vantage-classic">
+    <title>The 00's</title>
+    <desc>A mix of the hits of 2000's along with some more lesser known artists.</desc>
     <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the00s.png" />
   </programme>
-  <programme start="20261213080000 +0000" stop="20261213120000 +0000" channel="vantage-base">
-    <title>Wake Up To 00's Beats</title>
+  <programme start="20261224000000 +0000" stop="20261224040000 +0000" channel="vantage-classic">
+    <title>Retro Mix</title>
+    <desc>A mix of 70's, 80's &amp; 90's hits featuring the classics you remember and then some.</desc>
     <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/retromix.png" />
   </programme>
-  <programme start="20261213120000 +0000" stop="20261213140000 +0000" channel="vantage-base">
-    <title>Beatz</title>
+  <programme start="20261224040000 +0000" stop="20261224060000 +0000" channel="vantage-classic">
+    <title>Wake Up To The 80s</title>
+    <desc>Get ready for your day with some 80's classics!</desc>
     <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/wakeupto80s.png" />
   </programme>
-  <programme start="20261213140000 +0000" stop="20261213160000 +0000" channel="vantage-base">
-    <title>00's Beats</title>
+  <programme start="20261224060000 +0000" stop="20261224080000 +0000" channel="vantage-classic">
+    <title>Wake Up To The 90s</title>
+    <desc>Get ready for your day with some 90's classics!</desc>
     <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/wakeupto90s.png" />
   </programme>
-  <programme start="20261213160000 +0000" stop="20261214000000 +0000" channel="vantage-base">
-    <title>Beatz</title>
+  <programme start="20261224080000 +0000" stop="20261224100000 +0000" channel="vantage-classic">
+    <title>Wake Up To The 00s</title>
+    <desc>Get ready for your day with some 00's classics!</desc>
     <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/wakeupto00s.png" />
+  </programme>
+  <programme start="20261224100000 +0000" stop="20261224120000 +0000" channel="vantage-classic">
+    <title>The 80's</title>
+    <desc>The start of the music video era, with 80's classics not to be forgotten as well as some you probably have forgotten (for good reason!).</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the80s.png" />
+  </programme>
+  <programme start="20261224120000 +0000" stop="20261224140000 +0000" channel="vantage-classic">
+    <title>The 90's</title>
+    <desc>Britpop, Jamming basslines, Catchy pop, forgotten boy bands with a bit of hip hop. It's the 90's baby.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the90s.png" />
+  </programme>
+  <programme start="20261224140000 +0000" stop="20261224160000 +0000" channel="vantage-classic">
+    <title>The 00's</title>
+    <desc>A mix of the hits of 2000's along with some more lesser known artists.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the00s.png" />
+  </programme>
+  <programme start="20261224160000 +0000" stop="20261224180000 +0000" channel="vantage-classic">
+    <title>Retro Mix</title>
+    <desc>A mix of 70's, 80's &amp; 90's hits featuring the classics you remember and then some.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/retromix.png" />
+  </programme>
+  <programme start="20261224180000 +0000" stop="20261224190000 +0000" channel="vantage-classic">
+    <title>Vantage Yearbook</title>
+    <sub-title lang="en">Year of 1988</sub-title>
+    <desc>See the the most common faces in music from a specific year with some lesser known classics you might have forgotten.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vantage_yearbook.png" />
+    <previously-shown />
+  </programme>
+  <programme start="20261224190000 +0000" stop="20261224210000 +0000" channel="vantage-classic">
+    <title>Vantage Rock Classics</title>
+    <sub-title lang="en">Episode #0011</sub-title>
+    <desc>Exploring the great classics of rock thoughout the 70s, 80s, 90s and 2000's.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/rockclassics.png" />
+    <new />
+  </programme>
+  <programme start="20261224210000 +0000" stop="20261224220000 +0000" channel="vantage-classic">
+    <title>The 80's</title>
+    <desc>The start of the music video era, with 80's classics not to be forgotten as well as some you probably have forgotten (for good reason!).</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the80s.png" />
+  </programme>
+  <programme start="20261224220000 +0000" stop="20261224230000 +0000" channel="vantage-classic">
+    <title>The 90's</title>
+    <desc>Britpop, Jamming basslines, Catchy pop, forgotten boy bands with a bit of hip hop. It's the 90's baby.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the90s.png" />
+  </programme>
+  <programme start="20261224230000 +0000" stop="20261225000000 +0000" channel="vantage-classic">
+    <title>The 00's</title>
+    <desc>A mix of the hits of 2000's along with some more lesser known artists.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the00s.png" />
+  </programme>
+  <programme start="20261225000000 +0000" stop="20261225040000 +0000" channel="vantage-classic">
+    <title>Retro Mix</title>
+    <desc>A mix of 70's, 80's &amp; 90's hits featuring the classics you remember and then some.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/retromix.png" />
+  </programme>
+  <programme start="20261225040000 +0000" stop="20261225060000 +0000" channel="vantage-classic">
+    <title>Wake Up To The 80s</title>
+    <desc>Get ready for your day with some 80's classics!</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/wakeupto80s.png" />
+  </programme>
+  <programme start="20261225060000 +0000" stop="20261225080000 +0000" channel="vantage-classic">
+    <title>Wake Up To The 90s</title>
+    <desc>Get ready for your day with some 90's classics!</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/wakeupto90s.png" />
+  </programme>
+  <programme start="20261225080000 +0000" stop="20261225100000 +0000" channel="vantage-classic">
+    <title>Wake Up To The 00s</title>
+    <desc>Get ready for your day with some 00's classics!</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/wakeupto00s.png" />
+  </programme>
+  <programme start="20261225100000 +0000" stop="20261225120000 +0000" channel="vantage-classic">
+    <title>The 80's</title>
+    <desc>The start of the music video era, with 80's classics not to be forgotten as well as some you probably have forgotten (for good reason!).</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the80s.png" />
+  </programme>
+  <programme start="20261225120000 +0000" stop="20261225140000 +0000" channel="vantage-classic">
+    <title>The 90's</title>
+    <desc>Britpop, Jamming basslines, Catchy pop, forgotten boy bands with a bit of hip hop. It's the 90's baby.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the90s.png" />
+  </programme>
+  <programme start="20261225140000 +0000" stop="20261225160000 +0000" channel="vantage-classic">
+    <title>The 00's</title>
+    <desc>A mix of the hits of 2000's along with some more lesser known artists.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the00s.png" />
+  </programme>
+  <programme start="20261225160000 +0000" stop="20261225180000 +0000" channel="vantage-classic">
+    <title>Retro Mix</title>
+    <desc>A mix of 70's, 80's &amp; 90's hits featuring the classics you remember and then some.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/retromix.png" />
+  </programme>
+  <programme start="20261225180000 +0000" stop="20261225190000 +0000" channel="vantage-classic">
+    <title>Vantage Yearbook</title>
+    <sub-title lang="en">Year of 1989</sub-title>
+    <desc>See the the most common faces in music from a specific year with some lesser known classics you might have forgotten.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vantage_yearbook.png" />
+    <previously-shown />
+  </programme>
+  <programme start="20261225190000 +0000" stop="20261225210000 +0000" channel="vantage-classic">
+    <title>Vantage Club Classics</title>
+    <sub-title lang="en">Episode #0013</sub-title>
+    <desc>The biggest classic house, trance, and electronic dance floor anthems from the golden era of clubbing.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/clubclassics.jpg" />
+    <new />
+  </programme>
+  <programme start="20261225210000 +0000" stop="20261225220000 +0000" channel="vantage-classic">
+    <title>The 80's</title>
+    <desc>The start of the music video era, with 80's classics not to be forgotten as well as some you probably have forgotten (for good reason!).</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the80s.png" />
+  </programme>
+  <programme start="20261225220000 +0000" stop="20261225230000 +0000" channel="vantage-classic">
+    <title>The 90's</title>
+    <desc>Britpop, Jamming basslines, Catchy pop, forgotten boy bands with a bit of hip hop. It's the 90's baby.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the90s.png" />
+  </programme>
+  <programme start="20261225230000 +0000" stop="20261226000000 +0000" channel="vantage-classic">
+    <title>The 00's</title>
+    <desc>A mix of the hits of 2000's along with some more lesser known artists.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the00s.png" />
+  </programme>
+  <programme start="20261226000000 +0000" stop="20261226040000 +0000" channel="vantage-classic">
+    <title>Retro Mix</title>
+    <desc>A mix of 70's, 80's &amp; 90's hits featuring the classics you remember and then some.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/retromix.png" />
+  </programme>
+  <programme start="20261226040000 +0000" stop="20261226060000 +0000" channel="vantage-classic">
+    <title>Wake Up To The 80s</title>
+    <desc>Get ready for your day with some 80's classics!</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/wakeupto80s.png" />
+  </programme>
+  <programme start="20261226060000 +0000" stop="20261226080000 +0000" channel="vantage-classic">
+    <title>Wake Up To The 90s</title>
+    <desc>Get ready for your day with some 90's classics!</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/wakeupto90s.png" />
+  </programme>
+  <programme start="20261226080000 +0000" stop="20261226100000 +0000" channel="vantage-classic">
+    <title>Wake Up To The 00s</title>
+    <desc>Get ready for your day with some 00's classics!</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/wakeupto00s.png" />
+  </programme>
+  <programme start="20261226100000 +0000" stop="20261226120000 +0000" channel="vantage-classic">
+    <title>The 80's</title>
+    <desc>The start of the music video era, with 80's classics not to be forgotten as well as some you probably have forgotten (for good reason!).</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the80s.png" />
+  </programme>
+  <programme start="20261226120000 +0000" stop="20261226140000 +0000" channel="vantage-classic">
+    <title>The 90's</title>
+    <desc>Britpop, Jamming basslines, Catchy pop, forgotten boy bands with a bit of hip hop. It's the 90's baby.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the90s.png" />
+  </programme>
+  <programme start="20261226140000 +0000" stop="20261226160000 +0000" channel="vantage-classic">
+    <title>The 00's</title>
+    <desc>A mix of the hits of 2000's along with some more lesser known artists.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the00s.png" />
+  </programme>
+  <programme start="20261226160000 +0000" stop="20261226170000 +0000" channel="vantage-classic">
+    <title>Vantage Collection</title>
+    <sub-title lang="en">U2</sub-title>
+    <desc>Take a dive into the Vantage collections with a curated unique theme each show.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vantagecollection.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20261226170000 +0000" stop="20261226190000 +0000" channel="vantage-classic">
+    <title>Retro Charts</title>
+    <sub-title lang="en">12th December 1996</sub-title>
+    <desc>Take a blast though a specific week of chart history. Retro Charts plays the top 20 of a specific week &amp; year.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/retrocharts.png" />
+    <previously-shown />
+  </programme>
+  <programme start="20261226190000 +0000" stop="20261226210000 +0000" channel="vantage-classic">
+    <title>Vantage Club Classics</title>
+    <sub-title lang="en">Episode #0012</sub-title>
+    <desc>The biggest classic house, trance, and electronic dance floor anthems from the golden era of clubbing.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/clubclassics.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20261226210000 +0000" stop="20261226230000 +0000" channel="vantage-classic">
+    <title>Vantage Rock Classics</title>
+    <sub-title lang="en">Episode #0011</sub-title>
+    <desc>Exploring the great classics of rock thoughout the 70s, 80s, 90s and 2000's.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/rockclassics.png" />
+    <previously-shown />
+  </programme>
+  <programme start="20261226230000 +0000" stop="20261227000000 +0000" channel="vantage-classic">
+    <title>Alternative Classics</title>
+    <sub-title lang="en">Episode #0013</sub-title>
+    <desc>A collection of iconic alternative, indie, and grunge music videos.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/alternativeclassics.png" />
+    <previously-shown />
+  </programme>
+  <programme start="20261227000000 +0000" stop="20261227010000 +0000" channel="vantage-classic">
+    <title>Vantage Rap Classics</title>
+    <sub-title lang="en">Episode #0013</sub-title>
+    <desc>A blast of classic hip-hop from the 80's &amp; 90s.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/classicraps.png" />
+    <previously-shown />
+  </programme>
+  <programme start="20261227010000 +0000" stop="20261227020000 +0000" channel="vantage-classic">
+    <title>Vantage Chillout Classics</title>
+    <sub-title lang="en">Episode #0012</sub-title>
+    <desc>Relax and unwind with a chill mix of timeless ambient, lounge, and downtempo classics.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/classicschilled.png" />
+    <previously-shown />
+  </programme>
+  <programme start="20261227020000 +0000" stop="20261227030000 +0000" channel="vantage-classic">
+    <title>Vantage Chillout Classics</title>
+    <sub-title lang="en">Episode #0010</sub-title>
+    <desc>Relax and unwind with a chill mix of timeless ambient, lounge, and downtempo classics.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/classicschilled.png" />
+    <previously-shown />
+  </programme>
+  <programme start="20261227030000 +0000" stop="20261227040000 +0000" channel="vantage-classic">
+    <title>Vantage Collection</title>
+    <sub-title lang="en">U2</sub-title>
+    <desc>Take a dive into the Vantage collections with a curated unique theme each show.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vantagecollection.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20261227040000 +0000" stop="20261227060000 +0000" channel="vantage-classic">
+    <title>Wake Up To The 80s</title>
+    <desc>Get ready for your day with some 80's classics!</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/wakeupto80s.png" />
+  </programme>
+  <programme start="20261227060000 +0000" stop="20261227080000 +0000" channel="vantage-classic">
+    <title>Wake Up To The 90s</title>
+    <desc>Get ready for your day with some 90's classics!</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/wakeupto90s.png" />
+  </programme>
+  <programme start="20261227080000 +0000" stop="20261227100000 +0000" channel="vantage-classic">
+    <title>Wake Up To The 00s</title>
+    <desc>Get ready for your day with some 00's classics!</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/wakeupto00s.png" />
+  </programme>
+  <programme start="20261227100000 +0000" stop="20261227110000 +0000" channel="vantage-classic">
+    <title>Vantage Club Classics</title>
+    <sub-title lang="en">Episode #0004</sub-title>
+    <desc>The biggest classic house, trance, and electronic dance floor anthems from the golden era of clubbing.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/clubclassics.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20261227110000 +0000" stop="20261227130000 +0000" channel="vantage-classic">
+    <title>The 80's</title>
+    <desc>The start of the music video era, with 80's classics not to be forgotten as well as some you probably have forgotten (for good reason!).</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the80s.png" />
+  </programme>
+  <programme start="20261227130000 +0000" stop="20261227150000 +0000" channel="vantage-classic">
+    <title>The 90's</title>
+    <desc>Britpop, Jamming basslines, Catchy pop, forgotten boy bands with a bit of hip hop. It's the 90's baby.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the90s.png" />
+  </programme>
+  <programme start="20261227150000 +0000" stop="20261227180000 +0000" channel="vantage-classic">
+    <title>The 00's</title>
+    <desc>A mix of the hits of 2000's along with some more lesser known artists.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the00s.png" />
+  </programme>
+  <programme start="20261227180000 +0000" stop="20261228170000 +0000" channel="vantage-classic">
+    <title>Vantage Yearbook</title>
+    <sub-title lang="en">Year of 1993</sub-title>
+    <desc>See the the most common faces in music from a specific year with some lesser known classics you might have forgotten.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vantage_yearbook.png" />
+    <previously-shown />
+  </programme>
+  <programme start="20261227170000 +0000" stop="20261227190000 +0000" channel="vantage-classic">
+    <title>Vantage Yearbook</title>
+    <sub-title lang="en">Year of 2003</sub-title>
+    <desc>See the the most common faces in music from a specific year with some lesser known classics you might have forgotten.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vantage_yearbook.png" />
+    <new />
+  </programme>
+  <programme start="20261227190000 +0000" stop="20261227200000 +0000" channel="vantage-classic">
+    <title>Vantage Chillout Classics</title>
+    <sub-title lang="en">Episode #0013</sub-title>
+    <desc>Relax and unwind with a chill mix of timeless ambient, lounge, and downtempo classics.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/classicschilled.png" />
+    <new />
+  </programme>
+  <programme start="20261227200000 +0000" stop="20261227210000 +0000" channel="vantage-classic">
+    <title>Vantage Chillout Classics</title>
+    <sub-title lang="en">Episode #0011</sub-title>
+    <desc>Relax and unwind with a chill mix of timeless ambient, lounge, and downtempo classics.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/classicschilled.png" />
+    <previously-shown />
+  </programme>
+  <programme start="20261227210000 +0000" stop="20261227220000 +0000" channel="vantage-classic">
+    <title>The 80's</title>
+    <desc>The start of the music video era, with 80's classics not to be forgotten as well as some you probably have forgotten (for good reason!).</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the80s.png" />
+  </programme>
+  <programme start="20261227220000 +0000" stop="20261227230000 +0000" channel="vantage-classic">
+    <title>The 90's</title>
+    <desc>Britpop, Jamming basslines, Catchy pop, forgotten boy bands with a bit of hip hop. It's the 90's baby.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the90s.png" />
+  </programme>
+  <programme start="20261227230000 +0000" stop="20261228000000 +0000" channel="vantage-classic">
+    <title>The 00's</title>
+    <desc>A mix of the hits of 2000's along with some more lesser known artists.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the00s.png" />
   </programme>
 </tv>
