@@ -274,17 +274,29 @@
     <url>http://www.tmsapi.com</url>
     <display-name lang="en">Stingray Jukebox Oldies</display-name>
   </channel>
-  <channel id="Stingray Franco Retro">
-    <icon src="http://dtil.tmsimg.com/assets/s45246_ll_h15_ab.png?w=360&amp;h=270" />
-    <icon src="http://dtil.tmsimg.com/assets/s45246_ll_h15_ab.png?w=360&amp;h=270" />
+  <channel id="Stingray Souvenirs">
+    <icon src="http://dtil.tmsimg.com/assets/s21615_ll_h15_ab.png?w=360&amp;h=270" />
+    <icon src="http://dtil.tmsimg.com/assets/s21615_ll_h15_ab.png?w=360&amp;h=270" />
     <url>http://www.tmsapi.com</url>
-    <display-name lang="en">Stingray Franco Retro</display-name>
+    <display-name lang="en">Stingray Souvenirs</display-name>
   </channel>
   <channel id="Stingray Franco Country">
     <icon src="http://dtil.tmsimg.com/assets/s21613_ll_h15_aa.png?w=360&amp;h=270" />
     <icon src="http://dtil.tmsimg.com/assets/s21613_ll_h15_aa.png?w=360&amp;h=270" />
     <url>http://www.tmsapi.com</url>
     <display-name lang="en">Stingray Franco Country</display-name>
+  </channel>
+  <channel id="Stingray le Palmares">
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG002BDZ6L.png?w=360&amp;h=270" />
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG002BDZ6L.png?w=360&amp;h=270" />
+    <url>http://www.tmsapi.com</url>
+    <display-name lang="en">Stingray Le Palmarès</display-name>
+  </channel>
+  <channel id="Stingray Franco Retro">
+    <icon src="http://dtil.tmsimg.com/assets/s45246_ll_h15_ab.png?w=360&amp;h=270" />
+    <icon src="http://dtil.tmsimg.com/assets/s45246_ll_h15_ab.png?w=360&amp;h=270" />
+    <url>http://www.tmsapi.com</url>
+    <display-name lang="en">Stingray Franco Retro</display-name>
   </channel>
   <channel id="Stingray TikTok Radio">
     <icon src="http://dtil.tmsimg.com/assets/s122943_ll_h15_aa.png?w=360&amp;h=270" />
@@ -303,18 +315,6 @@
     <icon src="http://dtil.tmsimg.com/assets/s21616_ll_h15_aa.png?w=360&amp;h=270" />
     <url>http://www.tmsapi.com</url>
     <display-name lang="en">Stingray Franco Pop</display-name>
-  </channel>
-  <channel id="Stingray le Palmares">
-    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG002BDZ6L.png?w=360&amp;h=270" />
-    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG002BDZ6L.png?w=360&amp;h=270" />
-    <url>http://www.tmsapi.com</url>
-    <display-name lang="en">Stingray Le Palmarès</display-name>
-  </channel>
-  <channel id="Stingray Souvenirs">
-    <icon src="http://dtil.tmsimg.com/assets/s21615_ll_h15_ab.png?w=360&amp;h=270" />
-    <icon src="http://dtil.tmsimg.com/assets/s21615_ll_h15_ab.png?w=360&amp;h=270" />
-    <url>http://www.tmsapi.com</url>
-    <display-name lang="en">Stingray Souvenirs</display-name>
   </channel>
   <channel id="Kronehit TV">
     <display-name lang="de">Kronehit TV HD</display-name>
@@ -508,57 +508,9 @@
     <display-name>Rock TV</display-name>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBC1100011RK_20241022T043817SQUARE.png" />
   </channel>
-  <programme start="20261217030000 +0200" stop="20261217033000 +0200" channel="mtv-spankin’new-ca">
+  <programme start="20261217050000 +0200" stop="20261217093000 +0200" channel="mtv-spankin’new-ca">
     <title lang="en">MTV Spankin’ New</title>
-    <desc lang="en">You hear it first! MTV SPANKIN’ NEW is the place to discover new artists before they become household names. It’s the ultimate music experience to stay ahead of the trends.</desc>
-  </programme>
-  <programme start="20261217033000 +0200" stop="20261217040000 +0200" channel="mtv-spankin’new-ca">
-    <title lang="en">MTV Spankin’ New</title>
-    <desc lang="en">You hear it first! MTV SPANKIN’ NEW is the place to discover new artists before they become household names. It’s the ultimate music experience to stay ahead of the trends.</desc>
-  </programme>
-  <programme start="20261217040000 +0200" stop="20261217043000 +0200" channel="mtv-spankin’new-ca">
-    <title lang="en">MTV Spankin’ New</title>
-    <desc lang="en">You hear it first! MTV SPANKIN’ NEW is the place to discover new artists before they become household names. It’s the ultimate music experience to stay ahead of the trends.</desc>
-  </programme>
-  <programme start="20261217043000 +0200" stop="20261217050000 +0200" channel="mtv-spankin’new-ca">
-    <title lang="en">MTV Spankin’ New</title>
-    <desc lang="en">You hear it first! MTV SPANKIN’ NEW is the place to discover new artists before they become household names. It’s the ultimate music experience to stay ahead of the trends.</desc>
-  </programme>
-  <programme start="20261217050000 +0200" stop="20261217053000 +0200" channel="mtv-spankin’new-ca">
-    <title lang="en">MTV Spankin’ New</title>
-    <desc lang="en">You hear it first! MTV SPANKIN’ NEW is the place to discover new artists before they become household names. It’s the ultimate music experience to stay ahead of the trends.</desc>
-  </programme>
-  <programme start="20261217053000 +0200" stop="20261217060000 +0200" channel="mtv-spankin’new-ca">
-    <title lang="en">MTV Spankin’ New</title>
-    <desc lang="en">You hear it first! MTV SPANKIN’ NEW is the place to discover new artists before they become household names. It’s the ultimate music experience to stay ahead of the trends.</desc>
-  </programme>
-  <programme start="20261217060000 +0200" stop="20261217063000 +0200" channel="mtv-spankin’new-ca">
-    <title lang="en">MTV Spankin’ New</title>
-    <desc lang="en">You hear it first! MTV SPANKIN’ NEW is the place to discover new artists before they become household names. It’s the ultimate music experience to stay ahead of the trends.</desc>
-  </programme>
-  <programme start="20261217063000 +0200" stop="20261217070000 +0200" channel="mtv-spankin’new-ca">
-    <title lang="en">MTV Spankin’ New</title>
-    <desc lang="en">You hear it first! MTV SPANKIN’ NEW is the place to discover new artists before they become household names. It’s the ultimate music experience to stay ahead of the trends.</desc>
-  </programme>
-  <programme start="20261217070000 +0200" stop="20261217073000 +0200" channel="mtv-spankin’new-ca">
-    <title lang="en">MTV Spankin’ New</title>
-    <desc lang="en">You hear it first! MTV SPANKIN’ NEW is the place to discover new artists before they become household names. It’s the ultimate music experience to stay ahead of the trends.</desc>
-  </programme>
-  <programme start="20261217073000 +0200" stop="20261217080000 +0200" channel="mtv-spankin’new-ca">
-    <title lang="en">MTV Spankin’ New</title>
-    <desc lang="en">You hear it first! MTV SPANKIN’ NEW is the place to discover new artists before they become household names. It’s the ultimate music experience to stay ahead of the trends.</desc>
-  </programme>
-  <programme start="20261217080000 +0200" stop="20261217083000 +0200" channel="mtv-spankin’new-ca">
-    <title lang="en">MTV Spankin’ New</title>
-    <desc lang="en">You hear it first! MTV SPANKIN’ NEW is the place to discover new artists before they become household names. It’s the ultimate music experience to stay ahead of the trends.</desc>
-  </programme>
-  <programme start="20261217083000 +0200" stop="20261217090000 +0200" channel="mtv-spankin’new-ca">
-    <title lang="en">MTV Spankin’ New</title>
-    <desc lang="en">You hear it first! MTV SPANKIN’ NEW is the place to discover new artists before they become household names. It’s the ultimate music experience to stay ahead of the trends.</desc>
-  </programme>
-  <programme start="20261217090000 +0200" stop="20261217093000 +0200" channel="mtv-spankin’new-ca">
-    <title lang="en">MTV Spankin’ New</title>
-    <desc lang="en">You hear it first! MTV SPANKIN’ NEW is the place to discover new artists before they become household names. It’s the ultimate music experience to stay ahead of the trends.</desc>
+    <desc lang="en">no info available</desc>
   </programme>
   <programme start="20261217093000 +0200" stop="20261217100000 +0200" channel="mtv-spankin’new-ca">
     <title lang="en">MTV Spankin’ New</title>
@@ -752,101 +704,37 @@
     <title lang="en">MTV Spankin’ New</title>
     <desc lang="en">You hear it first! MTV SPANKIN’ NEW is the place to discover new artists before they become household names. It’s the ultimate music experience to stay ahead of the trends.</desc>
   </programme>
-  <programme start="20261218093000 +0200" stop="20261218150000 +0200" channel="mtv-spankin’new-ca">
+  <programme start="20261218093000 +0200" stop="20261218100000 +0200" channel="mtv-spankin’new-ca">
+    <title lang="en">MTV Spankin’ New</title>
+    <desc lang="en">You hear it first! MTV SPANKIN’ NEW is the place to discover new artists before they become household names. It’s the ultimate music experience to stay ahead of the trends.</desc>
+  </programme>
+  <programme start="20261218100000 +0200" stop="20261218103000 +0200" channel="mtv-spankin’new-ca">
+    <title lang="en">MTV Spankin’ New</title>
+    <desc lang="en">You hear it first! MTV SPANKIN’ NEW is the place to discover new artists before they become household names. It’s the ultimate music experience to stay ahead of the trends.</desc>
+  </programme>
+  <programme start="20261218103000 +0200" stop="20261218110000 +0200" channel="mtv-spankin’new-ca">
+    <title lang="en">MTV Spankin’ New</title>
+    <desc lang="en">You hear it first! MTV SPANKIN’ NEW is the place to discover new artists before they become household names. It’s the ultimate music experience to stay ahead of the trends.</desc>
+  </programme>
+  <programme start="20261218110000 +0200" stop="20261218113000 +0200" channel="mtv-spankin’new-ca">
+    <title lang="en">MTV Spankin’ New</title>
+    <desc lang="en">You hear it first! MTV SPANKIN’ NEW is the place to discover new artists before they become household names. It’s the ultimate music experience to stay ahead of the trends.</desc>
+  </programme>
+  <programme start="20261218113000 +0200" stop="20261218170000 +0200" channel="mtv-spankin’new-ca">
     <title lang="en">MTV Spankin’ New</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261218150000 +0200" stop="20261219030000 +0200" channel="mtv-spankin’new-ca">
+  <programme start="20261218170000 +0200" stop="20261219050000 +0200" channel="mtv-spankin’new-ca">
     <title lang="en">MTV Spankin’ New</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261219030000 +0200" stop="20261219090000 +0200" channel="mtv-spankin’new-ca">
+  <programme start="20261219050000 +0200" stop="20261219110000 +0200" channel="mtv-spankin’new-ca">
     <title lang="en">MTV Spankin’ New</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261217024708 +0200" stop="20261217031208 +0200" channel="mtv-classic-ca">
-    <title lang="en">00s Hits</title>
-    <desc lang="en">Can't Get You Out Of My Head (Kylie Minogue) / American Idiot (Green Day) / Milkshake (Kelis) / Low (Flo-Rida feat T-Pain) / American Boy (Estelle ft. Kanye West) / I Kissed A Girl (Katy Perry)</desc>
-  </programme>
-  <programme start="20261217031208 +0200" stop="20261217032708 +0200" channel="mtv-classic-ca">
-    <title lang="en">00s Hits</title>
-    <desc lang="en">It Wasn't Me (Shaggy ft. Rik Rok) / Hollaback Girl (Gwen Stefani) / Where Is The Love (The Black Eyed Peas).</desc>
-  </programme>
-  <programme start="20261217032708 +0200" stop="20261217033708 +0200" channel="mtv-classic-ca">
-    <title lang="en">00s Hits</title>
-    <desc lang="en">Hips Don't Lie (Shakira Ft. Wyclef Jean) / The Scientist (Coldplay)</desc>
-  </programme>
-  <programme start="20261217033708 +0200" stop="20261217035808 +0200" channel="mtv-classic-ca">
-    <title lang="en">00s Hits</title>
-    <desc lang="en">Beyonce / Nickelback / Katy Perry / Daft Punk.</desc>
-  </programme>
-  <programme start="20261217035808 +0200" stop="20261217041208 +0200" channel="mtv-classic-ca">
-    <title lang="en">00s Hits</title>
-    <desc lang="en">Evanescence Ft. Paul McCoy / Nelly Furtado Ft. Timbaland / Jay-Z ft. Alicia Keys.</desc>
-  </programme>
-  <programme start="20261217041208 +0200" stop="20261217043408 +0200" channel="mtv-classic-ca">
-    <title lang="en">00s Hits</title>
-    <desc lang="en">Lady Gaga / Christina Aguilera, Lil' Kim, Mya &amp; Pink / Kings Of Leon / Nelly Ft. Kelly Rowland.</desc>
-  </programme>
-  <programme start="20261217043408 +0200" stop="20261217045508 +0200" channel="mtv-classic-ca">
-    <title lang="en">00s Hits</title>
-    <desc lang="en">Kanye West Ft. Jamie Foxx / Eric Prydz / Taylor Swift / Timbaland Ft. OneRepublic / Ciara Ft. Missy Elliott.</desc>
-  </programme>
-  <programme start="20261217045508 +0200" stop="20261217050908 +0200" channel="mtv-classic-ca">
-    <title lang="en">00s Hits</title>
-    <desc lang="en">The Pussycat Dolls; Busta Rhymes / Fall Out Boy / Plain White T's.</desc>
-  </programme>
-  <programme start="20261217050908 +0200" stop="20261217053308 +0200" channel="mtv-classic-ca">
-    <title lang="en">00s Hits</title>
-    <desc lang="en">Rihanna Ft. Jay-Z / The Script / The Black Eyed Peas / Snow Patrol / Jennifer Lopez Ft. Jadakiss &amp; Styles.</desc>
-  </programme>
-  <programme start="20261217053308 +0200" stop="20261217055208 +0200" channel="mtv-classic-ca">
-    <title lang="en">00s Hits</title>
-    <desc lang="en">Kelly Clarkson / Toploader / Beyonce / Foo Fighters.</desc>
-  </programme>
-  <programme start="20261217055208 +0200" stop="20261217061208 +0200" channel="mtv-classic-ca">
-    <title lang="en">10's Hits</title>
-    <desc lang="en">What Makes You Beautiful (One Direction ) / Boom Clap (Charli XCX) / Wild Thoughts (DJ Khaled ft. Rihanna &amp; Bryson Tiller) / FRIENDS (Marshmello &amp; Anne Marie) / Work From Home (Fifth Harmony Ft. Ty Dolla $ign)</desc>
-  </programme>
-  <programme start="20261217061208 +0200" stop="20261217063808 +0200" channel="mtv-classic-ca">
-    <title lang="en">10's Hits</title>
-    <desc lang="en">We Don't Talk Anymore (Charlie Puth Ft. Selena Gomez), I like it (Cardi B ft. Bad Bunny x J Balvin), Mirrors (Justin Timberlake), A Thousand Years (Christina Perri), Uptown Funk(Mark Ronson Ft. Bruno Mars)</desc>
-  </programme>
-  <programme start="20261217063808 +0200" stop="20261217065708 +0200" channel="mtv-classic-ca">
-    <title lang="en">10's Hits</title>
-    <desc lang="en">Stay With Me (Sam Smith) / Con Altura (Rosalía &amp; J Balvin feat. El Guincho) / Feel It Still (Portugal The Man) / Airplanes (B.o.B Ft. Hayley Williams) / Get Lucky (Daft Punk Ft. Pharrell Williams)</desc>
-  </programme>
-  <programme start="20261217065708 +0200" stop="20261217071908 +0200" channel="mtv-classic-ca">
-    <title lang="en">10's Hits</title>
-    <desc lang="en">Eastside (Benny Blanco, Halsey &amp; Khalid), Just The Way You Are (Bruno Mars), Blank Space(Taylor Swift), Perfect (Ed Sheeran), See You Again (Wiz Khalifa Ft Charlie Puth)</desc>
-  </programme>
-  <programme start="20261217071908 +0200" stop="20261217074308 +0200" channel="mtv-classic-ca">
-    <title lang="en">10's Hits</title>
-    <desc lang="en">All Of Me (John Legend) / Diamonds (Rihanna) / Moves Like Jagger (Maroon 5 Ft. Christina Aguilera) / Thank u, next (Ariana Grande) / Baby (Justin Bieber Ft. Ludacris)</desc>
-  </programme>
-  <programme start="20261217074308 +0200" stop="20261217080508 +0200" channel="mtv-classic-ca">
-    <title lang="en">10's Hits</title>
-    <desc lang="en">How Deep Is Your Love (Calvin Harris &amp; Disciples), Hotline Bling (Drake), Titanium (David Guetta ft. Sia), Waka Waka (This Time For Africa) (Shakira), Super Bass (Nicki Minaj)</desc>
-  </programme>
-  <programme start="20261217080508 +0200" stop="20261217082708 +0200" channel="mtv-classic-ca">
-    <title lang="en">10's Hits</title>
-    <desc lang="en">All Of Me (John Legend)</desc>
-  </programme>
-  <programme start="20261217082708 +0200" stop="20261217084908 +0200" channel="mtv-classic-ca">
-    <title lang="en">10's Hits</title>
-    <desc lang="en">Treat You Better (Shawn Mendes), Taki Taki (DJ Snake ft. Selena Gomez, Ozuna &amp; Cardi B), Stressed Out (Twenty One Pilots), The Hills (The Weeknd)</desc>
-  </programme>
-  <programme start="20261217084908 +0200" stop="20261217091008 +0200" channel="mtv-classic-ca">
-    <title lang="en">10's Hits</title>
-    <desc lang="en">Grenade (Bruno Mars) / New Rules (Dua Lipa) / Roar (Katy Perry) / Waves (Robin Schulz Remix) (MR. PROBZ) / Drag Me Down (One Direction )</desc>
-  </programme>
-  <programme start="20261217091008 +0200" stop="20261217093208 +0200" channel="mtv-classic-ca">
-    <title lang="en">10's Hits</title>
-    <desc lang="en">What's My Name (Rihanna Ft. Drake), Clarity (Zedd Ft. Foxes), I Love It (Icona Pop Ft. Charli XCX), Closer (The Chainsmokers ft. Halsey), Échame La Culpa (Luis Fonsi &amp; Demi Lovato)</desc>
-  </programme>
-  <programme start="20261217093208 +0200" stop="20261217095408 +0200" channel="mtv-classic-ca">
-    <title lang="en">10's Hits</title>
-    <desc lang="en">Counting Stars (OneRepublic) / Love On Top (Beyonce) / No Promises (Cheat Codes ft. Demi Lovato) /  I Knew You Were Trouble (Taylor Swift) / Calma (Pedro Capó &amp; Farruko)</desc>
+  <programme start="20261217050000 +0200" stop="20261217095408 +0200" channel="mtv-classic-ca">
+    <title lang="en">MTV Classic</title>
+    <desc lang="en">no info available</desc>
   </programme>
   <programme start="20261217095408 +0200" stop="20261217101908 +0200" channel="mtv-classic-ca">
     <title lang="en">10's Hits</title>
@@ -1120,69 +1008,45 @@
     <title lang="en">10's Hits</title>
     <desc lang="en">God's Plan (Drake), Breathin' (Ariana Grande), 24K Magic (Bruno Mars), Girls Like You (Maroon 5 ft. Cardi B), What Do You Mean (Justin Bieber)</desc>
   </programme>
-  <programme start="20261218090408 +0200" stop="20261218150000 +0200" channel="mtv-classic-ca">
+  <programme start="20261218090408 +0200" stop="20261218092508 +0200" channel="mtv-classic-ca">
+    <title lang="en">10's Hits</title>
+    <desc lang="en">All About That Bass (Meghan Trainor) / This Is What You Came For (Calvin Harris Ft. Rihanna) / Give Me Everything (Pitbull Ft. Ne-yo, Afrojack And Nayer) / Wrecking Ball (Miley Cyrus) / In The Name Of Love (Martin Garrix Ft. Bebe Rexha)</desc>
+  </programme>
+  <programme start="20261218092508 +0200" stop="20261218094708 +0200" channel="mtv-classic-ca">
+    <title lang="en">10's Hits</title>
+    <desc lang="en">Firestone (Kygo Ft. Conrad Sewell), This is Me (The Greatest Showman), Chandelier (Sia), Cool Kids (Echosmith), Lush Life (Zara Larsson)</desc>
+  </programme>
+  <programme start="20261218094708 +0200" stop="20261218100908 +0200" channel="mtv-classic-ca">
+    <title lang="en">10's Hits</title>
+    <desc lang="en">Cake By The Ocean (DNCE) / Shake It Off (Taylor Swift) / Want To Want Me (Jason Derulo) / X (Equis) (Nicky Jam ft. J Balvin) / Castle On The Hill (Ed Sheeran)</desc>
+  </programme>
+  <programme start="20261218100908 +0200" stop="20261218103308 +0200" channel="mtv-classic-ca">
+    <title lang="en">10's Hits</title>
+    <desc lang="en">Faded (Alan Walker), Party Rock Anthem (LMFAO Ft. Lauren Bennett &amp; Goonrock), Moment 4 Life (Nicki Minaj Ft. Drake), Don't Let Me Down (The Chainsmokers Ft. Daya), Story Of My Life (One Direction)</desc>
+  </programme>
+  <programme start="20261218103308 +0200" stop="20261218105408 +0200" channel="mtv-classic-ca">
+    <title lang="en">10's Hits</title>
+    <desc lang="en">Beautiful People (Chris Brown Ft. Benny Benassi ) / Dark Horse (Katy Perry Ft. Juicy J) / The Lazy Song (Bruno Mars) / Despacito (Luis Fonsi Feat. Daddy Yankee) / The Middle (Zedd ft. Maren Morris, Grey)</desc>
+  </programme>
+  <programme start="20261218105408 +0200" stop="20261218111608 +0200" channel="mtv-classic-ca">
+    <title lang="en">10's Hits</title>
+    <desc lang="en">Chantaje (Shakira ft. Maluma), Pillowtalk (ZAYN), Hey Brother (Avicii), Better Now (Post Malone), Radioactive (Imagine Dragons)</desc>
+  </programme>
+  <programme start="20261218111608 +0200" stop="20261218170000 +0200" channel="mtv-classic-ca">
     <title lang="en">MTV Classic</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261218150000 +0200" stop="20261219030000 +0200" channel="mtv-classic-ca">
+  <programme start="20261218170000 +0200" stop="20261219050000 +0200" channel="mtv-classic-ca">
     <title lang="en">MTV Classic</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261219030000 +0200" stop="20261219090000 +0200" channel="mtv-classic-ca">
+  <programme start="20261219050000 +0200" stop="20261219110000 +0200" channel="mtv-classic-ca">
     <title lang="en">MTV Classic</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261217030000 +0200" stop="20261217033000 +0200" channel="mtv-biggest-pop-ca">
+  <programme start="20261217050000 +0200" stop="20261217093000 +0200" channel="mtv-biggest-pop-ca">
     <title lang="en">MTV Biggest Pop</title>
-    <desc lang="en">Turn up with MTV BIGGEST POP. It’s your destination for today’s best music, brightest stars and most dance-able hits.</desc>
-  </programme>
-  <programme start="20261217033000 +0200" stop="20261217040000 +0200" channel="mtv-biggest-pop-ca">
-    <title lang="en">MTV Biggest Pop</title>
-    <desc lang="en">Turn up with MTV BIGGEST POP. It’s your destination for today’s best music, brightest stars and most dance-able hits.</desc>
-  </programme>
-  <programme start="20261217040000 +0200" stop="20261217043000 +0200" channel="mtv-biggest-pop-ca">
-    <title lang="en">MTV Biggest Pop</title>
-    <desc lang="en">Turn up with MTV BIGGEST POP. It’s your destination for today’s best music, brightest stars and most dance-able hits.</desc>
-  </programme>
-  <programme start="20261217043000 +0200" stop="20261217050000 +0200" channel="mtv-biggest-pop-ca">
-    <title lang="en">MTV Biggest Pop</title>
-    <desc lang="en">Turn up with MTV BIGGEST POP. It’s your destination for today’s best music, brightest stars and most dance-able hits.</desc>
-  </programme>
-  <programme start="20261217050000 +0200" stop="20261217053000 +0200" channel="mtv-biggest-pop-ca">
-    <title lang="en">MTV Biggest Pop</title>
-    <desc lang="en">Turn up with MTV BIGGEST POP. It’s your destination for today’s best music, brightest stars and most dance-able hits.</desc>
-  </programme>
-  <programme start="20261217053000 +0200" stop="20261217060000 +0200" channel="mtv-biggest-pop-ca">
-    <title lang="en">MTV Biggest Pop</title>
-    <desc lang="en">Turn up with MTV BIGGEST POP. It’s your destination for today’s best music, brightest stars and most dance-able hits.</desc>
-  </programme>
-  <programme start="20261217060000 +0200" stop="20261217063000 +0200" channel="mtv-biggest-pop-ca">
-    <title lang="en">MTV Biggest Pop</title>
-    <desc lang="en">Turn up with MTV BIGGEST POP. It’s your destination for today’s best music, brightest stars and most dance-able hits.</desc>
-  </programme>
-  <programme start="20261217063000 +0200" stop="20261217070000 +0200" channel="mtv-biggest-pop-ca">
-    <title lang="en">MTV Biggest Pop</title>
-    <desc lang="en">Turn up with MTV BIGGEST POP. It’s your destination for today’s best music, brightest stars and most dance-able hits.</desc>
-  </programme>
-  <programme start="20261217070000 +0200" stop="20261217073000 +0200" channel="mtv-biggest-pop-ca">
-    <title lang="en">MTV Biggest Pop</title>
-    <desc lang="en">Turn up with MTV BIGGEST POP. It’s your destination for today’s best music, brightest stars and most dance-able hits.</desc>
-  </programme>
-  <programme start="20261217073000 +0200" stop="20261217080000 +0200" channel="mtv-biggest-pop-ca">
-    <title lang="en">MTV Biggest Pop</title>
-    <desc lang="en">Turn up with MTV BIGGEST POP. It’s your destination for today’s best music, brightest stars and most dance-able hits.</desc>
-  </programme>
-  <programme start="20261217080000 +0200" stop="20261217083000 +0200" channel="mtv-biggest-pop-ca">
-    <title lang="en">MTV Biggest Pop</title>
-    <desc lang="en">Turn up with MTV BIGGEST POP. It’s your destination for today’s best music, brightest stars and most dance-able hits.</desc>
-  </programme>
-  <programme start="20261217083000 +0200" stop="20261217090000 +0200" channel="mtv-biggest-pop-ca">
-    <title lang="en">MTV Biggest Pop</title>
-    <desc lang="en">Turn up with MTV BIGGEST POP. It’s your destination for today’s best music, brightest stars and most dance-able hits.</desc>
-  </programme>
-  <programme start="20261217090000 +0200" stop="20261217093000 +0200" channel="mtv-biggest-pop-ca">
-    <title lang="en">MTV Biggest Pop</title>
-    <desc lang="en">Turn up with MTV BIGGEST POP. It’s your destination for today’s best music, brightest stars and most dance-able hits.</desc>
+    <desc lang="en">no info available</desc>
   </programme>
   <programme start="20261217093000 +0200" stop="20261217100000 +0200" channel="mtv-biggest-pop-ca">
     <title lang="en">MTV Biggest Pop</title>
@@ -1376,41 +1240,37 @@
     <title lang="en">MTV Biggest Pop</title>
     <desc lang="en">Turn up with MTV BIGGEST POP. It’s your destination for today’s best music, brightest stars and most dance-able hits.</desc>
   </programme>
-  <programme start="20261218093000 +0200" stop="20261218150000 +0200" channel="mtv-biggest-pop-ca">
+  <programme start="20261218093000 +0200" stop="20261218100000 +0200" channel="mtv-biggest-pop-ca">
+    <title lang="en">MTV Biggest Pop</title>
+    <desc lang="en">Turn up with MTV BIGGEST POP. It’s your destination for today’s best music, brightest stars and most dance-able hits.</desc>
+  </programme>
+  <programme start="20261218100000 +0200" stop="20261218103000 +0200" channel="mtv-biggest-pop-ca">
+    <title lang="en">MTV Biggest Pop</title>
+    <desc lang="en">Turn up with MTV BIGGEST POP. It’s your destination for today’s best music, brightest stars and most dance-able hits.</desc>
+  </programme>
+  <programme start="20261218103000 +0200" stop="20261218110000 +0200" channel="mtv-biggest-pop-ca">
+    <title lang="en">MTV Biggest Pop</title>
+    <desc lang="en">Turn up with MTV BIGGEST POP. It’s your destination for today’s best music, brightest stars and most dance-able hits.</desc>
+  </programme>
+  <programme start="20261218110000 +0200" stop="20261218113000 +0200" channel="mtv-biggest-pop-ca">
+    <title lang="en">MTV Biggest Pop</title>
+    <desc lang="en">Turn up with MTV BIGGEST POP. It’s your destination for today’s best music, brightest stars and most dance-able hits.</desc>
+  </programme>
+  <programme start="20261218113000 +0200" stop="20261218170000 +0200" channel="mtv-biggest-pop-ca">
     <title lang="en">MTV Biggest Pop</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261218150000 +0200" stop="20261219030000 +0200" channel="mtv-biggest-pop-ca">
+  <programme start="20261218170000 +0200" stop="20261219050000 +0200" channel="mtv-biggest-pop-ca">
     <title lang="en">MTV Biggest Pop</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261219030000 +0200" stop="20261219090000 +0200" channel="mtv-biggest-pop-ca">
+  <programme start="20261219050000 +0200" stop="20261219110000 +0200" channel="mtv-biggest-pop-ca">
     <title lang="en">MTV Biggest Pop</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261217030000 +0200" stop="20261217073300 +0200" channel="mtv-rocks-br">
+  <programme start="20261217050000 +0200" stop="20261217094100 +0200" channel="mtv-rocks-br">
     <title lang="en">MTV Rocks</title>
     <desc lang="en">no info available</desc>
-  </programme>
-  <programme start="20261217073300 +0200" stop="20261217080000 +0200" channel="mtv-rocks-br">
-    <title lang="en">Rock Anthems of the Century</title>
-    <desc lang="en">Girl All The Bad Guys Want (Bowling For Soup) / Still Into You (Paramore) / I Write Sins Not Tragedies (Panic At The Disco) / Show Me How To Live (Audioslave) / Wait And Bleed (Slipknot) / Out Of The Black (Royal Blood)</desc>
-  </programme>
-  <programme start="20261217080000 +0200" stop="20261217082700 +0200" channel="mtv-rocks-br">
-    <title lang="en">90s Rock Anthems</title>
-    <desc lang="en">All Star (Smash Mouth) / Losing My Religion (R.E.M.) / Stupid Girl (Garbage) / Everlong (Foo Fighters) / Thunderstruck (AC/DC)</desc>
-  </programme>
-  <programme start="20261217082700 +0200" stop="20261217085000 +0200" channel="mtv-rocks-br">
-    <title lang="en">Rock Anthems of the Century</title>
-    <desc lang="en">Figure It Out (Royal Blood) / All The Small Things (Blink 182) / I Want You So Hard (Bad Boy's News) (Eagles Of Death Metal) / Tribute (Tenacious D) / Stressed Out (Twenty One Pilots) / The Middle (Jimmy Eat World)</desc>
-  </programme>
-  <programme start="20261217085000 +0200" stop="20261217091800 +0200" channel="mtv-rocks-br">
-    <title lang="en">Rock Anthems of the Century</title>
-    <desc lang="en">Mountains (Biffy Clyro) / Lights Out (Royal Blood) / Hash Pipe (Weezer) / Like A Stone (Audioslave) / Hurt (Johnny Cash) / The Kill (30 Seconds To Mars)</desc>
-  </programme>
-  <programme start="20261217091800 +0200" stop="20261217094100 +0200" channel="mtv-rocks-br">
-    <title lang="en">Rock Anthems of the Century</title>
-    <desc lang="en">Radioactive (Imagine Dragons) / Thks Fr Th Mmrs (Fall Out Boy) / Dani California (Red Hot Chili Peppers) / Chop Suey (System Of A Down) / Before I Forget (Slipknot)</desc>
   </programme>
   <programme start="20261217094100 +0200" stop="20261217100600 +0200" channel="mtv-rocks-br">
     <title lang="en">Rock Anthems of the Century</title>
@@ -1632,41 +1492,41 @@
     <title lang="en">Rock Anthems of the Century</title>
     <desc lang="en">Radioactive (Imagine Dragons) / Thks Fr Th Mmrs (Fall Out Boy) / Dani California (Red Hot Chili Peppers) / Chop Suey (System Of A Down) / Before I Forget (Slipknot)</desc>
   </programme>
-  <programme start="20261218090800 +0200" stop="20261218150000 +0200" channel="mtv-rocks-br">
+  <programme start="20261218090800 +0200" stop="20261218093300 +0200" channel="mtv-rocks-br">
+    <title lang="en">Rock Anthems of the Century</title>
+    <desc lang="en">Waste A Moment (Kings Of Leon) / Yellow (Coldplay) / Cochise (Audioslave) / Drown (Bring Me The Horizon) / I'm Not Ok (I Promise) (My Chemical Romance) / Misery Business (Paramore)</desc>
+  </programme>
+  <programme start="20261218093300 +0200" stop="20261218095600 +0200" channel="mtv-rocks-br">
+    <title lang="en">Rock Anthems of the Century</title>
+    <desc lang="en">American Idiot (Green Day) / Sleep Now In The Fire (Rage Against The Machine) / Tears Don't Fall (Bullet For My Valentine) / Duality (Slipknot) / Can't Stop (Red Hot Chili Peppers)</desc>
+  </programme>
+  <programme start="20261218095600 +0200" stop="20261218102100 +0200" channel="mtv-rocks-br">
+    <title lang="en">90s Rock Anthems</title>
+    <desc lang="en">Swallowed (Bush) / Loser (Beck) / Pumping On Your Stereo (Supergrass) / If You Tolerate This Your Children Will Be Next (Manic Street Preachers) / Alive (Pearl Jam)</desc>
+  </programme>
+  <programme start="20261218102100 +0200" stop="20261218104600 +0200" channel="mtv-rocks-br">
+    <title lang="en">Rock Anthems of the Century</title>
+    <desc lang="en">Little Monster (Royal Blood) / I Miss You (Blink 182) / The Ballad Of Mona Lisa (Panic! At The Disco) / Sex On Fire (Kings Of Leon) / Plug In Baby (Muse) / Teenagers (My Chemical Romance)</desc>
+  </programme>
+  <programme start="20261218104600 +0200" stop="20261218111100 +0200" channel="mtv-rocks-br">
+    <title lang="en">80s Rock Anthems</title>
+    <desc lang="en">Walk This Way (Aerosmith Ft. Run D.M.C.) / Bark At The Moon (Ozzy Osbourne) / Crash (The Primitives) / Need You Tonight (INXS) / Paradise City (Guns N' Roses)</desc>
+  </programme>
+  <programme start="20261218111100 +0200" stop="20261218170000 +0200" channel="mtv-rocks-br">
     <title lang="en">MTV Rocks</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261218150000 +0200" stop="20261219030000 +0200" channel="mtv-rocks-br">
+  <programme start="20261218170000 +0200" stop="20261219050000 +0200" channel="mtv-rocks-br">
     <title lang="en">MTV Rocks</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261219030000 +0200" stop="20261219090000 +0200" channel="mtv-rocks-br">
+  <programme start="20261219050000 +0200" stop="20261219110000 +0200" channel="mtv-rocks-br">
     <title lang="en">MTV Rocks</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261217030000 +0200" stop="20261217075900 +0200" channel="mtv-classic-br">
+  <programme start="20261217050000 +0200" stop="20261217095700 +0200" channel="mtv-classic-br">
     <title lang="en">MTV Classic</title>
     <desc lang="en">no info available</desc>
-  </programme>
-  <programme start="20261217075900 +0200" stop="20261217082500 +0200" channel="mtv-classic-br">
-    <title lang="en">90s Hits</title>
-    <desc lang="en">No Diggity (Blackstreet) / Doo Wop (That Thing) (Lauryn Hill) / Better Off Alone (DJ Jurgen Ft. Alice Deejay) / Under The Bridge (Red Hot Chili Peppers) / Everybody Hurts (R.E.M.)</desc>
-  </programme>
-  <programme start="20261217082500 +0200" stop="20261217085000 +0200" channel="mtv-classic-br">
-    <title lang="en">00s Hits</title>
-    <desc lang="en">Yellow (Coldplay) / SexyBack (Justin Timberlake) /Survivor (Destiny's Child) / Back To Black (Amy Winehouse) / Let Me Love You (Mario)</desc>
-  </programme>
-  <programme start="20261217085000 +0200" stop="20261217091200 +0200" channel="mtv-classic-br">
-    <title lang="en">90s Hits</title>
-    <desc lang="en">My Name Is (Eminem) / I'll Be There For You (The Rembrandts) / Man! I Feel Like A Woman (Shania Twain) / Barbie Girl (Aqua) / Angels (Robbie Williams)</desc>
-  </programme>
-  <programme start="20261217091200 +0200" stop="20261217093500 +0200" channel="mtv-classic-br">
-    <title lang="en">10's Hits</title>
-    <desc lang="en">Counting Stars (OneRepublic) / Love On Top (Beyonce) / No Promises (Cheat Codes ft. Demi Lovato) /  I Knew You Were Trouble (Taylor Swift) / Calma (Pedro Capó &amp; Farruko)</desc>
-  </programme>
-  <programme start="20261217093500 +0200" stop="20261217095700 +0200" channel="mtv-classic-br">
-    <title lang="en">10's Hits</title>
-    <desc lang="en">All About That Bass (Meghan Trainor) / This Is What You Came For (Calvin Harris Ft. Rihanna) / Give Me Everything (Pitbull Ft. Ne-yo, Afrojack And Nayer) / Wrecking Ball (Miley Cyrus) / In The Name Of Love (Martin Garrix Ft. Bebe Rexha)</desc>
   </programme>
   <programme start="20261217095700 +0200" stop="20261217101900 +0200" channel="mtv-classic-br">
     <title lang="en">00s Hits</title>
@@ -1892,37 +1752,41 @@
     <title lang="en">10's Hits</title>
     <desc lang="en">We Don't Talk Anymore (Charlie Puth Ft. Selena Gomez), I like it (Cardi B ft. Bad Bunny x J Balvin), Mirrors (Justin Timberlake), A Thousand Years (Christina Perri), Uptown Funk(Mark Ronson Ft. Bruno Mars)</desc>
   </programme>
-  <programme start="20261218092000 +0200" stop="20261218150000 +0200" channel="mtv-classic-br">
+  <programme start="20261218092000 +0200" stop="20261218093800 +0200" channel="mtv-classic-br">
+    <title lang="en">10's Hits</title>
+    <desc lang="en">Stay With Me (Sam Smith) / Con Altura (Rosalía &amp; J Balvin feat. El Guincho) / Feel It Still (Portugal The Man) / Airplanes (B.o.B Ft. Hayley Williams) / Get Lucky (Daft Punk Ft. Pharrell Williams)</desc>
+  </programme>
+  <programme start="20261218093800 +0200" stop="20261218100000 +0200" channel="mtv-classic-br">
+    <title lang="en">90s Hits</title>
+    <desc lang="en">My Name Is (Eminem) / I'll Be There For You (The Rembrandts) / Man! I Feel Like A Woman (Shania Twain) / Barbie Girl (Aqua) / Angels (Robbie Williams)</desc>
+  </programme>
+  <programme start="20261218100000 +0200" stop="20261218102300 +0200" channel="mtv-classic-br">
+    <title lang="en">10's Hits</title>
+    <desc lang="en">Counting Stars (OneRepublic) / Love On Top (Beyonce) / No Promises (Cheat Codes ft. Demi Lovato) /  I Knew You Were Trouble (Taylor Swift) / Calma (Pedro Capó &amp; Farruko)</desc>
+  </programme>
+  <programme start="20261218102300 +0200" stop="20261218105000 +0200" channel="mtv-classic-br">
+    <title lang="en">80s Hits</title>
+    <desc lang="en">Just Can't Get Enough (Depeche Mode) / When Doves Cry (Prince) / Eternal Flame (The Bangles) / Living On A Prayer (Bon Jovi) / In The Air Tonight (Phil Collins)</desc>
+  </programme>
+  <programme start="20261218105000 +0200" stop="20261218111200 +0200" channel="mtv-classic-br">
+    <title lang="en">10's Hits</title>
+    <desc lang="en">All About That Bass (Meghan Trainor) / This Is What You Came For (Calvin Harris Ft. Rihanna) / Give Me Everything (Pitbull Ft. Ne-yo, Afrojack And Nayer) / Wrecking Ball (Miley Cyrus) / In The Name Of Love (Martin Garrix Ft. Bebe Rexha)</desc>
+  </programme>
+  <programme start="20261218111200 +0200" stop="20261218170000 +0200" channel="mtv-classic-br">
     <title lang="en">MTV Classic</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261218150000 +0200" stop="20261219030000 +0200" channel="mtv-classic-br">
+  <programme start="20261218170000 +0200" stop="20261219050000 +0200" channel="mtv-classic-br">
     <title lang="en">MTV Classic</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261219030000 +0200" stop="20261219090000 +0200" channel="mtv-classic-br">
+  <programme start="20261219050000 +0200" stop="20261219110000 +0200" channel="mtv-classic-br">
     <title lang="en">MTV Classic</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261217030000 +0200" stop="20261217073000 +0200" channel="that-s-60s">
+  <programme start="20261217050000 +0200" stop="20261217093000 +0200" channel="that-s-60s">
     <title lang="en">That's 60s</title>
     <desc lang="en">no info available</desc>
-  </programme>
-  <programme start="20261217073000 +0200" stop="20261217080000 +0200" channel="that-s-60s">
-    <title lang="en">That's 60s</title>
-    <desc lang="en">Your premier hub for the timeless legends of the swinging sixties. Includes classics from The Beatles, Elvis Presley, Aretha Franklin, The Rolling Stones, Bob Dylan, James Brown, and many more.</desc>
-  </programme>
-  <programme start="20261217080000 +0200" stop="20261217083000 +0200" channel="that-s-60s">
-    <title lang="en">That's 60s</title>
-    <desc lang="en">Your premier hub for the timeless legends of the swinging sixties. Includes classics from The Beatles, Elvis Presley, Aretha Franklin, The Rolling Stones, Bob Dylan, James Brown, and many more.</desc>
-  </programme>
-  <programme start="20261217083000 +0200" stop="20261217090000 +0200" channel="that-s-60s">
-    <title lang="en">That's 60s</title>
-    <desc lang="en">Your premier hub for the timeless legends of the swinging sixties. Includes classics from The Beatles, Elvis Presley, Aretha Franklin, The Rolling Stones, Bob Dylan, James Brown, and many more.</desc>
-  </programme>
-  <programme start="20261217090000 +0200" stop="20261217093000 +0200" channel="that-s-60s">
-    <title lang="en">That's 60s</title>
-    <desc lang="en">Your premier hub for the timeless legends of the swinging sixties. Includes classics from The Beatles, Elvis Presley, Aretha Franklin, The Rolling Stones, Bob Dylan, James Brown, and many more.</desc>
   </programme>
   <programme start="20261217093000 +0200" stop="20261217100000 +0200" channel="that-s-60s">
     <title lang="en">That's 60s</title>
@@ -2116,29 +1980,37 @@
     <title lang="en">That's 60s</title>
     <desc lang="en">Your premier hub for the timeless legends of the swinging sixties. Includes classics from The Beatles, Elvis Presley, Aretha Franklin, The Rolling Stones, Bob Dylan, James Brown, and many more.</desc>
   </programme>
-  <programme start="20261218093000 +0200" stop="20261218150000 +0200" channel="that-s-60s">
+  <programme start="20261218093000 +0200" stop="20261218100000 +0200" channel="that-s-60s">
+    <title lang="en">That's 60s</title>
+    <desc lang="en">Your premier hub for the timeless legends of the swinging sixties. Includes classics from The Beatles, Elvis Presley, Aretha Franklin, The Rolling Stones, Bob Dylan, James Brown, and many more.</desc>
+  </programme>
+  <programme start="20261218100000 +0200" stop="20261218103000 +0200" channel="that-s-60s">
+    <title lang="en">That's 60s</title>
+    <desc lang="en">Your premier hub for the timeless legends of the swinging sixties. Includes classics from The Beatles, Elvis Presley, Aretha Franklin, The Rolling Stones, Bob Dylan, James Brown, and many more.</desc>
+  </programme>
+  <programme start="20261218103000 +0200" stop="20261218110000 +0200" channel="that-s-60s">
+    <title lang="en">That's 60s</title>
+    <desc lang="en">Your premier hub for the timeless legends of the swinging sixties. Includes classics from The Beatles, Elvis Presley, Aretha Franklin, The Rolling Stones, Bob Dylan, James Brown, and many more.</desc>
+  </programme>
+  <programme start="20261218110000 +0200" stop="20261218113000 +0200" channel="that-s-60s">
+    <title lang="en">That's 60s</title>
+    <desc lang="en">Your premier hub for the timeless legends of the swinging sixties. Includes classics from The Beatles, Elvis Presley, Aretha Franklin, The Rolling Stones, Bob Dylan, James Brown, and many more.</desc>
+  </programme>
+  <programme start="20261218113000 +0200" stop="20261218170000 +0200" channel="that-s-60s">
     <title lang="en">That's 60s</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261218150000 +0200" stop="20261219030000 +0200" channel="that-s-60s">
+  <programme start="20261218170000 +0200" stop="20261219050000 +0200" channel="that-s-60s">
     <title lang="en">That's 60s</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261219030000 +0200" stop="20261219090000 +0200" channel="that-s-60s">
+  <programme start="20261219050000 +0200" stop="20261219110000 +0200" channel="that-s-60s">
     <title lang="en">That's 60s</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261217030000 +0200" stop="20261217070000 +0200" channel="mtv-flow-latino-us">
+  <programme start="20261217050000 +0200" stop="20261217090000 +0200" channel="mtv-flow-latino-us">
     <title lang="en">MTV Flow Latino</title>
     <desc lang="en">no info available</desc>
-  </programme>
-  <programme start="20261217070000 +0200" stop="20261217080000 +0200" channel="mtv-flow-latino-us">
-    <title lang="en">MTV Flow Latino</title>
-    <desc lang="en">Your stop for all the latin pop hits, reggaeton and more!</desc>
-  </programme>
-  <programme start="20261217080000 +0200" stop="20261217090000 +0200" channel="mtv-flow-latino-us">
-    <title lang="en">MTV Flow Latino</title>
-    <desc lang="en">Your stop for all the latin pop hits, reggaeton and more!</desc>
   </programme>
   <programme start="20261217090000 +0200" stop="20261217100000 +0200" channel="mtv-flow-latino-us">
     <title lang="en">MTV Flow Latino</title>
@@ -2240,29 +2112,29 @@
     <title lang="en">MTV Flow Latino</title>
     <desc lang="en">Your stop for all the latin pop hits, reggaeton and more!</desc>
   </programme>
-  <programme start="20261218100000 +0200" stop="20261218150000 +0200" channel="mtv-flow-latino-us">
+  <programme start="20261218100000 +0200" stop="20261218110000 +0200" channel="mtv-flow-latino-us">
+    <title lang="en">MTV Flow Latino</title>
+    <desc lang="en">Your stop for all the latin pop hits, reggaeton and more!</desc>
+  </programme>
+  <programme start="20261218110000 +0200" stop="20261218120000 +0200" channel="mtv-flow-latino-us">
+    <title lang="en">MTV Flow Latino</title>
+    <desc lang="en">Your stop for all the latin pop hits, reggaeton and more!</desc>
+  </programme>
+  <programme start="20261218120000 +0200" stop="20261218170000 +0200" channel="mtv-flow-latino-us">
     <title lang="en">MTV Flow Latino</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261218150000 +0200" stop="20261219030000 +0200" channel="mtv-flow-latino-us">
+  <programme start="20261218170000 +0200" stop="20261219050000 +0200" channel="mtv-flow-latino-us">
     <title lang="en">MTV Flow Latino</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261219030000 +0200" stop="20261219090000 +0200" channel="mtv-flow-latino-us">
+  <programme start="20261219050000 +0200" stop="20261219110000 +0200" channel="mtv-flow-latino-us">
     <title lang="en">MTV Flow Latino</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261217030000 +0200" stop="20261217070000 +0200" channel="mtv-yo!-us">
+  <programme start="20261217050000 +0200" stop="20261217090000 +0200" channel="mtv-yo!-us">
     <title lang="en">Yo! MTV</title>
     <desc lang="en">no info available</desc>
-  </programme>
-  <programme start="20261217070000 +0200" stop="20261217080000 +0200" channel="mtv-yo!-us">
-    <title lang="en">Yo! MTV</title>
-    <desc lang="en">The biggest jams from your favorite hip-hop heads.</desc>
-  </programme>
-  <programme start="20261217080000 +0200" stop="20261217090000 +0200" channel="mtv-yo!-us">
-    <title lang="en">Yo! MTV</title>
-    <desc lang="en">The biggest jams from your favorite hip-hop heads.</desc>
   </programme>
   <programme start="20261217090000 +0200" stop="20261217100000 +0200" channel="mtv-yo!-us">
     <title lang="en">Yo! MTV</title>
@@ -2364,15 +2236,23 @@
     <title lang="en">Yo! MTV</title>
     <desc lang="en">The biggest jams from your favorite hip-hop heads.</desc>
   </programme>
-  <programme start="20261218100000 +0200" stop="20261218150000 +0200" channel="mtv-yo!-us">
+  <programme start="20261218100000 +0200" stop="20261218110000 +0200" channel="mtv-yo!-us">
+    <title lang="en">Yo! MTV</title>
+    <desc lang="en">The biggest jams from your favorite hip-hop heads.</desc>
+  </programme>
+  <programme start="20261218110000 +0200" stop="20261218120000 +0200" channel="mtv-yo!-us">
+    <title lang="en">Yo! MTV</title>
+    <desc lang="en">The biggest jams from your favorite hip-hop heads.</desc>
+  </programme>
+  <programme start="20261218120000 +0200" stop="20261218170000 +0200" channel="mtv-yo!-us">
     <title lang="en">Yo! MTV</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261218150000 +0200" stop="20261219030000 +0200" channel="mtv-yo!-us">
+  <programme start="20261218170000 +0200" stop="20261219050000 +0200" channel="mtv-yo!-us">
     <title lang="en">Yo! MTV</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261219030000 +0200" stop="20261219090000 +0200" channel="mtv-yo!-us">
+  <programme start="20261219050000 +0200" stop="20261219110000 +0200" channel="mtv-yo!-us">
     <title lang="en">Yo! MTV</title>
     <desc lang="en">no info available</desc>
   </programme>
@@ -30958,6 +30838,30 @@
     <title lang="de">Schlagermix</title>
     <desc lang="de">Schlager auf Schlager, der Mix zum Durchstarten!</desc>
   </programme>
+  <programme start="20261217075025 +0100" stop="20261217115324 +0100" channel="deluxe-deutschpop">
+    <title lang="de">100% Hits</title>
+    <desc lang="de">Die größten Hits von Schlager bis Deutschpop!</desc>
+  </programme>
+  <programme start="20261217115325 +0100" stop="20261217155700 +0100" channel="deluxe-deutschpop">
+    <title lang="de">Schlager Total</title>
+    <desc lang="de">Die geballte Ladung Schlagerhits.</desc>
+  </programme>
+  <programme start="20261217155701 +0100" stop="20261217200000 +0100" channel="deluxe-deutschpop">
+    <title lang="de">Schlagermix</title>
+    <desc lang="de">Schlager auf Schlager, der Mix zum Durchstarten!</desc>
+  </programme>
+  <programme start="20261217200001 +0100" stop="20261218000336 +0100" channel="deluxe-deutschpop">
+    <title lang="de">100% Hits</title>
+    <desc lang="de">Die größten Hits von Schlager bis Deutschpop!</desc>
+  </programme>
+  <programme start="20261218000337 +0100" stop="20261218034648 +0100" channel="deluxe-deutschpop">
+    <title lang="de">Nachtexpress</title>
+    <desc lang="de">Kommt gut durch die Nacht mit euren Stars!</desc>
+  </programme>
+  <programme start="20261218034649 +0100" stop="20261218075024 +0100" channel="deluxe-deutschpop">
+    <title lang="de">Schlagermix</title>
+    <desc lang="de">Schlager auf Schlager, der Mix zum Durchstarten!</desc>
+  </programme>
   <programme start="20261217010000 +0100" stop="20261217015959 +0100" channel="vevo-pop-de">
     <title lang="de">Vevo Pop</title>
   </programme>
@@ -32274,60 +32178,6 @@
     <title lang="nl">Clubzone</title>
     <desc lang="nl">Een mix van dance- en clubclips met een vleugje soulful house. De sfeer van clubs en feesten van vroeger en nu, allemaal in één dansbare uitzending.</desc>
   </programme>
-  <programme channel="Stingray Jukebox Oldies" start="20261216030000 +0000" stop="20261216070000 +0000">
-    <title lang="en">Stingray Jukebox Oldies</title>
-    <desc lang="en">The days of early rock and roll from the 50s - 60s.</desc>
-    <date>2015</date>
-    <category lang="en">Special</category>
-    <category lang="en">Music</category>
-    <icon src="http://dtil.tmsimg.com/assets/p11753443_b_h8_aa.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="Stingray Jukebox Oldies" start="20261216070000 +0000" stop="20261216110000 +0000">
-    <title lang="en">Stingray Jukebox Oldies</title>
-    <desc lang="en">The days of early rock and roll from the 50s - 60s.</desc>
-    <date>2015</date>
-    <category lang="en">Special</category>
-    <category lang="en">Music</category>
-    <icon src="http://dtil.tmsimg.com/assets/p11753443_b_h8_aa.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="Stingray Jukebox Oldies" start="20261216110000 +0000" stop="20261216150000 +0000">
-    <title lang="en">Stingray Jukebox Oldies</title>
-    <desc lang="en">The days of early rock and roll from the 50s - 60s.</desc>
-    <date>2015</date>
-    <category lang="en">Special</category>
-    <category lang="en">Music</category>
-    <icon src="http://dtil.tmsimg.com/assets/p11753443_b_h8_aa.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="Stingray Jukebox Oldies" start="20261216150000 +0000" stop="20261216190000 +0000">
-    <title lang="en">Stingray Jukebox Oldies</title>
-    <desc lang="en">The days of early rock and roll from the 50s - 60s.</desc>
-    <date>2015</date>
-    <category lang="en">Special</category>
-    <category lang="en">Music</category>
-    <icon src="http://dtil.tmsimg.com/assets/p11753443_b_h8_aa.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="Stingray Jukebox Oldies" start="20261216190000 +0000" stop="20261216230000 +0000">
-    <title lang="en">Stingray Jukebox Oldies</title>
-    <desc lang="en">The days of early rock and roll from the 50s - 60s.</desc>
-    <date>2015</date>
-    <category lang="en">Special</category>
-    <category lang="en">Music</category>
-    <icon src="http://dtil.tmsimg.com/assets/p11753443_b_h8_aa.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme channel="Stingray Jukebox Oldies" start="20261216230000 +0000" stop="20261217030000 +0000">
-    <title lang="en">Stingray Jukebox Oldies</title>
-    <desc lang="en">The days of early rock and roll from the 50s - 60s.</desc>
-    <date>2015</date>
-    <category lang="en">Special</category>
-    <category lang="en">Music</category>
-    <icon src="http://dtil.tmsimg.com/assets/p11753443_b_h8_aa.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
   <programme channel="Stingray Jukebox Oldies" start="20261217030000 +0000" stop="20261217070000 +0000">
     <title lang="en">Stingray Jukebox Oldies</title>
     <desc lang="en">The days of early rock and roll from the 50s - 60s.</desc>
@@ -32499,52 +32349,58 @@
     <icon src="http://dtil.tmsimg.com/assets/p11753443_b_h8_aa.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
-  <programme channel="Stingray TikTok Radio" start="20261216030000 +0000" stop="20261216070000 +0000">
-    <title lang="en">TikTok Radio on Stingray</title>
-    <desc lang="en">Trending songs straight from the tastemakers.</desc>
-    <date>2022</date>
+  <programme channel="Stingray Jukebox Oldies" start="20261220070000 +0000" stop="20261220110000 +0000">
+    <title lang="en">Stingray Jukebox Oldies</title>
+    <desc lang="en">The days of early rock and roll from the 50s - 60s.</desc>
+    <date>2015</date>
     <category lang="en">Special</category>
-    <icon src="http://dtil.tmsimg.com/assets/p21674577_b_h8_ab.jpg?w=960&amp;h=540" />
+    <category lang="en">Music</category>
+    <icon src="http://dtil.tmsimg.com/assets/p11753443_b_h8_aa.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
-  <programme channel="Stingray TikTok Radio" start="20261216070000 +0000" stop="20261216110000 +0000">
-    <title lang="en">TikTok Radio on Stingray</title>
-    <desc lang="en">Trending songs straight from the tastemakers.</desc>
-    <date>2022</date>
+  <programme channel="Stingray Jukebox Oldies" start="20261220110000 +0000" stop="20261220150000 +0000">
+    <title lang="en">Stingray Jukebox Oldies</title>
+    <desc lang="en">The days of early rock and roll from the 50s - 60s.</desc>
+    <date>2015</date>
     <category lang="en">Special</category>
-    <icon src="http://dtil.tmsimg.com/assets/p21674577_b_h8_ab.jpg?w=960&amp;h=540" />
+    <category lang="en">Music</category>
+    <icon src="http://dtil.tmsimg.com/assets/p11753443_b_h8_aa.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
-  <programme channel="Stingray TikTok Radio" start="20261216110000 +0000" stop="20261216150000 +0000">
-    <title lang="en">TikTok Radio on Stingray</title>
-    <desc lang="en">Trending songs straight from the tastemakers.</desc>
-    <date>2022</date>
+  <programme channel="Stingray Jukebox Oldies" start="20261220150000 +0000" stop="20261220190000 +0000">
+    <title lang="en">Stingray Jukebox Oldies</title>
+    <desc lang="en">The days of early rock and roll from the 50s - 60s.</desc>
+    <date>2015</date>
     <category lang="en">Special</category>
-    <icon src="http://dtil.tmsimg.com/assets/p21674577_b_h8_ab.jpg?w=960&amp;h=540" />
+    <category lang="en">Music</category>
+    <icon src="http://dtil.tmsimg.com/assets/p11753443_b_h8_aa.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
-  <programme channel="Stingray TikTok Radio" start="20261216150000 +0000" stop="20261216190000 +0000">
-    <title lang="en">TikTok Radio on Stingray</title>
-    <desc lang="en">Trending songs straight from the tastemakers.</desc>
-    <date>2022</date>
+  <programme channel="Stingray Jukebox Oldies" start="20261220190000 +0000" stop="20261220230000 +0000">
+    <title lang="en">Stingray Jukebox Oldies</title>
+    <desc lang="en">The days of early rock and roll from the 50s - 60s.</desc>
+    <date>2015</date>
     <category lang="en">Special</category>
-    <icon src="http://dtil.tmsimg.com/assets/p21674577_b_h8_ab.jpg?w=960&amp;h=540" />
+    <category lang="en">Music</category>
+    <icon src="http://dtil.tmsimg.com/assets/p11753443_b_h8_aa.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
-  <programme channel="Stingray TikTok Radio" start="20261216190000 +0000" stop="20261216230000 +0000">
-    <title lang="en">TikTok Radio on Stingray</title>
-    <desc lang="en">Trending songs straight from the tastemakers.</desc>
-    <date>2022</date>
+  <programme channel="Stingray Jukebox Oldies" start="20261220230000 +0000" stop="20261221030000 +0000">
+    <title lang="en">Stingray Jukebox Oldies</title>
+    <desc lang="en">The days of early rock and roll from the 50s - 60s.</desc>
+    <date>2015</date>
     <category lang="en">Special</category>
-    <icon src="http://dtil.tmsimg.com/assets/p21674577_b_h8_ab.jpg?w=960&amp;h=540" />
+    <category lang="en">Music</category>
+    <icon src="http://dtil.tmsimg.com/assets/p11753443_b_h8_aa.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
-  <programme channel="Stingray TikTok Radio" start="20261216230000 +0000" stop="20261217030000 +0000">
-    <title lang="en">TikTok Radio on Stingray</title>
-    <desc lang="en">Trending songs straight from the tastemakers.</desc>
-    <date>2022</date>
+  <programme channel="Stingray Jukebox Oldies" start="20261221030000 +0000" stop="20261221070000 +0000">
+    <title lang="en">Stingray Jukebox Oldies</title>
+    <desc lang="en">The days of early rock and roll from the 50s - 60s.</desc>
+    <date>2015</date>
     <category lang="en">Special</category>
-    <icon src="http://dtil.tmsimg.com/assets/p21674577_b_h8_ab.jpg?w=960&amp;h=540" />
+    <category lang="en">Music</category>
+    <icon src="http://dtil.tmsimg.com/assets/p11753443_b_h8_aa.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
   <programme channel="Stingray TikTok Radio" start="20261217030000 +0000" stop="20261217070000 +0000">
@@ -32699,58 +32555,52 @@
     <icon src="http://dtil.tmsimg.com/assets/p21674577_b_h8_ab.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
-  <programme channel="Stingray le Palmares" start="20261216030000 +0000" stop="20261216070000 +0000">
-    <title lang="en">Stingray Le Palmarès</title>
-    <desc lang="en">A bilingual mix of today's best music for adults and a strong showing of yesterday's favorites will have you smiling as this flow of music washes over you.</desc>
-    <date>2020</date>
+  <programme channel="Stingray TikTok Radio" start="20261220070000 +0000" stop="20261220110000 +0000">
+    <title lang="en">TikTok Radio on Stingray</title>
+    <desc lang="en">Trending songs straight from the tastemakers.</desc>
+    <date>2022</date>
     <category lang="en">Special</category>
-    <category lang="en">Musical</category>
-    <icon src="http://dtil.tmsimg.com/assets/p18577246_b_h8_aa.jpg?w=960&amp;h=540" />
+    <icon src="http://dtil.tmsimg.com/assets/p21674577_b_h8_ab.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
-  <programme channel="Stingray le Palmares" start="20261216070000 +0000" stop="20261216110000 +0000">
-    <title lang="en">Stingray Le Palmarès</title>
-    <desc lang="en">A bilingual mix of today's best music for adults and a strong showing of yesterday's favorites will have you smiling as this flow of music washes over you.</desc>
-    <date>2020</date>
+  <programme channel="Stingray TikTok Radio" start="20261220110000 +0000" stop="20261220150000 +0000">
+    <title lang="en">TikTok Radio on Stingray</title>
+    <desc lang="en">Trending songs straight from the tastemakers.</desc>
+    <date>2022</date>
     <category lang="en">Special</category>
-    <category lang="en">Musical</category>
-    <icon src="http://dtil.tmsimg.com/assets/p18577246_b_h8_aa.jpg?w=960&amp;h=540" />
+    <icon src="http://dtil.tmsimg.com/assets/p21674577_b_h8_ab.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
-  <programme channel="Stingray le Palmares" start="20261216110000 +0000" stop="20261216150000 +0000">
-    <title lang="en">Stingray Le Palmarès</title>
-    <desc lang="en">A bilingual mix of today's best music for adults and a strong showing of yesterday's favorites will have you smiling as this flow of music washes over you.</desc>
-    <date>2020</date>
+  <programme channel="Stingray TikTok Radio" start="20261220150000 +0000" stop="20261220190000 +0000">
+    <title lang="en">TikTok Radio on Stingray</title>
+    <desc lang="en">Trending songs straight from the tastemakers.</desc>
+    <date>2022</date>
     <category lang="en">Special</category>
-    <category lang="en">Musical</category>
-    <icon src="http://dtil.tmsimg.com/assets/p18577246_b_h8_aa.jpg?w=960&amp;h=540" />
+    <icon src="http://dtil.tmsimg.com/assets/p21674577_b_h8_ab.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
-  <programme channel="Stingray le Palmares" start="20261216150000 +0000" stop="20261216190000 +0000">
-    <title lang="en">Stingray Le Palmarès</title>
-    <desc lang="en">A bilingual mix of today's best music for adults and a strong showing of yesterday's favorites will have you smiling as this flow of music washes over you.</desc>
-    <date>2020</date>
+  <programme channel="Stingray TikTok Radio" start="20261220190000 +0000" stop="20261220230000 +0000">
+    <title lang="en">TikTok Radio on Stingray</title>
+    <desc lang="en">Trending songs straight from the tastemakers.</desc>
+    <date>2022</date>
     <category lang="en">Special</category>
-    <category lang="en">Musical</category>
-    <icon src="http://dtil.tmsimg.com/assets/p18577246_b_h8_aa.jpg?w=960&amp;h=540" />
+    <icon src="http://dtil.tmsimg.com/assets/p21674577_b_h8_ab.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
-  <programme channel="Stingray le Palmares" start="20261216190000 +0000" stop="20261216230000 +0000">
-    <title lang="en">Stingray Le Palmarès</title>
-    <desc lang="en">A bilingual mix of today's best music for adults and a strong showing of yesterday's favorites will have you smiling as this flow of music washes over you.</desc>
-    <date>2020</date>
+  <programme channel="Stingray TikTok Radio" start="20261220230000 +0000" stop="20261221030000 +0000">
+    <title lang="en">TikTok Radio on Stingray</title>
+    <desc lang="en">Trending songs straight from the tastemakers.</desc>
+    <date>2022</date>
     <category lang="en">Special</category>
-    <category lang="en">Musical</category>
-    <icon src="http://dtil.tmsimg.com/assets/p18577246_b_h8_aa.jpg?w=960&amp;h=540" />
+    <icon src="http://dtil.tmsimg.com/assets/p21674577_b_h8_ab.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
-  <programme channel="Stingray le Palmares" start="20261216230000 +0000" stop="20261217030000 +0000">
-    <title lang="en">Stingray Le Palmarès</title>
-    <desc lang="en">A bilingual mix of today's best music for adults and a strong showing of yesterday's favorites will have you smiling as this flow of music washes over you.</desc>
-    <date>2020</date>
+  <programme channel="Stingray TikTok Radio" start="20261221030000 +0000" stop="20261221070000 +0000">
+    <title lang="en">TikTok Radio on Stingray</title>
+    <desc lang="en">Trending songs straight from the tastemakers.</desc>
+    <date>2022</date>
     <category lang="en">Special</category>
-    <category lang="en">Musical</category>
-    <icon src="http://dtil.tmsimg.com/assets/p18577246_b_h8_aa.jpg?w=960&amp;h=540" />
+    <icon src="http://dtil.tmsimg.com/assets/p21674577_b_h8_ab.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
   <programme channel="Stingray le Palmares" start="20261217030000 +0000" stop="20261217070000 +0000">
@@ -32924,58 +32774,58 @@
     <icon src="http://dtil.tmsimg.com/assets/p18577246_b_h8_aa.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
-  <programme channel="Stingray Franco Pop" start="20261216030000 +0000" stop="20261216070000 +0000">
-    <title lang="fr">Stingray Franco Pop</title>
-    <desc lang="fr">Les succès pop des années 90 et plus. JR Lefebvre. Les succès pop des années 90 et plus. Pop hits of the 90s in French. JR Lefebvre.</desc>
-    <date>2015</date>
-    <category lang="fr">Special</category>
-    <category lang="fr">Music</category>
-    <icon src="http://dtil.tmsimg.com/assets/p11766878_b_h10_ab.jpg?w=960&amp;h=540" />
+  <programme channel="Stingray le Palmares" start="20261220070000 +0000" stop="20261220110000 +0000">
+    <title lang="en">Stingray Le Palmarès</title>
+    <desc lang="en">A bilingual mix of today's best music for adults and a strong showing of yesterday's favorites will have you smiling as this flow of music washes over you.</desc>
+    <date>2020</date>
+    <category lang="en">Special</category>
+    <category lang="en">Musical</category>
+    <icon src="http://dtil.tmsimg.com/assets/p18577246_b_h8_aa.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
-  <programme channel="Stingray Franco Pop" start="20261216070000 +0000" stop="20261216110000 +0000">
-    <title lang="fr">Stingray Franco Pop</title>
-    <desc lang="fr">Les succès pop des années 90 et plus. JR Lefebvre. Les succès pop des années 90 et plus. Pop hits of the 90s in French. JR Lefebvre.</desc>
-    <date>2015</date>
-    <category lang="fr">Special</category>
-    <category lang="fr">Music</category>
-    <icon src="http://dtil.tmsimg.com/assets/p11766878_b_h10_ab.jpg?w=960&amp;h=540" />
+  <programme channel="Stingray le Palmares" start="20261220110000 +0000" stop="20261220150000 +0000">
+    <title lang="en">Stingray Le Palmarès</title>
+    <desc lang="en">A bilingual mix of today's best music for adults and a strong showing of yesterday's favorites will have you smiling as this flow of music washes over you.</desc>
+    <date>2020</date>
+    <category lang="en">Special</category>
+    <category lang="en">Musical</category>
+    <icon src="http://dtil.tmsimg.com/assets/p18577246_b_h8_aa.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
-  <programme channel="Stingray Franco Pop" start="20261216110000 +0000" stop="20261216150000 +0000">
-    <title lang="fr">Stingray Franco Pop</title>
-    <desc lang="fr">Les succès pop des années 90 et plus. JR Lefebvre. Les succès pop des années 90 et plus. Pop hits of the 90s in French. JR Lefebvre.</desc>
-    <date>2015</date>
-    <category lang="fr">Special</category>
-    <category lang="fr">Music</category>
-    <icon src="http://dtil.tmsimg.com/assets/p11766878_b_h10_ab.jpg?w=960&amp;h=540" />
+  <programme channel="Stingray le Palmares" start="20261220150000 +0000" stop="20261220190000 +0000">
+    <title lang="en">Stingray Le Palmarès</title>
+    <desc lang="en">A bilingual mix of today's best music for adults and a strong showing of yesterday's favorites will have you smiling as this flow of music washes over you.</desc>
+    <date>2020</date>
+    <category lang="en">Special</category>
+    <category lang="en">Musical</category>
+    <icon src="http://dtil.tmsimg.com/assets/p18577246_b_h8_aa.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
-  <programme channel="Stingray Franco Pop" start="20261216150000 +0000" stop="20261216190000 +0000">
-    <title lang="fr">Stingray Franco Pop</title>
-    <desc lang="fr">Les succès pop des années 90 et plus. JR Lefebvre. Les succès pop des années 90 et plus. Pop hits of the 90s in French. JR Lefebvre.</desc>
-    <date>2015</date>
-    <category lang="fr">Special</category>
-    <category lang="fr">Music</category>
-    <icon src="http://dtil.tmsimg.com/assets/p11766878_b_h10_ab.jpg?w=960&amp;h=540" />
+  <programme channel="Stingray le Palmares" start="20261220190000 +0000" stop="20261220230000 +0000">
+    <title lang="en">Stingray Le Palmarès</title>
+    <desc lang="en">A bilingual mix of today's best music for adults and a strong showing of yesterday's favorites will have you smiling as this flow of music washes over you.</desc>
+    <date>2020</date>
+    <category lang="en">Special</category>
+    <category lang="en">Musical</category>
+    <icon src="http://dtil.tmsimg.com/assets/p18577246_b_h8_aa.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
-  <programme channel="Stingray Franco Pop" start="20261216190000 +0000" stop="20261216230000 +0000">
-    <title lang="fr">Stingray Franco Pop</title>
-    <desc lang="fr">Les succès pop des années 90 et plus. JR Lefebvre. Les succès pop des années 90 et plus. Pop hits of the 90s in French. JR Lefebvre.</desc>
-    <date>2015</date>
-    <category lang="fr">Special</category>
-    <category lang="fr">Music</category>
-    <icon src="http://dtil.tmsimg.com/assets/p11766878_b_h10_ab.jpg?w=960&amp;h=540" />
+  <programme channel="Stingray le Palmares" start="20261220230000 +0000" stop="20261221030000 +0000">
+    <title lang="en">Stingray Le Palmarès</title>
+    <desc lang="en">A bilingual mix of today's best music for adults and a strong showing of yesterday's favorites will have you smiling as this flow of music washes over you.</desc>
+    <date>2020</date>
+    <category lang="en">Special</category>
+    <category lang="en">Musical</category>
+    <icon src="http://dtil.tmsimg.com/assets/p18577246_b_h8_aa.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
-  <programme channel="Stingray Franco Pop" start="20261216230000 +0000" stop="20261217030000 +0000">
-    <title lang="fr">Stingray Franco Pop</title>
-    <desc lang="fr">Les succès pop des années 90 et plus. JR Lefebvre. Les succès pop des années 90 et plus. Pop hits of the 90s in French. JR Lefebvre.</desc>
-    <date>2015</date>
-    <category lang="fr">Special</category>
-    <category lang="fr">Music</category>
-    <icon src="http://dtil.tmsimg.com/assets/p11766878_b_h10_ab.jpg?w=960&amp;h=540" />
+  <programme channel="Stingray le Palmares" start="20261221030000 +0000" stop="20261221070000 +0000">
+    <title lang="en">Stingray Le Palmarès</title>
+    <desc lang="en">A bilingual mix of today's best music for adults and a strong showing of yesterday's favorites will have you smiling as this flow of music washes over you.</desc>
+    <date>2020</date>
+    <category lang="en">Special</category>
+    <category lang="en">Musical</category>
+    <icon src="http://dtil.tmsimg.com/assets/p18577246_b_h8_aa.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
   <programme channel="Stingray Franco Pop" start="20261217030000 +0000" stop="20261217070000 +0000">
@@ -33149,52 +32999,58 @@
     <icon src="http://dtil.tmsimg.com/assets/p11766878_b_h10_ab.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
-  <programme channel="Stingray Franco Country" start="20261216030000 +0000" stop="20261216070000 +0000">
-    <title lang="fr">Stingray Franco Country</title>
-    <desc lang="fr">Du country, nouveau et traditionnel, en français.</desc>
+  <programme channel="Stingray Franco Pop" start="20261220070000 +0000" stop="20261220110000 +0000">
+    <title lang="fr">Stingray Franco Pop</title>
+    <desc lang="fr">Les succès pop des années 90 et plus. JR Lefebvre. Les succès pop des années 90 et plus. Pop hits of the 90s in French. JR Lefebvre.</desc>
     <date>2015</date>
+    <category lang="fr">Special</category>
     <category lang="fr">Music</category>
-    <icon src="http://dtil.tmsimg.com/assets/p11752926_b_h10_ab.jpg?w=960&amp;h=540" />
+    <icon src="http://dtil.tmsimg.com/assets/p11766878_b_h10_ab.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
-  <programme channel="Stingray Franco Country" start="20261216070000 +0000" stop="20261216110000 +0000">
-    <title lang="fr">Stingray Franco Country</title>
-    <desc lang="fr">Du country, nouveau et traditionnel, en français.</desc>
+  <programme channel="Stingray Franco Pop" start="20261220110000 +0000" stop="20261220150000 +0000">
+    <title lang="fr">Stingray Franco Pop</title>
+    <desc lang="fr">Les succès pop des années 90 et plus. JR Lefebvre. Les succès pop des années 90 et plus. Pop hits of the 90s in French. JR Lefebvre.</desc>
     <date>2015</date>
+    <category lang="fr">Special</category>
     <category lang="fr">Music</category>
-    <icon src="http://dtil.tmsimg.com/assets/p11752926_b_h10_ab.jpg?w=960&amp;h=540" />
+    <icon src="http://dtil.tmsimg.com/assets/p11766878_b_h10_ab.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
-  <programme channel="Stingray Franco Country" start="20261216110000 +0000" stop="20261216150000 +0000">
-    <title lang="fr">Stingray Franco Country</title>
-    <desc lang="fr">Du country, nouveau et traditionnel, en français.</desc>
+  <programme channel="Stingray Franco Pop" start="20261220150000 +0000" stop="20261220190000 +0000">
+    <title lang="fr">Stingray Franco Pop</title>
+    <desc lang="fr">Les succès pop des années 90 et plus. JR Lefebvre. Les succès pop des années 90 et plus. Pop hits of the 90s in French. JR Lefebvre.</desc>
     <date>2015</date>
+    <category lang="fr">Special</category>
     <category lang="fr">Music</category>
-    <icon src="http://dtil.tmsimg.com/assets/p11752926_b_h10_ab.jpg?w=960&amp;h=540" />
+    <icon src="http://dtil.tmsimg.com/assets/p11766878_b_h10_ab.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
-  <programme channel="Stingray Franco Country" start="20261216150000 +0000" stop="20261216190000 +0000">
-    <title lang="fr">Stingray Franco Country</title>
-    <desc lang="fr">Du country, nouveau et traditionnel, en français.</desc>
+  <programme channel="Stingray Franco Pop" start="20261220190000 +0000" stop="20261220230000 +0000">
+    <title lang="fr">Stingray Franco Pop</title>
+    <desc lang="fr">Les succès pop des années 90 et plus. JR Lefebvre. Les succès pop des années 90 et plus. Pop hits of the 90s in French. JR Lefebvre.</desc>
     <date>2015</date>
+    <category lang="fr">Special</category>
     <category lang="fr">Music</category>
-    <icon src="http://dtil.tmsimg.com/assets/p11752926_b_h10_ab.jpg?w=960&amp;h=540" />
+    <icon src="http://dtil.tmsimg.com/assets/p11766878_b_h10_ab.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
-  <programme channel="Stingray Franco Country" start="20261216190000 +0000" stop="20261216230000 +0000">
-    <title lang="fr">Stingray Franco Country</title>
-    <desc lang="fr">Du country, nouveau et traditionnel, en français.</desc>
+  <programme channel="Stingray Franco Pop" start="20261220230000 +0000" stop="20261221030000 +0000">
+    <title lang="fr">Stingray Franco Pop</title>
+    <desc lang="fr">Les succès pop des années 90 et plus. JR Lefebvre. Les succès pop des années 90 et plus. Pop hits of the 90s in French. JR Lefebvre.</desc>
     <date>2015</date>
+    <category lang="fr">Special</category>
     <category lang="fr">Music</category>
-    <icon src="http://dtil.tmsimg.com/assets/p11752926_b_h10_ab.jpg?w=960&amp;h=540" />
+    <icon src="http://dtil.tmsimg.com/assets/p11766878_b_h10_ab.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
-  <programme channel="Stingray Franco Country" start="20261216230000 +0000" stop="20261217030000 +0000">
-    <title lang="fr">Stingray Franco Country</title>
-    <desc lang="fr">Du country, nouveau et traditionnel, en français.</desc>
+  <programme channel="Stingray Franco Pop" start="20261221030000 +0000" stop="20261221070000 +0000">
+    <title lang="fr">Stingray Franco Pop</title>
+    <desc lang="fr">Les succès pop des années 90 et plus. JR Lefebvre. Les succès pop des années 90 et plus. Pop hits of the 90s in French. JR Lefebvre.</desc>
     <date>2015</date>
+    <category lang="fr">Special</category>
     <category lang="fr">Music</category>
-    <icon src="http://dtil.tmsimg.com/assets/p11752926_b_h10_ab.jpg?w=960&amp;h=540" />
+    <icon src="http://dtil.tmsimg.com/assets/p11766878_b_h10_ab.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
   <programme channel="Stingray Franco Country" start="20261217030000 +0000" stop="20261217070000 +0000">
@@ -33349,58 +33205,52 @@
     <icon src="http://dtil.tmsimg.com/assets/p11752926_b_h10_ab.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
-  <programme channel="Stingray Souvenirs" start="20261216030000 +0000" stop="20261216070000 +0000">
-    <title lang="fr">Stingray Souvenirs</title>
-    <desc lang="fr">Les meilleures chansons souvenirs des années 75 à 90.</desc>
+  <programme channel="Stingray Franco Country" start="20261220070000 +0000" stop="20261220110000 +0000">
+    <title lang="fr">Stingray Franco Country</title>
+    <desc lang="fr">Du country, nouveau et traditionnel, en français.</desc>
     <date>2015</date>
-    <category lang="fr">Special</category>
     <category lang="fr">Music</category>
-    <icon src="http://dtil.tmsimg.com/assets/p11755009_b_h10_aa.jpg?w=960&amp;h=540" />
+    <icon src="http://dtil.tmsimg.com/assets/p11752926_b_h10_ab.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
-  <programme channel="Stingray Souvenirs" start="20261216070000 +0000" stop="20261216110000 +0000">
-    <title lang="fr">Stingray Souvenirs</title>
-    <desc lang="fr">Les meilleures chansons souvenirs des années 75 à 90.</desc>
+  <programme channel="Stingray Franco Country" start="20261220110000 +0000" stop="20261220150000 +0000">
+    <title lang="fr">Stingray Franco Country</title>
+    <desc lang="fr">Du country, nouveau et traditionnel, en français.</desc>
     <date>2015</date>
-    <category lang="fr">Special</category>
     <category lang="fr">Music</category>
-    <icon src="http://dtil.tmsimg.com/assets/p11755009_b_h10_aa.jpg?w=960&amp;h=540" />
+    <icon src="http://dtil.tmsimg.com/assets/p11752926_b_h10_ab.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
-  <programme channel="Stingray Souvenirs" start="20261216110000 +0000" stop="20261216150000 +0000">
-    <title lang="fr">Stingray Souvenirs</title>
-    <desc lang="fr">Les meilleures chansons souvenirs des années 75 à 90.</desc>
+  <programme channel="Stingray Franco Country" start="20261220150000 +0000" stop="20261220190000 +0000">
+    <title lang="fr">Stingray Franco Country</title>
+    <desc lang="fr">Du country, nouveau et traditionnel, en français.</desc>
     <date>2015</date>
-    <category lang="fr">Special</category>
     <category lang="fr">Music</category>
-    <icon src="http://dtil.tmsimg.com/assets/p11755009_b_h10_aa.jpg?w=960&amp;h=540" />
+    <icon src="http://dtil.tmsimg.com/assets/p11752926_b_h10_ab.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
-  <programme channel="Stingray Souvenirs" start="20261216150000 +0000" stop="20261216190000 +0000">
-    <title lang="fr">Stingray Souvenirs</title>
-    <desc lang="fr">Les meilleures chansons souvenirs des années 75 à 90.</desc>
+  <programme channel="Stingray Franco Country" start="20261220190000 +0000" stop="20261220230000 +0000">
+    <title lang="fr">Stingray Franco Country</title>
+    <desc lang="fr">Du country, nouveau et traditionnel, en français.</desc>
     <date>2015</date>
-    <category lang="fr">Special</category>
     <category lang="fr">Music</category>
-    <icon src="http://dtil.tmsimg.com/assets/p11755009_b_h10_aa.jpg?w=960&amp;h=540" />
+    <icon src="http://dtil.tmsimg.com/assets/p11752926_b_h10_ab.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
-  <programme channel="Stingray Souvenirs" start="20261216190000 +0000" stop="20261216230000 +0000">
-    <title lang="fr">Stingray Souvenirs</title>
-    <desc lang="fr">Les meilleures chansons souvenirs des années 75 à 90.</desc>
+  <programme channel="Stingray Franco Country" start="20261220230000 +0000" stop="20261221030000 +0000">
+    <title lang="fr">Stingray Franco Country</title>
+    <desc lang="fr">Du country, nouveau et traditionnel, en français.</desc>
     <date>2015</date>
-    <category lang="fr">Special</category>
     <category lang="fr">Music</category>
-    <icon src="http://dtil.tmsimg.com/assets/p11755009_b_h10_aa.jpg?w=960&amp;h=540" />
+    <icon src="http://dtil.tmsimg.com/assets/p11752926_b_h10_ab.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
-  <programme channel="Stingray Souvenirs" start="20261216230000 +0000" stop="20261217030000 +0000">
-    <title lang="fr">Stingray Souvenirs</title>
-    <desc lang="fr">Les meilleures chansons souvenirs des années 75 à 90.</desc>
+  <programme channel="Stingray Franco Country" start="20261221030000 +0000" stop="20261221070000 +0000">
+    <title lang="fr">Stingray Franco Country</title>
+    <desc lang="fr">Du country, nouveau et traditionnel, en français.</desc>
     <date>2015</date>
-    <category lang="fr">Special</category>
     <category lang="fr">Music</category>
-    <icon src="http://dtil.tmsimg.com/assets/p11755009_b_h10_aa.jpg?w=960&amp;h=540" />
+    <icon src="http://dtil.tmsimg.com/assets/p11752926_b_h10_ab.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
   <programme channel="Stingray Souvenirs" start="20261217030000 +0000" stop="20261217070000 +0000">
@@ -33574,58 +33424,58 @@
     <icon src="http://dtil.tmsimg.com/assets/p11755009_b_h10_aa.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
-  <programme channel="Stingray Nostalgie" start="20261216030000 +0000" stop="20261216070000 +0000">
-    <title lang="fr">Stingray Nostalgie</title>
-    <desc lang="fr">Les chansons françaises des années 50, 60 et 70.</desc>
+  <programme channel="Stingray Souvenirs" start="20261220070000 +0000" stop="20261220110000 +0000">
+    <title lang="fr">Stingray Souvenirs</title>
+    <desc lang="fr">Les meilleures chansons souvenirs des années 75 à 90.</desc>
     <date>2015</date>
     <category lang="fr">Special</category>
     <category lang="fr">Music</category>
-    <icon src="http://dtil.tmsimg.com/assets/p11755029_b_h10_ab.jpg?w=960&amp;h=540" />
+    <icon src="http://dtil.tmsimg.com/assets/p11755009_b_h10_aa.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
-  <programme channel="Stingray Nostalgie" start="20261216070000 +0000" stop="20261216110000 +0000">
-    <title lang="fr">Stingray Nostalgie</title>
-    <desc lang="fr">Les chansons françaises des années 50, 60 et 70.</desc>
+  <programme channel="Stingray Souvenirs" start="20261220110000 +0000" stop="20261220150000 +0000">
+    <title lang="fr">Stingray Souvenirs</title>
+    <desc lang="fr">Les meilleures chansons souvenirs des années 75 à 90.</desc>
     <date>2015</date>
     <category lang="fr">Special</category>
     <category lang="fr">Music</category>
-    <icon src="http://dtil.tmsimg.com/assets/p11755029_b_h10_ab.jpg?w=960&amp;h=540" />
+    <icon src="http://dtil.tmsimg.com/assets/p11755009_b_h10_aa.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
-  <programme channel="Stingray Nostalgie" start="20261216110000 +0000" stop="20261216150000 +0000">
-    <title lang="fr">Stingray Nostalgie</title>
-    <desc lang="fr">Les chansons françaises des années 50, 60 et 70.</desc>
+  <programme channel="Stingray Souvenirs" start="20261220150000 +0000" stop="20261220190000 +0000">
+    <title lang="fr">Stingray Souvenirs</title>
+    <desc lang="fr">Les meilleures chansons souvenirs des années 75 à 90.</desc>
     <date>2015</date>
     <category lang="fr">Special</category>
     <category lang="fr">Music</category>
-    <icon src="http://dtil.tmsimg.com/assets/p11755029_b_h10_ab.jpg?w=960&amp;h=540" />
+    <icon src="http://dtil.tmsimg.com/assets/p11755009_b_h10_aa.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
-  <programme channel="Stingray Nostalgie" start="20261216150000 +0000" stop="20261216190000 +0000">
-    <title lang="fr">Stingray Nostalgie</title>
-    <desc lang="fr">Les chansons françaises des années 50, 60 et 70.</desc>
+  <programme channel="Stingray Souvenirs" start="20261220190000 +0000" stop="20261220230000 +0000">
+    <title lang="fr">Stingray Souvenirs</title>
+    <desc lang="fr">Les meilleures chansons souvenirs des années 75 à 90.</desc>
     <date>2015</date>
     <category lang="fr">Special</category>
     <category lang="fr">Music</category>
-    <icon src="http://dtil.tmsimg.com/assets/p11755029_b_h10_ab.jpg?w=960&amp;h=540" />
+    <icon src="http://dtil.tmsimg.com/assets/p11755009_b_h10_aa.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
-  <programme channel="Stingray Nostalgie" start="20261216190000 +0000" stop="20261216230000 +0000">
-    <title lang="fr">Stingray Nostalgie</title>
-    <desc lang="fr">Les chansons françaises des années 50, 60 et 70.</desc>
+  <programme channel="Stingray Souvenirs" start="20261220230000 +0000" stop="20261221030000 +0000">
+    <title lang="fr">Stingray Souvenirs</title>
+    <desc lang="fr">Les meilleures chansons souvenirs des années 75 à 90.</desc>
     <date>2015</date>
     <category lang="fr">Special</category>
     <category lang="fr">Music</category>
-    <icon src="http://dtil.tmsimg.com/assets/p11755029_b_h10_ab.jpg?w=960&amp;h=540" />
+    <icon src="http://dtil.tmsimg.com/assets/p11755009_b_h10_aa.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
-  <programme channel="Stingray Nostalgie" start="20261216230000 +0000" stop="20261217030000 +0000">
-    <title lang="fr">Stingray Nostalgie</title>
-    <desc lang="fr">Les chansons françaises des années 50, 60 et 70.</desc>
+  <programme channel="Stingray Souvenirs" start="20261221030000 +0000" stop="20261221070000 +0000">
+    <title lang="fr">Stingray Souvenirs</title>
+    <desc lang="fr">Les meilleures chansons souvenirs des années 75 à 90.</desc>
     <date>2015</date>
     <category lang="fr">Special</category>
     <category lang="fr">Music</category>
-    <icon src="http://dtil.tmsimg.com/assets/p11755029_b_h10_ab.jpg?w=960&amp;h=540" />
+    <icon src="http://dtil.tmsimg.com/assets/p11755009_b_h10_aa.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
   <programme channel="Stingray Nostalgie" start="20261217030000 +0000" stop="20261217070000 +0000">
@@ -33799,58 +33649,58 @@
     <icon src="http://dtil.tmsimg.com/assets/p11755029_b_h10_ab.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
-  <programme channel="Stingray Franco Retro" start="20261216030000 +0000" stop="20261216070000 +0000">
-    <title lang="fr">Stingray franco rétro</title>
-    <desc lang="fr">Retrouvez immédiatement la bonne humeur grâce à ces chansons francophones enjouées et frivoles issues du courant yéyé des années 60.</desc>
+  <programme channel="Stingray Nostalgie" start="20261220070000 +0000" stop="20261220110000 +0000">
+    <title lang="fr">Stingray Nostalgie</title>
+    <desc lang="fr">Les chansons françaises des années 50, 60 et 70.</desc>
     <date>2015</date>
     <category lang="fr">Special</category>
     <category lang="fr">Music</category>
-    <icon src="http://dtil.tmsimg.com/assets/p11764052_b_h10_ab.jpg?w=960&amp;h=540" />
+    <icon src="http://dtil.tmsimg.com/assets/p11755029_b_h10_ab.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
-  <programme channel="Stingray Franco Retro" start="20261216070000 +0000" stop="20261216110000 +0000">
-    <title lang="fr">Stingray franco rétro</title>
-    <desc lang="fr">Retrouvez immédiatement la bonne humeur grâce à ces chansons francophones enjouées et frivoles issues du courant yéyé des années 60.</desc>
+  <programme channel="Stingray Nostalgie" start="20261220110000 +0000" stop="20261220150000 +0000">
+    <title lang="fr">Stingray Nostalgie</title>
+    <desc lang="fr">Les chansons françaises des années 50, 60 et 70.</desc>
     <date>2015</date>
     <category lang="fr">Special</category>
     <category lang="fr">Music</category>
-    <icon src="http://dtil.tmsimg.com/assets/p11764052_b_h10_ab.jpg?w=960&amp;h=540" />
+    <icon src="http://dtil.tmsimg.com/assets/p11755029_b_h10_ab.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
-  <programme channel="Stingray Franco Retro" start="20261216110000 +0000" stop="20261216150000 +0000">
-    <title lang="fr">Stingray franco rétro</title>
-    <desc lang="fr">Retrouvez immédiatement la bonne humeur grâce à ces chansons francophones enjouées et frivoles issues du courant yéyé des années 60.</desc>
+  <programme channel="Stingray Nostalgie" start="20261220150000 +0000" stop="20261220190000 +0000">
+    <title lang="fr">Stingray Nostalgie</title>
+    <desc lang="fr">Les chansons françaises des années 50, 60 et 70.</desc>
     <date>2015</date>
     <category lang="fr">Special</category>
     <category lang="fr">Music</category>
-    <icon src="http://dtil.tmsimg.com/assets/p11764052_b_h10_ab.jpg?w=960&amp;h=540" />
+    <icon src="http://dtil.tmsimg.com/assets/p11755029_b_h10_ab.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
-  <programme channel="Stingray Franco Retro" start="20261216150000 +0000" stop="20261216190000 +0000">
-    <title lang="fr">Stingray franco rétro</title>
-    <desc lang="fr">Retrouvez immédiatement la bonne humeur grâce à ces chansons francophones enjouées et frivoles issues du courant yéyé des années 60.</desc>
+  <programme channel="Stingray Nostalgie" start="20261220190000 +0000" stop="20261220230000 +0000">
+    <title lang="fr">Stingray Nostalgie</title>
+    <desc lang="fr">Les chansons françaises des années 50, 60 et 70.</desc>
     <date>2015</date>
     <category lang="fr">Special</category>
     <category lang="fr">Music</category>
-    <icon src="http://dtil.tmsimg.com/assets/p11764052_b_h10_ab.jpg?w=960&amp;h=540" />
+    <icon src="http://dtil.tmsimg.com/assets/p11755029_b_h10_ab.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
-  <programme channel="Stingray Franco Retro" start="20261216190000 +0000" stop="20261216230000 +0000">
-    <title lang="fr">Stingray franco rétro</title>
-    <desc lang="fr">Retrouvez immédiatement la bonne humeur grâce à ces chansons francophones enjouées et frivoles issues du courant yéyé des années 60.</desc>
+  <programme channel="Stingray Nostalgie" start="20261220230000 +0000" stop="20261221030000 +0000">
+    <title lang="fr">Stingray Nostalgie</title>
+    <desc lang="fr">Les chansons françaises des années 50, 60 et 70.</desc>
     <date>2015</date>
     <category lang="fr">Special</category>
     <category lang="fr">Music</category>
-    <icon src="http://dtil.tmsimg.com/assets/p11764052_b_h10_ab.jpg?w=960&amp;h=540" />
+    <icon src="http://dtil.tmsimg.com/assets/p11755029_b_h10_ab.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
-  <programme channel="Stingray Franco Retro" start="20261216230000 +0000" stop="20261217030000 +0000">
-    <title lang="fr">Stingray franco rétro</title>
-    <desc lang="fr">Retrouvez immédiatement la bonne humeur grâce à ces chansons francophones enjouées et frivoles issues du courant yéyé des années 60.</desc>
+  <programme channel="Stingray Nostalgie" start="20261221030000 +0000" stop="20261221070000 +0000">
+    <title lang="fr">Stingray Nostalgie</title>
+    <desc lang="fr">Les chansons françaises des années 50, 60 et 70.</desc>
     <date>2015</date>
     <category lang="fr">Special</category>
     <category lang="fr">Music</category>
-    <icon src="http://dtil.tmsimg.com/assets/p11764052_b_h10_ab.jpg?w=960&amp;h=540" />
+    <icon src="http://dtil.tmsimg.com/assets/p11755029_b_h10_ab.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
   <programme channel="Stingray Franco Retro" start="20261217030000 +0000" stop="20261217070000 +0000">
@@ -34016,6 +33866,60 @@
     <previously-shown />
   </programme>
   <programme channel="Stingray Franco Retro" start="20261220030000 +0000" stop="20261220070000 +0000">
+    <title lang="fr">Stingray franco rétro</title>
+    <desc lang="fr">Retrouvez immédiatement la bonne humeur grâce à ces chansons francophones enjouées et frivoles issues du courant yéyé des années 60.</desc>
+    <date>2015</date>
+    <category lang="fr">Special</category>
+    <category lang="fr">Music</category>
+    <icon src="http://dtil.tmsimg.com/assets/p11764052_b_h10_ab.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme channel="Stingray Franco Retro" start="20261220070000 +0000" stop="20261220110000 +0000">
+    <title lang="fr">Stingray franco rétro</title>
+    <desc lang="fr">Retrouvez immédiatement la bonne humeur grâce à ces chansons francophones enjouées et frivoles issues du courant yéyé des années 60.</desc>
+    <date>2015</date>
+    <category lang="fr">Special</category>
+    <category lang="fr">Music</category>
+    <icon src="http://dtil.tmsimg.com/assets/p11764052_b_h10_ab.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme channel="Stingray Franco Retro" start="20261220110000 +0000" stop="20261220150000 +0000">
+    <title lang="fr">Stingray franco rétro</title>
+    <desc lang="fr">Retrouvez immédiatement la bonne humeur grâce à ces chansons francophones enjouées et frivoles issues du courant yéyé des années 60.</desc>
+    <date>2015</date>
+    <category lang="fr">Special</category>
+    <category lang="fr">Music</category>
+    <icon src="http://dtil.tmsimg.com/assets/p11764052_b_h10_ab.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme channel="Stingray Franco Retro" start="20261220150000 +0000" stop="20261220190000 +0000">
+    <title lang="fr">Stingray franco rétro</title>
+    <desc lang="fr">Retrouvez immédiatement la bonne humeur grâce à ces chansons francophones enjouées et frivoles issues du courant yéyé des années 60.</desc>
+    <date>2015</date>
+    <category lang="fr">Special</category>
+    <category lang="fr">Music</category>
+    <icon src="http://dtil.tmsimg.com/assets/p11764052_b_h10_ab.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme channel="Stingray Franco Retro" start="20261220190000 +0000" stop="20261220230000 +0000">
+    <title lang="fr">Stingray franco rétro</title>
+    <desc lang="fr">Retrouvez immédiatement la bonne humeur grâce à ces chansons francophones enjouées et frivoles issues du courant yéyé des années 60.</desc>
+    <date>2015</date>
+    <category lang="fr">Special</category>
+    <category lang="fr">Music</category>
+    <icon src="http://dtil.tmsimg.com/assets/p11764052_b_h10_ab.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme channel="Stingray Franco Retro" start="20261220230000 +0000" stop="20261221030000 +0000">
+    <title lang="fr">Stingray franco rétro</title>
+    <desc lang="fr">Retrouvez immédiatement la bonne humeur grâce à ces chansons francophones enjouées et frivoles issues du courant yéyé des années 60.</desc>
+    <date>2015</date>
+    <category lang="fr">Special</category>
+    <category lang="fr">Music</category>
+    <icon src="http://dtil.tmsimg.com/assets/p11764052_b_h10_ab.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme channel="Stingray Franco Retro" start="20261221030000 +0000" stop="20261221070000 +0000">
     <title lang="fr">Stingray franco rétro</title>
     <desc lang="fr">Retrouvez immédiatement la bonne humeur grâce à ces chansons francophones enjouées et frivoles issues du courant yéyé des années 60.</desc>
     <date>2015</date>
@@ -38475,59 +38379,259 @@
     <category lang="en">Music</category>
     <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dontstoptherock.jpg" />
   </programme>
-  <programme start="20261223010000 +0000" stop="20261223130000 +0000" channel="vantage-rock">
+  <programme start="20261223010000 +0000" stop="20261223120000 +0000" channel="vantage-rock">
     <title>Don't Stop The Rock</title>
     <desc>Non-stop, commercial free rock to keep your day rocking.</desc>
     <category lang="en">Music</category>
     <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dontstoptherock.jpg" />
   </programme>
-  <programme start="20261223130000 +0000" stop="20261224010000 +0000" channel="vantage-rock">
+  <programme start="20261223120000 +0000" stop="20261223190000 +0000" channel="vantage-rock">
     <title>Don't Stop The Rock</title>
     <desc>Non-stop, commercial free rock to keep your day rocking.</desc>
     <category lang="en">Music</category>
     <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dontstoptherock.jpg" />
   </programme>
-  <programme start="20261224010000 +0000" stop="20261224190000 +0000" channel="vantage-rock">
-    <title>Don't Stop The Rock</title>
-    <desc>Non-stop, commercial free rock to keep your day rocking.</desc>
+  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="vantage-rock">
+    <title>Alternative Planet</title>
+    <sub-title lang="en">Episode #0001</sub-title>
+    <desc>Need an alternative to christmas music? We got you covered with all 30 episodes of Alternative Planet thoughout the entire Christmas period.</desc>
     <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dontstoptherock.jpg" />
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/alt_planet.png" />
+    <previously-shown />
+  </programme>
+  <programme start="20261223210000 +0000" stop="20261223230000 +0000" channel="vantage-rock">
+    <title>Alternative Planet</title>
+    <sub-title lang="en">Episode #0002</sub-title>
+    <desc>Need an alternative to christmas music? We got you covered with all 30 episodes of Alternative Planet thoughout the entire Christmas period.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/alt_planet.png" />
+    <previously-shown />
+  </programme>
+  <programme start="20261223230000 +0000" stop="20261224010000 +0000" channel="vantage-rock">
+    <title>Alternative Planet</title>
+    <sub-title lang="en">Episode #0003</sub-title>
+    <desc>Need an alternative to christmas music? We got you covered with all 30 episodes of Alternative Planet thoughout the entire Christmas period.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/alt_planet.png" />
+    <previously-shown />
+  </programme>
+  <programme start="20261224010000 +0000" stop="20261224030000 +0000" channel="vantage-rock">
+    <title>Alternative Planet</title>
+    <sub-title lang="en">Episode #0004</sub-title>
+    <desc>Need an alternative to christmas music? We got you covered with all 30 episodes of Alternative Planet thoughout the entire Christmas period.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/alt_planet.png" />
+    <previously-shown />
+  </programme>
+  <programme start="20261224030000 +0000" stop="20261224050000 +0000" channel="vantage-rock">
+    <title>Alternative Planet</title>
+    <sub-title lang="en">Episode #0005</sub-title>
+    <desc>Need an alternative to christmas music? We got you covered with all 30 episodes of Alternative Planet thoughout the entire Christmas period.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/alt_planet.png" />
+    <previously-shown />
+  </programme>
+  <programme start="20261224050000 +0000" stop="20261224070000 +0000" channel="vantage-rock">
+    <title>Alternative Planet</title>
+    <sub-title lang="en">Episode #0006</sub-title>
+    <desc>Need an alternative to christmas music? We got you covered with all 30 episodes of Alternative Planet thoughout the entire Christmas period.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/alt_planet.png" />
+    <previously-shown />
+  </programme>
+  <programme start="20261224070000 +0000" stop="20261224090000 +0000" channel="vantage-rock">
+    <title>Alternative Planet</title>
+    <sub-title lang="en">Episode #0007</sub-title>
+    <desc>Need an alternative to christmas music? We got you covered with all 30 episodes of Alternative Planet thoughout the entire Christmas period.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/alt_planet.png" />
+    <previously-shown />
+  </programme>
+  <programme start="20261224090000 +0000" stop="20261224110000 +0000" channel="vantage-rock">
+    <title>Alternative Planet</title>
+    <sub-title lang="en">Episode #0008</sub-title>
+    <desc>Need an alternative to christmas music? We got you covered with all 30 episodes of Alternative Planet thoughout the entire Christmas period.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/alt_planet.png" />
+    <previously-shown />
+  </programme>
+  <programme start="20261224110000 +0000" stop="20261224130000 +0000" channel="vantage-rock">
+    <title>Alternative Planet</title>
+    <sub-title lang="en">Episode #0009</sub-title>
+    <desc>Need an alternative to christmas music? We got you covered with all 30 episodes of Alternative Planet thoughout the entire Christmas period.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/alt_planet.png" />
+    <previously-shown />
+  </programme>
+  <programme start="20261224130000 +0000" stop="20261224150000 +0000" channel="vantage-rock">
+    <title>Alternative Planet</title>
+    <sub-title lang="en">Episode #0010</sub-title>
+    <desc>Need an alternative to christmas music? We got you covered with all 30 episodes of Alternative Planet thoughout the entire Christmas period.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/alt_planet.png" />
+    <previously-shown />
+  </programme>
+  <programme start="20261224150000 +0000" stop="20261224170000 +0000" channel="vantage-rock">
+    <title>Alternative Planet</title>
+    <sub-title lang="en">Episode #0011</sub-title>
+    <desc>Need an alternative to christmas music? We got you covered with all 30 episodes of Alternative Planet thoughout the entire Christmas period.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/alt_planet.png" />
+    <previously-shown />
+  </programme>
+  <programme start="20261224170000 +0000" stop="20261224190000 +0000" channel="vantage-rock">
+    <title>Alternative Planet</title>
+    <sub-title lang="en">Episode #0012</sub-title>
+    <desc>Need an alternative to christmas music? We got you covered with all 30 episodes of Alternative Planet thoughout the entire Christmas period.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/alt_planet.png" />
+    <previously-shown />
   </programme>
   <programme start="20261224190000 +0000" stop="20261224210000 +0000" channel="vantage-rock">
-    <title>Vantage Rock Classics</title>
-    <sub-title lang="en">Simulcast with Vantage Classic</sub-title>
-    <desc>Exploring the great classics of rock thoughout the 70s, 80s, 90s and 2000's.</desc>
+    <title>Alternative Planet</title>
+    <sub-title lang="en">Episode #0013</sub-title>
+    <desc>Need an alternative to christmas music? We got you covered with all 30 episodes of Alternative Planet thoughout the entire Christmas period.</desc>
     <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/rockclassics.png" />
-    <new />
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/alt_planet.png" />
+    <previously-shown />
   </programme>
   <programme start="20261224210000 +0000" stop="20261224230000 +0000" channel="vantage-rock">
-    <title>Rockzone</title>
-    <sub-title lang="en">Simulcast with Vantage Music</sub-title>
-    <desc>Your place for rock classics, heavy metal screamers and hard rock anthems.</desc>
+    <title>Alternative Planet</title>
+    <sub-title lang="en">Episode #0014</sub-title>
+    <desc>Need an alternative to christmas music? We got you covered with all 30 episodes of Alternative Planet thoughout the entire Christmas period.</desc>
     <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/rockzone.png" />
-    <new />
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/alt_planet.png" />
+    <previously-shown />
   </programme>
   <programme start="20261224230000 +0000" stop="20261225010000 +0000" channel="vantage-rock">
-    <title>Don't Stop The Rock</title>
-    <desc>Non-stop, commercial free rock to keep your day rocking.</desc>
+    <title>Alternative Planet</title>
+    <sub-title lang="en">Episode #0015</sub-title>
+    <desc>Need an alternative to christmas music? We got you covered with all 30 episodes of Alternative Planet thoughout the entire Christmas period.</desc>
     <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dontstoptherock.jpg" />
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/alt_planet.png" />
+    <previously-shown />
   </programme>
-  <programme start="20261225010000 +0000" stop="20261225130000 +0000" channel="vantage-rock">
-    <title>Don't Stop The Rock</title>
-    <desc>Non-stop, commercial free rock to keep your day rocking.</desc>
+  <programme start="20261225010000 +0000" stop="20261225030000 +0000" channel="vantage-rock">
+    <title>Alternative Planet</title>
+    <sub-title lang="en">Episode #0016</sub-title>
+    <desc>Need an alternative to christmas music? We got you covered with all 30 episodes of Alternative Planet thoughout the entire Christmas period.</desc>
     <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dontstoptherock.jpg" />
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/alt_planet.png" />
+    <previously-shown />
   </programme>
-  <programme start="20261225130000 +0000" stop="20261226010000 +0000" channel="vantage-rock">
-    <title>Don't Stop The Rock</title>
-    <desc>Non-stop, commercial free rock to keep your day rocking.</desc>
+  <programme start="20261225030000 +0000" stop="20261225050000 +0000" channel="vantage-rock">
+    <title>Alternative Planet</title>
+    <sub-title lang="en">Episode #0017</sub-title>
+    <desc>Need an alternative to christmas music? We got you covered with all 30 episodes of Alternative Planet thoughout the entire Christmas period.</desc>
     <category lang="en">Music</category>
-    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dontstoptherock.jpg" />
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/alt_planet.png" />
+    <previously-shown />
   </programme>
-  <programme start="20261226010000 +0000" stop="20261226140000 +0000" channel="vantage-rock">
+  <programme start="20261225050000 +0000" stop="20261225070000 +0000" channel="vantage-rock">
+    <title>Alternative Planet</title>
+    <sub-title lang="en">Episode #0018</sub-title>
+    <desc>Need an alternative to christmas music? We got you covered with all 30 episodes of Alternative Planet thoughout the entire Christmas period.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/alt_planet.png" />
+    <previously-shown />
+  </programme>
+  <programme start="20261225070000 +0000" stop="20261225090000 +0000" channel="vantage-rock">
+    <title>Alternative Planet</title>
+    <sub-title lang="en">Episode #0019</sub-title>
+    <desc>Need an alternative to christmas music? We got you covered with all 30 episodes of Alternative Planet thoughout the entire Christmas period.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/alt_planet.png" />
+    <previously-shown />
+  </programme>
+  <programme start="20261225090000 +0000" stop="20261225110000 +0000" channel="vantage-rock">
+    <title>Alternative Planet</title>
+    <sub-title lang="en">Episode #0020</sub-title>
+    <desc>Need an alternative to christmas music? We got you covered with all 30 episodes of Alternative Planet thoughout the entire Christmas period.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/alt_planet.png" />
+    <previously-shown />
+  </programme>
+  <programme start="20261225110000 +0000" stop="20261225130000 +0000" channel="vantage-rock">
+    <title>Alternative Planet</title>
+    <sub-title lang="en">Episode #0021</sub-title>
+    <desc>Need an alternative to christmas music? We got you covered with all 30 episodes of Alternative Planet thoughout the entire Christmas period.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/alt_planet.png" />
+    <previously-shown />
+  </programme>
+  <programme start="20261225130000 +0000" stop="20261225150000 +0000" channel="vantage-rock">
+    <title>Alternative Planet</title>
+    <sub-title lang="en">Episode #0022</sub-title>
+    <desc>Need an alternative to christmas music? We got you covered with all 30 episodes of Alternative Planet thoughout the entire Christmas period.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/alt_planet.png" />
+    <previously-shown />
+  </programme>
+  <programme start="20261225150000 +0000" stop="20261225170000 +0000" channel="vantage-rock">
+    <title>Alternative Planet</title>
+    <sub-title lang="en">Episode #0023</sub-title>
+    <desc>Need an alternative to christmas music? We got you covered with all 30 episodes of Alternative Planet thoughout the entire Christmas period.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/alt_planet.png" />
+    <previously-shown />
+  </programme>
+  <programme start="20261225170000 +0000" stop="20261225190000 +0000" channel="vantage-rock">
+    <title>Alternative Planet</title>
+    <sub-title lang="en">Episode #0024</sub-title>
+    <desc>Need an alternative to christmas music? We got you covered with all 30 episodes of Alternative Planet thoughout the entire Christmas period.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/alt_planet.png" />
+    <previously-shown />
+  </programme>
+  <programme start="20261225190000 +0000" stop="20261225210000 +0000" channel="vantage-rock">
+    <title>Alternative Planet</title>
+    <sub-title lang="en">Episode #0025</sub-title>
+    <desc>Need an alternative to christmas music? We got you covered with all 30 episodes of Alternative Planet thoughout the entire Christmas period.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/alt_planet.png" />
+    <previously-shown />
+  </programme>
+  <programme start="20261225210000 +0000" stop="20261225230000 +0000" channel="vantage-rock">
+    <title>Alternative Planet</title>
+    <sub-title lang="en">Episode #0026</sub-title>
+    <desc>Need an alternative to christmas music? We got you covered with all 30 episodes of Alternative Planet thoughout the entire Christmas period.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/alt_planet.png" />
+    <previously-shown />
+  </programme>
+  <programme start="20261225230000 +0000" stop="20261226010000 +0000" channel="vantage-rock">
+    <title>Alternative Planet</title>
+    <sub-title lang="en">Episode #0027</sub-title>
+    <desc>Need an alternative to christmas music? We got you covered with all 30 episodes of Alternative Planet thoughout the entire Christmas period.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/alt_planet.png" />
+    <previously-shown />
+  </programme>
+  <programme start="20261226010000 +0000" stop="20261226030000 +0000" channel="vantage-rock">
+    <title>Alternative Planet</title>
+    <sub-title lang="en">Episode #0028</sub-title>
+    <desc>Need an alternative to christmas music? We got you covered with all 30 episodes of Alternative Planet thoughout the entire Christmas period.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/alt_planet.png" />
+    <previously-shown />
+  </programme>
+  <programme start="20261226030000 +0000" stop="20261226050000 +0000" channel="vantage-rock">
+    <title>Alternative Planet</title>
+    <sub-title lang="en">Episode #0029</sub-title>
+    <desc>Need an alternative to christmas music? We got you covered with all 30 episodes of Alternative Planet thoughout the entire Christmas period.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/alt_planet.png" />
+    <previously-shown />
+  </programme>
+  <programme start="20261226050000 +0000" stop="20261226070000 +0000" channel="vantage-rock">
+    <title>Alternative Planet</title>
+    <sub-title lang="en">Episode #0030</sub-title>
+    <desc>Need an alternative to christmas music? We got you covered with all 30 episodes of Alternative Planet thoughout the entire Christmas period.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/alt_planet.png" />
+    <previously-shown />
+  </programme>
+  <programme start="20261226070000 +0000" stop="20261226140000 +0000" channel="vantage-rock">
     <title>Don't Stop The Rock</title>
     <desc>Non-stop, commercial free rock to keep your day rocking.</desc>
     <category lang="en">Music</category>
@@ -38599,7 +38703,177 @@
     <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/alt_planet.png" />
     <previously-shown />
   </programme>
-  <programme start="20261227180000 +0000" stop="20261228000000 +0000" channel="vantage-rock">
+  <programme start="20261227180000 +0000" stop="20261228010000 +0000" channel="vantage-rock">
+    <title>Don't Stop The Rock</title>
+    <desc>Non-stop, commercial free rock to keep your day rocking.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dontstoptherock.jpg" />
+  </programme>
+  <programme start="20261228010000 +0000" stop="20261228130000 +0000" channel="vantage-rock">
+    <title>Don't Stop The Rock</title>
+    <desc>Non-stop, commercial free rock to keep your day rocking.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dontstoptherock.jpg" />
+  </programme>
+  <programme start="20261228130000 +0000" stop="20261229010000 +0000" channel="vantage-rock">
+    <title>Don't Stop The Rock</title>
+    <desc>Non-stop, commercial free rock to keep your day rocking.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dontstoptherock.jpg" />
+  </programme>
+  <programme start="20261229010000 +0000" stop="20261229190000 +0000" channel="vantage-rock">
+    <title>Don't Stop The Rock</title>
+    <desc>Non-stop, commercial free rock to keep your day rocking.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dontstoptherock.jpg" />
+  </programme>
+  <programme start="20261229190000 +0000" stop="20261229210000 +0000" channel="vantage-rock">
+    <title>Alternative Classics</title>
+    <sub-title lang="en">Simulcast with Vantage Classic</sub-title>
+    <desc>A collection of iconic alternative, indie, and grunge music videos.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/alternativeclassics.png" />
+    <new />
+  </programme>
+  <programme start="20261229210000 +0000" stop="20261229230000 +0000" channel="vantage-rock">
+    <title>Alternative Planet</title>
+    <sub-title lang="en">Simulcast with Vantage Music</sub-title>
+    <desc>Two hours dedicated to new and old alternative music.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/alt_planet.png" />
+    <new />
+  </programme>
+  <programme start="20261229230000 +0000" stop="20261230010000 +0000" channel="vantage-rock">
+    <title>Don't Stop The Rock</title>
+    <desc>Non-stop, commercial free rock to keep your day rocking.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dontstoptherock.jpg" />
+  </programme>
+  <programme start="20261230010000 +0000" stop="20261230130000 +0000" channel="vantage-rock">
+    <title>Don't Stop The Rock</title>
+    <desc>Non-stop, commercial free rock to keep your day rocking.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dontstoptherock.jpg" />
+  </programme>
+  <programme start="20261230130000 +0000" stop="20261231010000 +0000" channel="vantage-rock">
+    <title>Don't Stop The Rock</title>
+    <desc>Non-stop, commercial free rock to keep your day rocking.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dontstoptherock.jpg" />
+  </programme>
+  <programme start="20261231010000 +0000" stop="20261231190000 +0000" channel="vantage-rock">
+    <title>Don't Stop The Rock</title>
+    <desc>Non-stop, commercial free rock to keep your day rocking.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dontstoptherock.jpg" />
+  </programme>
+  <programme start="20261231190000 +0000" stop="20261231210000 +0000" channel="vantage-rock">
+    <title>Vantage Rock Classics</title>
+    <sub-title lang="en">Simulcast with Vantage Classic</sub-title>
+    <desc>Exploring the great classics of rock thoughout the 70s, 80s, 90s and 2000's.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/rockclassics.png" />
+    <new />
+  </programme>
+  <programme start="20261231210000 +0000" stop="20261231230000 +0000" channel="vantage-rock">
+    <title>Rockzone</title>
+    <sub-title lang="en">Simulcast with Vantage Music</sub-title>
+    <desc>Your place for rock classics, heavy metal screamers and hard rock anthems.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/rockzone.png" />
+    <new />
+  </programme>
+  <programme start="20261231230000 +0000" stop="20270101010000 +0000" channel="vantage-rock">
+    <title>Don't Stop The Rock</title>
+    <desc>Non-stop, commercial free rock to keep your day rocking.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dontstoptherock.jpg" />
+  </programme>
+  <programme start="20270101010000 +0000" stop="20270101130000 +0000" channel="vantage-rock">
+    <title>Don't Stop The Rock</title>
+    <desc>Non-stop, commercial free rock to keep your day rocking.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dontstoptherock.jpg" />
+  </programme>
+  <programme start="20270101130000 +0000" stop="20270102010000 +0000" channel="vantage-rock">
+    <title>Don't Stop The Rock</title>
+    <desc>Non-stop, commercial free rock to keep your day rocking.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dontstoptherock.jpg" />
+  </programme>
+  <programme start="20270102010000 +0000" stop="20270102140000 +0000" channel="vantage-rock">
+    <title>Don't Stop The Rock</title>
+    <desc>Non-stop, commercial free rock to keep your day rocking.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dontstoptherock.jpg" />
+  </programme>
+  <programme start="20270102140000 +0000" stop="20270102160000 +0000" channel="vantage-rock">
+    <title>Rockzone</title>
+    <sub-title lang="en">Simulcast with Vantage Music</sub-title>
+    <desc>Non-stop, commercial free rock to keep your day rocking.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dontstoptherock.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20270102160000 +0000" stop="20270102190000 +0000" channel="vantage-rock">
+    <title>Don't Stop The Rock</title>
+    <desc>Non-stop, commercial free rock to keep your day rocking.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dontstoptherock.jpg" />
+  </programme>
+  <programme start="20270102190000 +0000" stop="20270102210000 +0000" channel="vantage-rock">
+    <title>Vantage Rock Classics</title>
+    <sub-title lang="en">Simulcast with Vantage Classic</sub-title>
+    <desc>Exploring the great classics of rock thoughout the 70s, 80s, 90s and 2000's.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/rockclassics.png" />
+    <previously-shown />
+  </programme>
+  <programme start="20270102210000 +0000" stop="20270102220000 +0000" channel="vantage-rock">
+    <title>Alternative Classics</title>
+    <sub-title lang="en">Simulcast with Vantage Classic</sub-title>
+    <desc>A collection of iconic alternative, indie, and grunge music videos.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/alternativeclassics.png" />
+    <previously-shown />
+  </programme>
+  <programme start="20270102220000 +0000" stop="20270102230000 +0000" channel="vantage-rock">
+    <title>Alternative Classics</title>
+    <sub-title lang="en">Simulcast with Vantage Classic</sub-title>
+    <desc>A collection of iconic alternative, indie, and grunge music videos.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/alternativeclassics.png" />
+    <previously-shown />
+  </programme>
+  <programme start="20270102230000 +0000" stop="20270103010000 +0000" channel="vantage-rock">
+    <title>Don't Stop The Rock</title>
+    <desc>Non-stop, commercial free rock to keep your day rocking.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dontstoptherock.jpg" />
+  </programme>
+  <programme start="20270103010000 +0000" stop="20270103150000 +0000" channel="vantage-rock">
+    <title>Don't Stop The Rock</title>
+    <desc>Non-stop, commercial free rock to keep your day rocking.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/dontstoptherock.jpg" />
+  </programme>
+  <programme start="20270103150000 +0000" stop="20270103160000 +0000" channel="vantage-rock">
+    <title>Alternative Classics</title>
+    <sub-title lang="en">Simulcast with Vantage Music</sub-title>
+    <desc>A collection of iconic alternative, indie, and grunge music videos.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/alternativeclassics.png" />
+    <previously-shown />
+  </programme>
+  <programme start="20270103160000 +0000" stop="20270103180000 +0000" channel="vantage-rock">
+    <title>Alternative Planet</title>
+    <sub-title lang="en">Simulcast with Vantage Music</sub-title>
+    <desc>Two hours dedicated to new and old alternative music.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/alt_planet.png" />
+    <previously-shown />
+  </programme>
+  <programme start="20270103180000 +0000" stop="20270104000000 +0000" channel="vantage-rock">
     <title>Don't Stop The Rock</title>
     <desc>Non-stop, commercial free rock to keep your day rocking.</desc>
     <category lang="en">Music</category>
@@ -39873,6 +40147,762 @@
     <category lang="en">Music</category>
     <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the00s.png" />
   </programme>
+  <programme start="20261214040000 +0000" stop="20261214080000 +0000" channel="vantage-base">
+    <title>breakfast beatz</title>
+    <desc>Wake up with the finest beats and jams to get you ready for the day.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261214080000 +0000" stop="20261214140000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261214140000 +0000" stop="20261214160000 +0000" channel="vantage-base">
+    <title>00's beatz</title>
+    <desc>The best beats from the 2000 era.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261214160000 +0000" stop="20261215040000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261215040000 +0000" stop="20261215080000 +0000" channel="vantage-base">
+    <title>breakfast beatz</title>
+    <desc>Wake up with the finest beats and jams to get you ready for the day.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261215080000 +0000" stop="20261215140000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261215140000 +0000" stop="20261215160000 +0000" channel="vantage-base">
+    <title>00's beatz</title>
+    <desc>The best beats from the 2000 era.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261215160000 +0000" stop="20261216040000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261216040000 +0000" stop="20261216080000 +0000" channel="vantage-base">
+    <title>breakfast beatz</title>
+    <desc>Wake up with the finest beats and jams to get you ready for the day.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261216080000 +0000" stop="20261216140000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261216140000 +0000" stop="20261216160000 +0000" channel="vantage-base">
+    <title>00's beatz</title>
+    <desc>The best beats from the 2000 era.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261216160000 +0000" stop="20261216190000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261216190000 +0000" stop="20261216210000 +0000" channel="vantage-base">
+    <title>Vantage Rap Classics</title>
+    <sub-title lang="en">Simulcast from Vantage Classic</sub-title>
+    <desc>A blast of classic hip-hop from the 80's &amp; 90s.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/classicraps.png" />
+  </programme>
+  <programme start="20261216210000 +0000" stop="20261216220000 +0000" channel="vantage-base">
+    <title>Vantage Jamz</title>
+    <sub-title lang="en">Simulcast from Vantage Music</sub-title>
+    <desc>From classic hip-hop to the newest rap beats, Vantage Raps has you covered for an hour of rap &amp; hip-hop music.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vantageraps.png" />
+  </programme>
+  <programme start="20261216220000 +0000" stop="20261216230000 +0000" channel="vantage-base">
+    <title>Vantage Velvet</title>
+    <sub-title lang="en">Simulcast from Vantage Music</sub-title>
+    <desc>Smooth slow jams, R&amp;B and sexy videos to finalise your evening.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vvelvet.png" />
+  </programme>
+  <programme start="20261216230000 +0000" stop="20261217040000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261217040000 +0000" stop="20261217080000 +0000" channel="vantage-base">
+    <title>breakfast beatz</title>
+    <desc>Wake up with the finest beats and jams to get you ready for the day.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261217080000 +0000" stop="20261217140000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261217140000 +0000" stop="20261217160000 +0000" channel="vantage-base">
+    <title>00's beatz</title>
+    <desc>The best beats from the 2000 era.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261217160000 +0000" stop="20261218040000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261218040000 +0000" stop="20261218080000 +0000" channel="vantage-base">
+    <title>breakfast beatz</title>
+    <desc>Wake up with the finest beats and jams to get you ready for the day.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261218080000 +0000" stop="20261218140000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261218140000 +0000" stop="20261218160000 +0000" channel="vantage-base">
+    <title>00's beatz</title>
+    <desc>The best beats from the 2000 era.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261218160000 +0000" stop="20261219040000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261219040000 +0000" stop="20261219080000 +0000" channel="vantage-base">
+    <title>breakfast beatz</title>
+    <desc>Wake up with the finest beats and jams to get you ready for the day.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261219080000 +0000" stop="20261219140000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261219140000 +0000" stop="20261219160000 +0000" channel="vantage-base">
+    <title>00's beatz</title>
+    <desc>The best beats from the 2000 era.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261219160000 +0000" stop="20261220000000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261220000000 +0000" stop="20261220010000 +0000" channel="vantage-base">
+    <title>Vantage Rap Classics</title>
+    <sub-title lang="en">Simulcast from Vantage Classic</sub-title>
+    <desc>A blast of classic hip-hop from the 80's &amp; 90s.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/classicraps.png" />
+  </programme>
+  <programme start="20261220010000 +0000" stop="20261220040000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261220040000 +0000" stop="20261220080000 +0000" channel="vantage-base">
+    <title>breakfast beatz</title>
+    <desc>Wake up with the finest beats and jams to get you ready for the day.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261220080000 +0000" stop="20261220140000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261220140000 +0000" stop="20261220160000 +0000" channel="vantage-base">
+    <title>00's beatz</title>
+    <desc>The best beats from the 2000 era.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261220160000 +0000" stop="20261220210000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="vantage-base">
+    <title>Vantage Velvet</title>
+    <desc>Smooth slow jams, R&amp;B and sexy videos to finalise your evening.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vvelvet.png" />
+  </programme>
+  <programme start="20261220220000 +0000" stop="20261221040000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261221040000 +0000" stop="20261221080000 +0000" channel="vantage-base">
+    <title>breakfast beatz</title>
+    <desc>Wake up with the finest beats and jams to get you ready for the day.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261221080000 +0000" stop="20261221140000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261221140000 +0000" stop="20261221160000 +0000" channel="vantage-base">
+    <title>00's beatz</title>
+    <desc>The best beats from the 2000 era.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261221160000 +0000" stop="20261222040000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261222040000 +0000" stop="20261222080000 +0000" channel="vantage-base">
+    <title>breakfast beatz</title>
+    <desc>Wake up with the finest beats and jams to get you ready for the day.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261222080000 +0000" stop="20261222140000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261222140000 +0000" stop="20261222160000 +0000" channel="vantage-base">
+    <title>00's beatz</title>
+    <desc>The best beats from the 2000 era.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261222160000 +0000" stop="20261223040000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261223040000 +0000" stop="20261223080000 +0000" channel="vantage-base">
+    <title>breakfast beatz</title>
+    <desc>Wake up with the finest beats and jams to get you ready for the day.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261223080000 +0000" stop="20261223140000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261223140000 +0000" stop="20261223160000 +0000" channel="vantage-base">
+    <title>00's beatz</title>
+    <desc>The best beats from the 2000 era.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261223160000 +0000" stop="20261223190000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="vantage-base">
+    <title>Vantage Rap Classics</title>
+    <sub-title lang="en">Simulcast from Vantage Classic</sub-title>
+    <desc>A blast of classic hip-hop from the 80's &amp; 90s.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/classicraps.png" />
+  </programme>
+  <programme start="20261223210000 +0000" stop="20261223220000 +0000" channel="vantage-base">
+    <title>Vantage Jamz</title>
+    <sub-title lang="en">Simulcast from Vantage Music</sub-title>
+    <desc>From classic hip-hop to the newest rap beats, Vantage Raps has you covered for an hour of rap &amp; hip-hop music.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vantageraps.png" />
+  </programme>
+  <programme start="20261223220000 +0000" stop="20261223230000 +0000" channel="vantage-base">
+    <title>Vantage Velvet</title>
+    <sub-title lang="en">Simulcast from Vantage Music</sub-title>
+    <desc>Smooth slow jams, R&amp;B and sexy videos to finalise your evening.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vvelvet.png" />
+  </programme>
+  <programme start="20261223230000 +0000" stop="20261224040000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261224040000 +0000" stop="20261224080000 +0000" channel="vantage-base">
+    <title>breakfast beatz</title>
+    <desc>Wake up with the finest beats and jams to get you ready for the day.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261224080000 +0000" stop="20261224140000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261224140000 +0000" stop="20261224160000 +0000" channel="vantage-base">
+    <title>00's beatz</title>
+    <desc>The best beats from the 2000 era.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261224160000 +0000" stop="20261225040000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261225040000 +0000" stop="20261225080000 +0000" channel="vantage-base">
+    <title>breakfast beatz</title>
+    <desc>Wake up with the finest beats and jams to get you ready for the day.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261225080000 +0000" stop="20261225140000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261225140000 +0000" stop="20261225160000 +0000" channel="vantage-base">
+    <title>00's beatz</title>
+    <desc>The best beats from the 2000 era.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261225160000 +0000" stop="20261226040000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261226040000 +0000" stop="20261226080000 +0000" channel="vantage-base">
+    <title>breakfast beatz</title>
+    <desc>Wake up with the finest beats and jams to get you ready for the day.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261226080000 +0000" stop="20261226140000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261226140000 +0000" stop="20261226160000 +0000" channel="vantage-base">
+    <title>00's beatz</title>
+    <desc>The best beats from the 2000 era.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261226160000 +0000" stop="20261227000000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261227000000 +0000" stop="20261227010000 +0000" channel="vantage-base">
+    <title>Vantage Rap Classics</title>
+    <sub-title lang="en">Simulcast from Vantage Classic</sub-title>
+    <desc>A blast of classic hip-hop from the 80's &amp; 90s.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/classicraps.png" />
+  </programme>
+  <programme start="20261227010000 +0000" stop="20261227040000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261227040000 +0000" stop="20261227080000 +0000" channel="vantage-base">
+    <title>breakfast beatz</title>
+    <desc>Wake up with the finest beats and jams to get you ready for the day.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261227080000 +0000" stop="20261227140000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261227140000 +0000" stop="20261227160000 +0000" channel="vantage-base">
+    <title>00's beatz</title>
+    <desc>The best beats from the 2000 era.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261227160000 +0000" stop="20261227210000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261227210000 +0000" stop="20261227220000 +0000" channel="vantage-base">
+    <title>Vantage Velvet</title>
+    <desc>Smooth slow jams, R&amp;B and sexy videos to finalise your evening.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vvelvet.png" />
+  </programme>
+  <programme start="20261227220000 +0000" stop="20261228040000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261228040000 +0000" stop="20261228080000 +0000" channel="vantage-base">
+    <title>breakfast beatz</title>
+    <desc>Wake up with the finest beats and jams to get you ready for the day.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261228080000 +0000" stop="20261228140000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261228140000 +0000" stop="20261228160000 +0000" channel="vantage-base">
+    <title>00's beatz</title>
+    <desc>The best beats from the 2000 era.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261228160000 +0000" stop="20261229040000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261229040000 +0000" stop="20261229080000 +0000" channel="vantage-base">
+    <title>breakfast beatz</title>
+    <desc>Wake up with the finest beats and jams to get you ready for the day.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261229080000 +0000" stop="20261229140000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261229140000 +0000" stop="20261229160000 +0000" channel="vantage-base">
+    <title>00's beatz</title>
+    <desc>The best beats from the 2000 era.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261229160000 +0000" stop="20261230040000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261230040000 +0000" stop="20261230080000 +0000" channel="vantage-base">
+    <title>breakfast beatz</title>
+    <desc>Wake up with the finest beats and jams to get you ready for the day.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261230080000 +0000" stop="20261230140000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261230140000 +0000" stop="20261230160000 +0000" channel="vantage-base">
+    <title>00's beatz</title>
+    <desc>The best beats from the 2000 era.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261230160000 +0000" stop="20261230190000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261230190000 +0000" stop="20261230210000 +0000" channel="vantage-base">
+    <title>Vantage Rap Classics</title>
+    <sub-title lang="en">Simulcast from Vantage Classic</sub-title>
+    <desc>A blast of classic hip-hop from the 80's &amp; 90s.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/classicraps.png" />
+  </programme>
+  <programme start="20261230210000 +0000" stop="20261230220000 +0000" channel="vantage-base">
+    <title>Vantage Jamz</title>
+    <sub-title lang="en">Simulcast from Vantage Music</sub-title>
+    <desc>From classic hip-hop to the newest rap beats, Vantage Raps has you covered for an hour of rap &amp; hip-hop music.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vantageraps.png" />
+  </programme>
+  <programme start="20261230220000 +0000" stop="20261230230000 +0000" channel="vantage-base">
+    <title>Vantage Velvet</title>
+    <sub-title lang="en">Simulcast from Vantage Music</sub-title>
+    <desc>Smooth slow jams, R&amp;B and sexy videos to finalise your evening.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vvelvet.png" />
+  </programme>
+  <programme start="20261230230000 +0000" stop="20261231040000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261231040000 +0000" stop="20261231080000 +0000" channel="vantage-base">
+    <title>breakfast beatz</title>
+    <desc>Wake up with the finest beats and jams to get you ready for the day.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261231080000 +0000" stop="20261231140000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261231140000 +0000" stop="20261231160000 +0000" channel="vantage-base">
+    <title>00's beatz</title>
+    <desc>The best beats from the 2000 era.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261231160000 +0000" stop="20270101040000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20270101040000 +0000" stop="20270101080000 +0000" channel="vantage-base">
+    <title>breakfast beatz</title>
+    <desc>Wake up with the finest beats and jams to get you ready for the day.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20270101080000 +0000" stop="20270101140000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20270101140000 +0000" stop="20270101160000 +0000" channel="vantage-base">
+    <title>00's beatz</title>
+    <desc>The best beats from the 2000 era.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20270101160000 +0000" stop="20270102040000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20270102040000 +0000" stop="20270102080000 +0000" channel="vantage-base">
+    <title>breakfast beatz</title>
+    <desc>Wake up with the finest beats and jams to get you ready for the day.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20270102080000 +0000" stop="20270102140000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20270102140000 +0000" stop="20270102160000 +0000" channel="vantage-base">
+    <title>00's beatz</title>
+    <desc>The best beats from the 2000 era.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20270102160000 +0000" stop="20270103000000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20270103000000 +0000" stop="20270103010000 +0000" channel="vantage-base">
+    <title>Vantage Rap Classics</title>
+    <sub-title lang="en">Simulcast from Vantage Classic</sub-title>
+    <desc>A blast of classic hip-hop from the 80's &amp; 90s.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/classicraps.png" />
+  </programme>
+  <programme start="20270103010000 +0000" stop="20270103040000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20270103040000 +0000" stop="20270103080000 +0000" channel="vantage-base">
+    <title>breakfast beatz</title>
+    <desc>Wake up with the finest beats and jams to get you ready for the day.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20270103080000 +0000" stop="20270103140000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20270103140000 +0000" stop="20270103160000 +0000" channel="vantage-base">
+    <title>00's beatz</title>
+    <desc>The best beats from the 2000 era.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20270103160000 +0000" stop="20270103210000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20270103210000 +0000" stop="20270103220000 +0000" channel="vantage-base">
+    <title>Vantage Velvet</title>
+    <desc>Smooth slow jams, R&amp;B and sexy videos to finalise your evening.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vvelvet.png" />
+  </programme>
+  <programme start="20270103220000 +0000" stop="20270104040000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20270104040000 +0000" stop="20270104080000 +0000" channel="vantage-base">
+    <title>breakfast beatz</title>
+    <desc>Wake up with the finest beats and jams to get you ready for the day.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20270104080000 +0000" stop="20270104140000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20270104140000 +0000" stop="20270104160000 +0000" channel="vantage-base">
+    <title>00's beatz</title>
+    <desc>The best beats from the 2000 era.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20270104160000 +0000" stop="20270105040000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20270105040000 +0000" stop="20270105080000 +0000" channel="vantage-base">
+    <title>breakfast beatz</title>
+    <desc>Wake up with the finest beats and jams to get you ready for the day.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20270105080000 +0000" stop="20270105140000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20270105140000 +0000" stop="20270105160000 +0000" channel="vantage-base">
+    <title>00's beatz</title>
+    <desc>The best beats from the 2000 era.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20270105160000 +0000" stop="20270106040000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20270106040000 +0000" stop="20270106080000 +0000" channel="vantage-base">
+    <title>breakfast beatz</title>
+    <desc>Wake up with the finest beats and jams to get you ready for the day.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20270106080000 +0000" stop="20270106140000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20270106140000 +0000" stop="20270106160000 +0000" channel="vantage-base">
+    <title>00's beatz</title>
+    <desc>The best beats from the 2000 era.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20270106160000 +0000" stop="20270106190000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20270106190000 +0000" stop="20270106210000 +0000" channel="vantage-base">
+    <title>Vantage Rap Classics</title>
+    <sub-title lang="en">Simulcast from Vantage Classic</sub-title>
+    <desc>A blast of classic hip-hop from the 80's &amp; 90s.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/classicraps.png" />
+  </programme>
+  <programme start="20270106210000 +0000" stop="20270106220000 +0000" channel="vantage-base">
+    <title>Vantage Jamz</title>
+    <sub-title lang="en">Simulcast from Vantage Music</sub-title>
+    <desc>From classic hip-hop to the newest rap beats, Vantage Raps has you covered for an hour of rap &amp; hip-hop music.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vantageraps.png" />
+  </programme>
+  <programme start="20270106220000 +0000" stop="20270106230000 +0000" channel="vantage-base">
+    <title>Vantage Velvet</title>
+    <sub-title lang="en">Simulcast from Vantage Music</sub-title>
+    <desc>Smooth slow jams, R&amp;B and sexy videos to finalise your evening.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vvelvet.png" />
+  </programme>
+  <programme start="20270106230000 +0000" stop="20270107040000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20270107040000 +0000" stop="20270107080000 +0000" channel="vantage-base">
+    <title>breakfast beatz</title>
+    <desc>Wake up with the finest beats and jams to get you ready for the day.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20270107080000 +0000" stop="20270107140000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20270107140000 +0000" stop="20270107160000 +0000" channel="vantage-base">
+    <title>00's beatz</title>
+    <desc>The best beats from the 2000 era.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20270107160000 +0000" stop="20270108040000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20270108040000 +0000" stop="20270108080000 +0000" channel="vantage-base">
+    <title>breakfast beatz</title>
+    <desc>Wake up with the finest beats and jams to get you ready for the day.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20270108080000 +0000" stop="20270108140000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20270108140000 +0000" stop="20270108160000 +0000" channel="vantage-base">
+    <title>00's beatz</title>
+    <desc>The best beats from the 2000 era.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20270108160000 +0000" stop="20270109040000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20270109040000 +0000" stop="20270109080000 +0000" channel="vantage-base">
+    <title>breakfast beatz</title>
+    <desc>Wake up with the finest beats and jams to get you ready for the day.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20270109080000 +0000" stop="20270109140000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20270109140000 +0000" stop="20270109160000 +0000" channel="vantage-base">
+    <title>00's beatz</title>
+    <desc>The best beats from the 2000 era.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20270109160000 +0000" stop="20270110000000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20270110000000 +0000" stop="20270110010000 +0000" channel="vantage-base">
+    <title>Vantage Rap Classics</title>
+    <sub-title lang="en">Simulcast from Vantage Classic</sub-title>
+    <desc>A blast of classic hip-hop from the 80's &amp; 90s.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/classicraps.png" />
+  </programme>
+  <programme start="20270110010000 +0000" stop="20270110040000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20270110040000 +0000" stop="20270110080000 +0000" channel="vantage-base">
+    <title>breakfast beatz</title>
+    <desc>Wake up with the finest beats and jams to get you ready for the day.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20270110080000 +0000" stop="20270110140000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20270110140000 +0000" stop="20270110160000 +0000" channel="vantage-base">
+    <title>00's beatz</title>
+    <desc>The best beats from the 2000 era.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20270110160000 +0000" stop="20270110210000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20270110210000 +0000" stop="20270110220000 +0000" channel="vantage-base">
+    <title>Vantage Velvet</title>
+    <desc>Smooth slow jams, R&amp;B and sexy videos to finalise your evening.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/vvelvet.png" />
+  </programme>
+  <programme start="20270110220000 +0000" stop="20270111000000 +0000" channel="vantage-base">
+    <title>beatz</title>
+    <desc>Non-stop beats.</desc>
+    <category lang="en">Music</category>
+  </programme>
   <programme start="20261217110000 +0300" stop="20261217120000 +0300" channel="deejay-tv">
     <title>Playlist Radio Linetti</title>
     <desc>Playlist Radio Linetti</desc>
@@ -40757,10 +41787,6 @@
     <title>Replay 90'</title>
     <desc>Vaše hudební dopoledne s 90's. Devadesátky máte ještě v živé paměti, tak do skoku!</desc>
   </programme>
-  <programme start="20261217010000 +0100" stop="20261217090000 +0100" channel="V2BEAT">
-    <title lang="de">Pop &amp; Dance Video-Hits</title>
-    <desc lang="de">V2BEAT Music TV ist ein unabhängiger Pop- und Tanz-Videokanal weltweit</desc>
-  </programme>
   <programme start="20261217090000 +0100" stop="20261217170000 +0100" channel="V2BEAT">
     <title lang="de">Pop &amp; Dance Video-Hits</title>
     <desc lang="de">V2BEAT Music TV ist ein unabhängiger Pop- und Tanz-Videokanal weltweit</desc>
@@ -40829,9 +41855,9 @@
     <title lang="de">Pop &amp; Dance Video-Hits</title>
     <desc lang="de">V2BEAT Music TV ist ein unabhängiger Pop- und Tanz-Videokanal weltweit</desc>
   </programme>
-  <programme start="20261217010000 +0100" stop="20261217090000 +0100" channel="TV Rock Brasilien">
-    <title lang="de">Rock und Real Metal</title>
-    <desc lang="de">TV Rock Brazil Live-Highlights Heavy Guitars und Rock- und Metal-Künstler in ihrer musikalischen Auswahl.</desc>
+  <programme start="20261223010000 +0100" stop="20261223090000 +0100" channel="V2BEAT">
+    <title lang="de">Pop &amp; Dance Video-Hits</title>
+    <desc lang="de">V2BEAT Music TV ist ein unabhängiger Pop- und Tanz-Videokanal weltweit</desc>
   </programme>
   <programme start="20261217090000 +0100" stop="20261217170000 +0100" channel="TV Rock Brasilien">
     <title lang="de">Rock und Real Metal</title>
@@ -40901,9 +41927,9 @@
     <title lang="de">Rock und Real Metal</title>
     <desc lang="de">TV Rock Brazil Live-Highlights Heavy Guitars und Rock- und Metal-Künstler in ihrer musikalischen Auswahl.</desc>
   </programme>
-  <programme start="20261217010000 +0100" stop="20261217090000 +0100" channel="RadioU TV">
-    <title lang="de">Alternative Musik</title>
-    <desc lang="de">RadioU Live TV kombiniert alternative Rock-, Metal- und Hip-Hop-Musikvideos mit Interviews und Studiobeiträgen.</desc>
+  <programme start="20261223010000 +0100" stop="20261223090000 +0100" channel="TV Rock Brasilien">
+    <title lang="de">Rock und Real Metal</title>
+    <desc lang="de">TV Rock Brazil Live-Highlights Heavy Guitars und Rock- und Metal-Künstler in ihrer musikalischen Auswahl.</desc>
   </programme>
   <programme start="20261217090000 +0100" stop="20261217170000 +0100" channel="RadioU TV">
     <title lang="de">Alternative Musik</title>
@@ -40973,9 +41999,9 @@
     <title lang="de">Alternative Musik</title>
     <desc lang="de">RadioU Live TV kombiniert alternative Rock-, Metal- und Hip-Hop-Musikvideos mit Interviews und Studiobeiträgen.</desc>
   </programme>
-  <programme start="20261217010000 +0100" stop="20261217090000 +0100" channel="Radio M2O TV">
-    <title lang="de">Musikalisches Web-TV von Elemedia</title>
-    <desc lang="de">Videoclips, Club- und DJ-Sets sowie Live-Inhalte rund um Dance, Electronic und House im Livestream.</desc>
+  <programme start="20261223010000 +0100" stop="20261223090000 +0100" channel="RadioU TV">
+    <title lang="de">Alternative Musik</title>
+    <desc lang="de">RadioU Live TV kombiniert alternative Rock-, Metal- und Hip-Hop-Musikvideos mit Interviews und Studiobeiträgen.</desc>
   </programme>
   <programme start="20261217090000 +0100" stop="20261217170000 +0100" channel="Radio M2O TV">
     <title lang="de">Musikalisches Web-TV von Elemedia</title>
@@ -41045,9 +42071,9 @@
     <title lang="de">Musikalisches Web-TV von Elemedia</title>
     <desc lang="de">Videoclips, Club- und DJ-Sets sowie Live-Inhalte rund um Dance, Electronic und House im Livestream.</desc>
   </programme>
-  <programme start="20261217010000 +0100" stop="20261217090000 +0100" channel="MiamiTV Music">
-    <title lang="de">Musikprogramm</title>
-    <desc lang="de">Miami TV Music ist ein Unterhaltungskanal im Miami TV FAST-Netzwerk, der eine Vielzahl von Musikgenres 24/7 bietet, darunter Pop, Rock, Latin-Hits, elektronische Mixe und Live-Auftritte für nonstop musikalische Unterhaltung.</desc>
+  <programme start="20261223010000 +0100" stop="20261223090000 +0100" channel="Radio M2O TV">
+    <title lang="de">Musikalisches Web-TV von Elemedia</title>
+    <desc lang="de">Videoclips, Club- und DJ-Sets sowie Live-Inhalte rund um Dance, Electronic und House im Livestream.</desc>
   </programme>
   <programme start="20261217090000 +0100" stop="20261217170000 +0100" channel="MiamiTV Music">
     <title lang="de">Musikprogramm</title>
@@ -41117,9 +42143,9 @@
     <title lang="de">Musikprogramm</title>
     <desc lang="de">Miami TV Music ist ein Unterhaltungskanal im Miami TV FAST-Netzwerk, der eine Vielzahl von Musikgenres 24/7 bietet, darunter Pop, Rock, Latin-Hits, elektronische Mixe und Live-Auftritte für nonstop musikalische Unterhaltung.</desc>
   </programme>
-  <programme start="20261217010000 +0100" stop="20261217090000 +0100" channel="MiamiTV DJ">
+  <programme start="20261223010000 +0100" stop="20261223090000 +0100" channel="MiamiTV Music">
     <title lang="de">Musikprogramm</title>
-    <desc lang="de">Miami TV DJ ist ein 24/7 Musikkanal des Miami TV-Netzwerks, der kontinuierliche elektronische Tanzmusikmixe von DJs weltweit anbietet und sich auf Nonstop-EDM-, House- und Club-Beats konzentriert.</desc>
+    <desc lang="de">Miami TV Music ist ein Unterhaltungskanal im Miami TV FAST-Netzwerk, der eine Vielzahl von Musikgenres 24/7 bietet, darunter Pop, Rock, Latin-Hits, elektronische Mixe und Live-Auftritte für nonstop musikalische Unterhaltung.</desc>
   </programme>
   <programme start="20261217090000 +0100" stop="20261217170000 +0100" channel="MiamiTV DJ">
     <title lang="de">Musikprogramm</title>
@@ -41189,9 +42215,9 @@
     <title lang="de">Musikprogramm</title>
     <desc lang="de">Miami TV DJ ist ein 24/7 Musikkanal des Miami TV-Netzwerks, der kontinuierliche elektronische Tanzmusikmixe von DJs weltweit anbietet und sich auf Nonstop-EDM-, House- und Club-Beats konzentriert.</desc>
   </programme>
-  <programme start="20261217010000 +0100" stop="20261217090000 +0100" channel="CMC-California Music Channel">
-    <title lang="de">Amerikas #1 lokale Musikvideostation</title>
-    <desc lang="de">California Music Channel (CMC) ist ein US-amerikanischer Fernsehsender für Musikvideos mit Sitz in der San Francisco Bay Area. Er zählt zu den weltweit am längsten bestehenden lokalen Fernsehsendern für Musikvideos.</desc>
+  <programme start="20261223010000 +0100" stop="20261223090000 +0100" channel="MiamiTV DJ">
+    <title lang="de">Musikprogramm</title>
+    <desc lang="de">Miami TV DJ ist ein 24/7 Musikkanal des Miami TV-Netzwerks, der kontinuierliche elektronische Tanzmusikmixe von DJs weltweit anbietet und sich auf Nonstop-EDM-, House- und Club-Beats konzentriert.</desc>
   </programme>
   <programme start="20261217090000 +0100" stop="20261217170000 +0100" channel="CMC-California Music Channel">
     <title lang="de">Amerikas #1 lokale Musikvideostation</title>
@@ -41261,9 +42287,9 @@
     <title lang="de">Amerikas #1 lokale Musikvideostation</title>
     <desc lang="de">California Music Channel (CMC) ist ein US-amerikanischer Fernsehsender für Musikvideos mit Sitz in der San Francisco Bay Area. Er zählt zu den weltweit am längsten bestehenden lokalen Fernsehsendern für Musikvideos.</desc>
   </programme>
-  <programme start="20261217010000 +0100" stop="20261217090000 +0100" channel="CMC-Country Music Channel">
-    <title lang="de">Country-Hits und Klassiker</title>
-    <desc lang="de">CMC-USA ist ein von der CMC Broadcasting Company betriebener Country-Musik-Sender, der Country-Hits und -Klassiker im Video-Jukebox-Format ausstrahlt.</desc>
+  <programme start="20261223010000 +0100" stop="20261223090000 +0100" channel="CMC-California Music Channel">
+    <title lang="de">Amerikas #1 lokale Musikvideostation</title>
+    <desc lang="de">California Music Channel (CMC) ist ein US-amerikanischer Fernsehsender für Musikvideos mit Sitz in der San Francisco Bay Area. Er zählt zu den weltweit am längsten bestehenden lokalen Fernsehsendern für Musikvideos.</desc>
   </programme>
   <programme start="20261217090000 +0100" stop="20261217170000 +0100" channel="CMC-Country Music Channel">
     <title lang="de">Country-Hits und Klassiker</title>
@@ -41333,9 +42359,9 @@
     <title lang="de">Country-Hits und Klassiker</title>
     <desc lang="de">CMC-USA ist ein von der CMC Broadcasting Company betriebener Country-Musik-Sender, der Country-Hits und -Klassiker im Video-Jukebox-Format ausstrahlt.</desc>
   </programme>
-  <programme start="20261217010000 +0100" stop="20261217090000 +0100" channel="Dance TV">
-    <title lang="de">House, Electro, Trap oder Melodic Techno</title>
-    <desc lang="de">DanceTV ist Europas führende kostenlose 24/7 elektronische Dance-Musik-Streaming-Plattform. DanceTV wurde 2009 in den Niederlanden gegründet und überträgt Live-DJ-Sets, Festival-Streams und kuratierte Musikvideos an Millionen von Zuschauern weltweit über Webbrowser.</desc>
+  <programme start="20261223010000 +0100" stop="20261223090000 +0100" channel="CMC-Country Music Channel">
+    <title lang="de">Country-Hits und Klassiker</title>
+    <desc lang="de">CMC-USA ist ein von der CMC Broadcasting Company betriebener Country-Musik-Sender, der Country-Hits und -Klassiker im Video-Jukebox-Format ausstrahlt.</desc>
   </programme>
   <programme start="20261217090000 +0100" stop="20261217170000 +0100" channel="Dance TV">
     <title lang="de">House, Electro, Trap oder Melodic Techno</title>
@@ -41405,9 +42431,9 @@
     <title lang="de">House, Electro, Trap oder Melodic Techno</title>
     <desc lang="de">DanceTV ist Europas führende kostenlose 24/7 elektronische Dance-Musik-Streaming-Plattform. DanceTV wurde 2009 in den Niederlanden gegründet und überträgt Live-DJ-Sets, Festival-Streams und kuratierte Musikvideos an Millionen von Zuschauern weltweit über Webbrowser.</desc>
   </programme>
-  <programme start="20261217010000 +0100" stop="20261217090000 +0100" channel="First Music Channel">
-    <title lang="de">Videoclips</title>
-    <desc lang="de">Non-Stop-Musikvideostream mit Schwerpunkt auf populärer Unterhaltungsmusik</desc>
+  <programme start="20261223010000 +0100" stop="20261223090000 +0100" channel="Dance TV">
+    <title lang="de">House, Electro, Trap oder Melodic Techno</title>
+    <desc lang="de">DanceTV ist Europas führende kostenlose 24/7 elektronische Dance-Musik-Streaming-Plattform. DanceTV wurde 2009 in den Niederlanden gegründet und überträgt Live-DJ-Sets, Festival-Streams und kuratierte Musikvideos an Millionen von Zuschauern weltweit über Webbrowser.</desc>
   </programme>
   <programme start="20261217090000 +0100" stop="20261217170000 +0100" channel="First Music Channel">
     <title lang="de">Videoclips</title>
@@ -41477,9 +42503,9 @@
     <title lang="de">Videoclips</title>
     <desc lang="de">Non-Stop-Musikvideostream mit Schwerpunkt auf populärer Unterhaltungsmusik</desc>
   </programme>
-  <programme start="20261217010000 +0100" stop="20261217090000 +0100" channel="Totalmusic">
+  <programme start="20261223010000 +0100" stop="20261223090000 +0100" channel="First Music Channel">
     <title lang="de">Videoclips</title>
-    <desc lang="de">24/7 Musikkanal mit Videoclips aller Genres, die klassische und aktuelle Hits kombinieren, ideal als musikalisches Hauptsignal am Raster. Höher oben, auf dieser Seite, ist die heutige Programmierung auf Ihrer lokalen Zeit und was jetzt auf Sendung ist.</desc>
+    <desc lang="de">Non-Stop-Musikvideostream mit Schwerpunkt auf populärer Unterhaltungsmusik</desc>
   </programme>
   <programme start="20261217090000 +0100" stop="20261217170000 +0100" channel="Totalmusic">
     <title lang="de">Videoclips</title>
@@ -41549,9 +42575,9 @@
     <title lang="de">Videoclips</title>
     <desc lang="de">24/7 Musikkanal mit Videoclips aller Genres, die klassische und aktuelle Hits kombinieren, ideal als musikalisches Hauptsignal am Raster. Höher oben, auf dieser Seite, ist die heutige Programmierung auf Ihrer lokalen Zeit und was jetzt auf Sendung ist.</desc>
   </programme>
-  <programme start="20261217010000 +0100" stop="20261217090000 +0100" channel="Totalmusic 2000s">
+  <programme start="20261223010000 +0100" stop="20261223090000 +0100" channel="Totalmusic">
     <title lang="de">Videoclips</title>
-    <desc lang="de">Musikalisches Signal, das den großen Hits und unterbewerteten Juwelen des neuen Jahrtausendsjahrzehnt gewidmet ist, mit kontinuierlicher Programmierung von ikonischen Videoclips des Jahrzehnts. Höher oben, auf dieser Seite, ist die heutige Programmierung auf Ihrer lokalen Zeit und was jetzt auf Sendung ist.</desc>
+    <desc lang="de">24/7 Musikkanal mit Videoclips aller Genres, die klassische und aktuelle Hits kombinieren, ideal als musikalisches Hauptsignal am Raster. Höher oben, auf dieser Seite, ist die heutige Programmierung auf Ihrer lokalen Zeit und was jetzt auf Sendung ist.</desc>
   </programme>
   <programme start="20261217090000 +0100" stop="20261217170000 +0100" channel="Totalmusic 2000s">
     <title lang="de">Videoclips</title>
@@ -41621,9 +42647,9 @@
     <title lang="de">Videoclips</title>
     <desc lang="de">Musikalisches Signal, das den großen Hits und unterbewerteten Juwelen des neuen Jahrtausendsjahrzehnt gewidmet ist, mit kontinuierlicher Programmierung von ikonischen Videoclips des Jahrzehnts. Höher oben, auf dieser Seite, ist die heutige Programmierung auf Ihrer lokalen Zeit und was jetzt auf Sendung ist.</desc>
   </programme>
-  <programme start="20261217010000 +0100" stop="20261217090000 +0100" channel="Totalmusic 80s">
+  <programme start="20261223010000 +0100" stop="20261223090000 +0100" channel="Totalmusic 2000s">
     <title lang="de">Videoclips</title>
-    <desc lang="de">Der thematische Kanal konzentrierte sich ausschließlich auf Erfolge und unterbewertete Juwelen des goldenen Jahrzehnts, die sich an nostalgischen und hohen Engagement-Zielgruppen orientieren. Höher oben, auf dieser Seite, ist die heutige Programmierung auf Ihrer lokalen Zeit und was jetzt auf Sendung ist.</desc>
+    <desc lang="de">Musikalisches Signal, das den großen Hits und unterbewerteten Juwelen des neuen Jahrtausendsjahrzehnt gewidmet ist, mit kontinuierlicher Programmierung von ikonischen Videoclips des Jahrzehnts. Höher oben, auf dieser Seite, ist die heutige Programmierung auf Ihrer lokalen Zeit und was jetzt auf Sendung ist.</desc>
   </programme>
   <programme start="20261217090000 +0100" stop="20261217170000 +0100" channel="Totalmusic 80s">
     <title lang="de">Videoclips</title>
@@ -41693,9 +42719,9 @@
     <title lang="de">Videoclips</title>
     <desc lang="de">Der thematische Kanal konzentrierte sich ausschließlich auf Erfolge und unterbewertete Juwelen des goldenen Jahrzehnts, die sich an nostalgischen und hohen Engagement-Zielgruppen orientieren. Höher oben, auf dieser Seite, ist die heutige Programmierung auf Ihrer lokalen Zeit und was jetzt auf Sendung ist.</desc>
   </programme>
-  <programme start="20261217010000 +0100" stop="20261217090000 +0100" channel="Impact TV Dance">
-    <title lang="de">Dance-, House- und elektronische Musik</title>
-    <desc lang="de">Impact Dance liefert dir die angesagtesten Beats und elektronische Musik – nonstop, rund um die Uhr, in HD-Qualität und direkt in deiner Box</desc>
+  <programme start="20261223010000 +0100" stop="20261223090000 +0100" channel="Totalmusic 80s">
+    <title lang="de">Videoclips</title>
+    <desc lang="de">Der thematische Kanal konzentrierte sich ausschließlich auf Erfolge und unterbewertete Juwelen des goldenen Jahrzehnts, die sich an nostalgischen und hohen Engagement-Zielgruppen orientieren. Höher oben, auf dieser Seite, ist die heutige Programmierung auf Ihrer lokalen Zeit und was jetzt auf Sendung ist.</desc>
   </programme>
   <programme start="20261217090000 +0100" stop="20261217170000 +0100" channel="Impact TV Dance">
     <title lang="de">Dance-, House- und elektronische Musik</title>
@@ -41762,6 +42788,10 @@
     <desc lang="de">Impact Dance liefert dir die angesagtesten Beats und elektronische Musik – nonstop, rund um die Uhr, in HD-Qualität und direkt in deiner Box</desc>
   </programme>
   <programme start="20261222170000 +0100" stop="20261223010000 +0100" channel="Impact TV Dance">
+    <title lang="de">Dance-, House- und elektronische Musik</title>
+    <desc lang="de">Impact Dance liefert dir die angesagtesten Beats und elektronische Musik – nonstop, rund um die Uhr, in HD-Qualität und direkt in deiner Box</desc>
+  </programme>
+  <programme start="20261223010000 +0100" stop="20261223090000 +0100" channel="Impact TV Dance">
     <title lang="de">Dance-, House- und elektronische Musik</title>
     <desc lang="de">Impact Dance liefert dir die angesagtesten Beats und elektronische Musik – nonstop, rund um die Uhr, in HD-Qualität und direkt in deiner Box</desc>
   </programme>
@@ -42181,10 +43211,13 @@
       <value>5</value>
     </rating>
   </programme>
-  <programme channel="Vevo Latino [ES]" start="20261217070000 +0000" stop="20261217080000 +0000">
-    <title>Pop &amp; Rock Latino</title>
-    <desc>El mejor pop y el mejor rock de Latinoamérica para que disfrutes desde tu sofá!</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2162732556_1_20260903T193608688Z_27_imageprocessorclient-tvplus-linear-b5879c6c6-mlmfp.png" />
+  <programme channel="Cool Summer Channel" start="20261217133915 +0000" stop="20261217150000 +0000">
+    <title>Hot Pop Hits Vol.3</title>
+    <desc>All of the hottest pop hits from Sabrina Carpenter, Olivia Dean, SIENNA SPIRO and more.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/DE_USQT620324A_2198127949_0_20260916T103135254Z_84_imageprocessorclient-tvplus-linear-b5879c6c6-ppwdq.jpeg" />
+    <rating>
+      <value>5</value>
+    </rating>
   </programme>
   <programme channel="Vevo Latino [ES]" start="20261217080000 +0000" stop="20261217090000 +0000">
     <title>Latino Chill</title>
@@ -42216,10 +43249,10 @@
     <desc>Vídeos de los últimos 40 años de todos tus leyendas favoritos de la música latina.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2162732621_0_20260903T193608607Z_117_imageprocessorclient-tvplus-linear-b5879c6c6-ldnh6.png" />
   </programme>
-  <programme channel="Vevo Retro [ES]" start="20261217070000 +0000" stop="20261217080000 +0000">
-    <title>Baladas de Siempre</title>
-    <desc>Las baladas clásicas más poderosas y emotivas, para relajarte, sentir y dejarte llevar.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2162733044_2_20260903T193612817Z_132_imageprocessorclient-tvplus-linear-b5879c6c6-k4qt8.png" />
+  <programme channel="Vevo Latino [ES]" start="20261217140000 +0000" stop="20261217150000 +0000">
+    <title>Buena Onda</title>
+    <desc>La música es el ingrediente secreto para una comida deliciosa. Dale play a las mejores canciones para escuchar mientras cocinas!</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2162732624_0_20260903T193608606Z_139_imageprocessorclient-tvplus-linear-b5879c6c6-ldnh6.png" />
   </programme>
   <programme channel="Vevo Retro [ES]" start="20261217080000 +0000" stop="20261217090000 +0000">
     <title>Mañana nostálgica</title>
@@ -42251,10 +43284,10 @@
     <desc>Los mejores hits del otro lado del charco.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2162733051_0_20260903T193608607Z_135_imageprocessorclient-tvplus-linear-b5879c6c6-ldnh6.png" />
   </programme>
-  <programme channel="Vevo Pop [ES]" start="20261217070000 +0000" stop="20261217080000 +0000">
-    <title>Mood de Invierno</title>
-    <desc>¡La mejor banda sonora para aguantar los meses de frío!</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2418084306_1_20261201T102721546Z_19_imageprocessorclient-tvplus-linear-8768d9877-9qq2w.png" />
+  <programme channel="Vevo Retro [ES]" start="20261217140000 +0000" stop="20261217150000 +0000">
+    <title>Leyendas Británicas</title>
+    <desc>Los iconos de la música británica de los 70 y los 80</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2162732974_1_20260903T193608688Z_98_imageprocessorclient-tvplus-linear-b5879c6c6-mlmfp.png" />
   </programme>
   <programme channel="Vevo Pop [ES]" start="20261217080000 +0000" stop="20261217090000 +0000">
     <title>Café &amp; Relax</title>
@@ -42286,10 +43319,10 @@
     <desc>La música es el ingrediente secreto para disfrutar mientras cocinas o tomas algo con la familia y amigos. Dale play y disfruta!</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2162732462_0_20260903T193612072Z_89_imageprocessorclient-tvplus-linear-b5879c6c6-ldnh6.png" />
   </programme>
-  <programme channel="Vevo Pop [FR]" start="20261217070000 +0000" stop="20261217080000 +0000">
-    <title>Hiver Cozy</title>
-    <desc>C'est l'hiver, restez cozy dans votre canapé avec la meilleure sélection hivernale.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/FR_USQT620324A_2381630046_0_20261117T122932969Z_27_imageprocessorclient-tvplus-linear-b5879c6c6-zdvq4.png" />
+  <programme channel="Vevo Pop [ES]" start="20261217140000 +0000" stop="20261217150000 +0000">
+    <title>Buenas Vibras</title>
+    <desc>¡Videoclips con buen rollo para subirte el ánimo!</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2162732466_1_20260903T193608689Z_86_imageprocessorclient-tvplus-linear-b5879c6c6-mlmfp.png" />
   </programme>
   <programme channel="Vevo Pop [FR]" start="20261217080000 +0000" stop="20261217090000 +0000">
     <title>Café &amp; Croissant</title>
@@ -42321,10 +43354,10 @@
     <desc>Toutes les plus belles performances live de vos artistes internationaux et francophones préférés.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/FR_USQT620324A_2162734081_1_20260903T193608827Z_1_imageprocessorclient-tvplus-linear-b5879c6c6-29zn8.png" />
   </programme>
-  <programme channel="Vevo Hip Hop-R-B [FR]" start="20261217070000 +0000" stop="20261217080000 +0000">
-    <title>Sons Détente</title>
-    <desc>Des clips parfaits pour bien commencer la journée.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/FR_USQT620324A_2162734242_3_20260903T193609040Z_60_imageprocessorclient-tvplus-linear-b5879c6c6-v2dgk.png" />
+  <programme channel="Vevo Pop [FR]" start="20261217140000 +0000" stop="20261217150000 +0000">
+    <title>DSCVR Artists To Watch 2027</title>
+    <desc>Découvrez notre sélection des artistes DSCVR Artists To Watch 2027 !</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/FR_USQT620324A_2350439294_1_20261105T160056104Z_56_imageprocessorclient-tvplus-linear-b5879c6c6-ntrtq.png" />
   </programme>
   <programme channel="Vevo Hip Hop-R-B [FR]" start="20261217080000 +0000" stop="20261217090000 +0000">
     <title>Hiver Chill</title>
@@ -42356,10 +43389,10 @@
     <desc>Les performances live de vos artistes préférés.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/FR_USQT620324A_2162734319_2_20260903T193611956Z_70_imageprocessorclient-tvplus-linear-b5879c6c6-9dm2m.png" />
   </programme>
-  <programme channel="Vevo Rétro [FR]" start="20261217070000 +0000" stop="20261217080000 +0000">
-    <title>Ballades Françaises</title>
-    <desc>Les plus belles ballades de la chanson française, douces et intemporelles.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/FR_USQT620324A_2162735102_1_20260903T193608837Z_55_imageprocessorclient-tvplus-linear-b5879c6c6-29zn8.png" />
+  <programme channel="Vevo Hip Hop-R-B [FR]" start="20261217140000 +0000" stop="20261217150000 +0000">
+    <title>DSCVR New Music</title>
+    <desc>Découvrez tous les nouveaux talents de la scène Hip-Hop &amp; R&amp;B francophone.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/FR_USQT620324A_2162734311_0_20260903T193612697Z_139_imageprocessorclient-tvplus-linear-b5879c6c6-tnmp9.png" />
   </programme>
   <programme channel="Vevo Rétro [FR]" start="20261217080000 +0000" stop="20261217090000 +0000">
     <title>Années 90</title>
@@ -42391,10 +43424,10 @@
     <desc>Une sélection Pop des années 2000 à ne pas rater.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/FR_USQT620324A_2162735199_3_20260903T193609045Z_115_imageprocessorclient-tvplus-linear-b5879c6c6-v2dgk.png" />
   </programme>
-  <programme channel="Vevo Pop [UK]" start="20261217070000 +0000" stop="20261217080000 +0000">
-    <title>Soft Pop</title>
-    <desc>Heartfelt pop ballads from your favourite singer-songwriters.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQT620324A_2162737040_2_20260903T193609210Z_153_imageprocessorclient-tvplus-linear-b5879c6c6-d8qch.png" />
+  <programme channel="Vevo Rétro [FR]" start="20261217140000 +0000" stop="20261217150000 +0000">
+    <title>Tubes Ensoleillés</title>
+    <desc>Des classiques plein de bonne humeur !</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/FR_USQT620324A_2162735111_0_20260903T193614514Z_140_imageprocessorclient-tvplus-linear-b5879c6c6-tnmp9.png" />
   </programme>
   <programme channel="Vevo Pop [UK]" start="20261217080000 +0000" stop="20261217090000 +0000">
     <title>Coffee &amp; Chill</title>
@@ -42426,10 +43459,10 @@
     <desc>Head down memory lane with these iconic music videos.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQT620324A_2162796271_0_20260903T193609145Z_15_imageprocessorclient-tvplus-linear-b5879c6c6-pm2wd.png" />
   </programme>
-  <programme channel="Vevo 70s-80s [UK]" start="20261217070000 +0000" stop="20261217080000 +0000">
-    <title>Classic Divas</title>
-    <desc>Channel your inner diva with those icons from the 70s &amp; 80s.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQT620324A_2162736901_0_20260903T193609299Z_59_imageprocessorclient-tvplus-linear-b5879c6c6-pm2wd.png" />
+  <programme channel="Vevo Pop [UK]" start="20261217140000 +0000" stop="20261217150000 +0000">
+    <title>Ultimate Covers</title>
+    <desc>All your favourite hits, reimagined.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQT620324A_2162737107_3_20260903T193609472Z_143_imageprocessorclient-tvplus-linear-b5879c6c6-rgz62.png" />
   </programme>
   <programme channel="Vevo 70s-80s [UK]" start="20261217080000 +0000" stop="20261217090000 +0000">
     <title>Mellow Classics</title>
@@ -42461,10 +43494,10 @@
     <desc>A mix of all your favorite artists from the decadent decade.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQT620324A_2162736907_1_20260903T193609186Z_15_imageprocessorclient-tvplus-linear-b5879c6c6-75n7d.png" />
   </programme>
-  <programme channel="Vevo 90s-00s [UK]" start="20261217070000 +0000" stop="20261217080000 +0000">
-    <title>Heartfelt Ballads</title>
-    <desc>Listen to this collection of essential ballads from the '90s and '00s.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQT620324A_2162737196_4_20260903T193609545Z_116_imageprocessorclient-tvplus-linear-b5879c6c6-sldrc.png" />
+  <programme channel="Vevo 70s-80s [UK]" start="20261217140000 +0000" stop="20261217150000 +0000">
+    <title>Rock Gods</title>
+    <desc>Punk, Power Pop, Prog and everything in between.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQT620324A_2162736908_1_20260903T193609184Z_89_imageprocessorclient-tvplus-linear-b5879c6c6-75n7d.png" />
   </programme>
   <programme channel="Vevo 90s-00s [UK]" start="20261217080000 +0000" stop="20261217090000 +0000">
     <title>Nostalgic Chill Morning</title>
@@ -42496,10 +43529,10 @@
     <desc>Performances from the biggest superstars of the decade.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQT620324A_2162737203_3_20260903T193609472Z_142_imageprocessorclient-tvplus-linear-b5879c6c6-rgz62.png" />
   </programme>
-  <programme channel="Vevo Hip Hop-R-B [UK]" start="20261217070000 +0000" stop="20261217080000 +0000">
-    <title>Focus Flow</title>
-    <desc>Grab a bite and take a break.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQT620324A_2162737056_0_20260903T193610452Z_91_imageprocessorclient-tvplus-linear-b5879c6c6-pm2wd.png" />
+  <programme channel="Vevo 90s-00s [UK]" start="20261217140000 +0000" stop="20261217150000 +0000">
+    <title>Boy vs Girl Bands</title>
+    <desc>We're going toe-to-toe with the top boy &amp; girl bands of both decades.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQT620324A_2162735967_1_20260903T193609184Z_128_imageprocessorclient-tvplus-linear-b5879c6c6-75n7d.png" />
   </programme>
   <programme channel="Vevo Hip Hop-R-B [UK]" start="20261217080000 +0000" stop="20261217090000 +0000">
     <title>Slow Jams</title>
@@ -42531,14 +43564,10 @@
     <desc>Ctrl is Vevo's performance series, that focuses on the artistry of hip-hop, R&amp;B and Caribbean acts.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQT620324A_2162737138_2_20260903T193609218Z_23_imageprocessorclient-tvplus-linear-b5879c6c6-d8qch.png" />
   </programme>
-  <programme channel="Def Jam" start="20261217062800 +0000" stop="20261217073037 +0000">
-    <title>Def Jam</title>
-    <sub-title>Vol.3</sub-title>
-    <desc>The best of Public Enemy.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQT620324A_2305173283_0_20261021T165039688Z_47_imageprocessorclient-tvplus-linear-b5879c6c6-k4qt8.jpeg" />
-    <rating>
-      <value>5</value>
-    </rating>
+  <programme channel="Vevo Hip Hop-R-B [UK]" start="20261217140000 +0000" stop="20261217150000 +0000">
+    <title>Throwback Hits</title>
+    <desc>Throwback R&amp;B and Hip-Hop videos from the 90s, 2000s &amp; 2010s.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQT620324A_2162737066_2_20260903T193609490Z_44_imageprocessorclient-tvplus-linear-b5879c6c6-d8qch.png" />
   </programme>
   <programme channel="Def Jam" start="20261217073037 +0000" stop="20261217082935 +0000">
     <title>Method Man: Wu Legacy Vol.1</title>
@@ -42592,10 +43621,14 @@
       <value>5</value>
     </rating>
   </programme>
-  <programme channel="Vevo Pop [IT]" start="20261217070000 +0000" stop="20261217080000 +0000">
-    <title>Inverno Chill</title>
-    <desc>Una selezione di video musicali che scaldano il cuore.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IT_USQT620324A_2381733736_0_20261117T122932959Z_46_imageprocessorclient-tvplus-linear-b5879c6c6-hdl8g.png" />
+  <programme channel="Def Jam" start="20261217133017 +0000" stop="20261217143208 +0000">
+    <title>Def Jam</title>
+    <sub-title>Pioneers Vol.1</sub-title>
+    <desc>Def Jam Pioneers Vol.1</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQT620324A_2079066189_0_20260805T145118456Z_103_imageprocessorclient-tvplus-linear-648598f6b5-j5xsn.jpeg" />
+    <rating>
+      <value>5</value>
+    </rating>
   </programme>
   <programme channel="Vevo Pop [IT]" start="20261217080000 +0000" stop="20261217090000 +0000">
     <title>Musica &amp; Caffè</title>
@@ -42627,10 +43660,10 @@
     <desc>I video musicali che emanano energia positiva e migliorano l'umore.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IT_USQT620324A_2162739779_0_20260903T193610317Z_63_imageprocessorclient-tvplus-linear-b5879c6c6-csll5.png" />
   </programme>
-  <programme channel="Vevo 70s-80s [IT]" start="20261217070000 +0000" stop="20261217080000 +0000">
-    <title>Top Hits</title>
-    <desc>Rivivi i video musicali delle leggende della musica anni 70 e 80.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IT_USQT620324A_2162738515_0_20260903T193614158Z_92_imageprocessorclient-tvplus-linear-b5879c6c6-csll5.png" />
+  <programme channel="Vevo Pop [IT]" start="20261217140000 +0000" stop="20261217150000 +0000">
+    <title>DSCVR Artists To Watch 2027</title>
+    <desc>La classe Vevo DSCVR Artists To Watch 2027.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IT_USQT620324A_2350491786_0_20261105T160059729Z_1_imageprocessorclient-tvplus-linear-b5879c6c6-dkdgw.png" />
   </programme>
   <programme channel="Vevo 70s-80s [IT]" start="20261217080000 +0000" stop="20261217090000 +0000">
     <title>Classici Italiani</title>
@@ -42662,10 +43695,10 @@
     <desc>Un viaggio rilassante tra i video musicali degli anni '70 e '80.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IT_USQT620324A_2162738507_2_20260903T193610367Z_48_imageprocessorclient-tvplus-linear-b5879c6c6-zkq88.png" />
   </programme>
-  <programme channel="Vevo 90s-00s [IT]" start="20261217070000 +0000" stop="20261217080000 +0000">
-    <title>Totale Relax</title>
-    <desc>Un risveglio rilassante con i migliori video musicali delle due decadi.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IT_USQT620324A_2162739986_1_20260903T193610239Z_114_imageprocessorclient-tvplus-linear-b5879c6c6-669wl.png" />
+  <programme channel="Vevo 70s-80s [IT]" start="20261217140000 +0000" stop="20261217150000 +0000">
+    <title>Pop Essentials</title>
+    <desc>I migliori video pop delle due decadi.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IT_USQT620324A_2162738602_0_20260903T193610110Z_95_imageprocessorclient-tvplus-linear-b5879c6c6-csll5.png" />
   </programme>
   <programme channel="Vevo 90s-00s [IT]" start="20261217080000 +0000" stop="20261217090000 +0000">
     <title>Note d'Inverno</title>
@@ -42696,6 +43729,11 @@
     <title>Top Hits 2000</title>
     <desc>I successi che hanno trionfato nelle classifiche degli anni 2000!</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IT_USQT620324A_2162739871_0_20260903T193614158Z_85_imageprocessorclient-tvplus-linear-b5879c6c6-csll5.png" />
+  </programme>
+  <programme channel="Vevo 90s-00s [IT]" start="20261217140000 +0000" stop="20261217150000 +0000">
+    <title>Cantautorato Collection</title>
+    <desc>I video dei giganti del cantautorato italiano e internazionale.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IT_USQT620324A_2162739988_0_20260903T193614157Z_74_imageprocessorclient-tvplus-linear-b5879c6c6-csll5.png" />
   </programme>
   <programme channel="Rock TV [IT]" start="20261217070639 +0000" stop="20261217085558 +0000">
     <title>Rock TV</title>
