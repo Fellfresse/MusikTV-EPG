@@ -508,17 +508,9 @@
     <display-name>Rock TV</display-name>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBC1100011RK_20241022T043817SQUARE.png" />
   </channel>
-  <programme start="20261222070000 +0200" stop="20261222113000 +0200" channel="mtv-spankin’new-ca">
+  <programme start="20261222090000 +0200" stop="20261222123000 +0200" channel="mtv-spankin’new-ca">
     <title lang="en">MTV Spankin’ New</title>
     <desc lang="en">no info available</desc>
-  </programme>
-  <programme start="20261222113000 +0200" stop="20261222120000 +0200" channel="mtv-spankin’new-ca">
-    <title lang="en">MTV Spankin’ New</title>
-    <desc lang="en">You hear it first! MTV SPANKIN’ NEW is the place to discover new artists before they become household names. It’s the ultimate music experience to stay ahead of the trends.</desc>
-  </programme>
-  <programme start="20261222120000 +0200" stop="20261222123000 +0200" channel="mtv-spankin’new-ca">
-    <title lang="en">MTV Spankin’ New</title>
-    <desc lang="en">You hear it first! MTV SPANKIN’ NEW is the place to discover new artists before they become household names. It’s the ultimate music experience to stay ahead of the trends.</desc>
   </programme>
   <programme start="20261222123000 +0200" stop="20261222130000 +0200" channel="mtv-spankin’new-ca">
     <title lang="en">MTV Spankin’ New</title>
@@ -720,33 +712,37 @@
     <title lang="en">MTV Spankin’ New</title>
     <desc lang="en">You hear it first! MTV SPANKIN’ NEW is the place to discover new artists before they become household names. It’s the ultimate music experience to stay ahead of the trends.</desc>
   </programme>
-  <programme start="20261223133000 +0200" stop="20261223190000 +0200" channel="mtv-spankin’new-ca">
+  <programme start="20261223133000 +0200" stop="20261223140000 +0200" channel="mtv-spankin’new-ca">
+    <title lang="en">MTV Spankin’ New</title>
+    <desc lang="en">You hear it first! MTV SPANKIN’ NEW is the place to discover new artists before they become household names. It’s the ultimate music experience to stay ahead of the trends.</desc>
+  </programme>
+  <programme start="20261223140000 +0200" stop="20261223143000 +0200" channel="mtv-spankin’new-ca">
+    <title lang="en">MTV Spankin’ New</title>
+    <desc lang="en">You hear it first! MTV SPANKIN’ NEW is the place to discover new artists before they become household names. It’s the ultimate music experience to stay ahead of the trends.</desc>
+  </programme>
+  <programme start="20261223143000 +0200" stop="20261223150000 +0200" channel="mtv-spankin’new-ca">
+    <title lang="en">MTV Spankin’ New</title>
+    <desc lang="en">You hear it first! MTV SPANKIN’ NEW is the place to discover new artists before they become household names. It’s the ultimate music experience to stay ahead of the trends.</desc>
+  </programme>
+  <programme start="20261223150000 +0200" stop="20261223153000 +0200" channel="mtv-spankin’new-ca">
+    <title lang="en">MTV Spankin’ New</title>
+    <desc lang="en">You hear it first! MTV SPANKIN’ NEW is the place to discover new artists before they become household names. It’s the ultimate music experience to stay ahead of the trends.</desc>
+  </programme>
+  <programme start="20261223153000 +0200" stop="20261223210000 +0200" channel="mtv-spankin’new-ca">
     <title lang="en">MTV Spankin’ New</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261223190000 +0200" stop="20261224070000 +0200" channel="mtv-spankin’new-ca">
+  <programme start="20261223210000 +0200" stop="20261224090000 +0200" channel="mtv-spankin’new-ca">
     <title lang="en">MTV Spankin’ New</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261224070000 +0200" stop="20261224130000 +0200" channel="mtv-spankin’new-ca">
+  <programme start="20261224090000 +0200" stop="20261224150000 +0200" channel="mtv-spankin’new-ca">
     <title lang="en">MTV Spankin’ New</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261222070000 +0200" stop="20261222114108 +0200" channel="mtv-classic-ca">
+  <programme start="20261222090000 +0200" stop="20261222125208 +0200" channel="mtv-classic-ca">
     <title lang="en">MTV Classic</title>
     <desc lang="en">no info available</desc>
-  </programme>
-  <programme start="20261222114108 +0200" stop="20261222120108 +0200" channel="mtv-classic-ca">
-    <title lang="en">10's Hits</title>
-    <desc lang="en">Gangnam Style (Psy), Humble (Kendrick Lamar), Shape of You (Ed Sheeran), Mama (Jonas Blue ft. William Singe), That's What I Like (Bruno Mars)</desc>
-  </programme>
-  <programme start="20261222120108 +0200" stop="20261222122308 +0200" channel="mtv-classic-ca">
-    <title lang="en">10's Hits</title>
-    <desc lang="en">Black Magic (Little Mix) / Prayer In C (Robin Schulz &amp; Lilly Wood) / 7 Years (Lukas Graham) / Royals (Lorde) / Scream &amp; Shout (Will.i.am Ft.Britney Spears )</desc>
-  </programme>
-  <programme start="20261222122308 +0200" stop="20261222125208 +0200" channel="mtv-classic-ca">
-    <title lang="en">10's Hits</title>
-    <desc lang="en">Mi Gente (J Balvin ft. Willy William), The Edge Of Glory (Lady Gaga), I Will Never Let You Down (Rita Ora), Can't  Hold Us (Macklemore And Ryan Lewis Ft. Ray Dalton), Somebody I Used To Know (Gotye Ft. Kimbra), We Found Love (Rihanna Ft. Calvin Harris)</desc>
   </programme>
   <programme start="20261222125208 +0200" stop="20261222131008 +0200" channel="mtv-classic-ca">
     <title lang="en">80s Hits</title>
@@ -1048,29 +1044,41 @@
     <title lang="en">10's Hits</title>
     <desc lang="en">Counting Stars (OneRepublic) / Love On Top (Beyonce) / No Promises (Cheat Codes ft. Demi Lovato) /  I Knew You Were Trouble (Taylor Swift) / Calma (Pedro Capó &amp; Farruko)</desc>
   </programme>
-  <programme start="20261223131508 +0200" stop="20261223190000 +0200" channel="mtv-classic-ca">
+  <programme start="20261223131508 +0200" stop="20261223134008 +0200" channel="mtv-classic-ca">
+    <title lang="en">10's Hits</title>
+    <desc lang="en">Thinking Out Loud (Ed Sheeran), Don't You Worry Child (Swedish House Mafia ft. John Martin), Dance Monkey (Tones And I), Hymn For The Weekend (Coldplay), Rude (Magic!)</desc>
+  </programme>
+  <programme start="20261223134008 +0200" stop="20261223140508 +0200" channel="mtv-classic-ca">
+    <title lang="en">10's Hits</title>
+    <desc lang="en">Love Me Like You Do (Ellie Goulding) /  Runaway (U&amp;I) (Galantis) / Sign Of The Times (Harry Styles) / On The Floor (Jennifer Lopez Ft. Pitbull) / Heroes (We Could Be) (Alesso Ft. Tove Lo)</desc>
+  </programme>
+  <programme start="20261223140508 +0200" stop="20261223142808 +0200" channel="mtv-classic-ca">
+    <title lang="en">10's Hits</title>
+    <desc lang="en">God's Plan (Drake), Breathin' (Ariana Grande), 24K Magic (Bruno Mars), Girls Like You (Maroon 5 ft. Cardi B), What Do You Mean (Justin Bieber)</desc>
+  </programme>
+  <programme start="20261223142808 +0200" stop="20261223144908 +0200" channel="mtv-classic-ca">
+    <title lang="en">10's Hits</title>
+    <desc lang="en">All About That Bass (Meghan Trainor) / This Is What You Came For (Calvin Harris Ft. Rihanna) / Give Me Everything (Pitbull Ft. Ne-yo, Afrojack And Nayer) / Wrecking Ball (Miley Cyrus) / In The Name Of Love (Martin Garrix Ft. Bebe Rexha)</desc>
+  </programme>
+  <programme start="20261223144908 +0200" stop="20261223151108 +0200" channel="mtv-classic-ca">
+    <title lang="en">10's Hits</title>
+    <desc lang="en">Firestone (Kygo Ft. Conrad Sewell), This is Me (The Greatest Showman), Chandelier (Sia), Cool Kids (Echosmith), Lush Life (Zara Larsson)</desc>
+  </programme>
+  <programme start="20261223151108 +0200" stop="20261223210000 +0200" channel="mtv-classic-ca">
     <title lang="en">MTV Classic</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261223190000 +0200" stop="20261224070000 +0200" channel="mtv-classic-ca">
+  <programme start="20261223210000 +0200" stop="20261224090000 +0200" channel="mtv-classic-ca">
     <title lang="en">MTV Classic</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261224070000 +0200" stop="20261224130000 +0200" channel="mtv-classic-ca">
+  <programme start="20261224090000 +0200" stop="20261224150000 +0200" channel="mtv-classic-ca">
     <title lang="en">MTV Classic</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261222070000 +0200" stop="20261222113000 +0200" channel="mtv-biggest-pop-ca">
+  <programme start="20261222090000 +0200" stop="20261222123000 +0200" channel="mtv-biggest-pop-ca">
     <title lang="en">MTV Biggest Pop</title>
     <desc lang="en">no info available</desc>
-  </programme>
-  <programme start="20261222113000 +0200" stop="20261222120000 +0200" channel="mtv-biggest-pop-ca">
-    <title lang="en">MTV Biggest Pop</title>
-    <desc lang="en">Turn up with MTV BIGGEST POP. It’s your destination for today’s best music, brightest stars and most dance-able hits.</desc>
-  </programme>
-  <programme start="20261222120000 +0200" stop="20261222123000 +0200" channel="mtv-biggest-pop-ca">
-    <title lang="en">MTV Biggest Pop</title>
-    <desc lang="en">Turn up with MTV BIGGEST POP. It’s your destination for today’s best music, brightest stars and most dance-able hits.</desc>
   </programme>
   <programme start="20261222123000 +0200" stop="20261222130000 +0200" channel="mtv-biggest-pop-ca">
     <title lang="en">MTV Biggest Pop</title>
@@ -1272,29 +1280,37 @@
     <title lang="en">MTV Biggest Pop</title>
     <desc lang="en">Turn up with MTV BIGGEST POP. It’s your destination for today’s best music, brightest stars and most dance-able hits.</desc>
   </programme>
-  <programme start="20261223133000 +0200" stop="20261223190000 +0200" channel="mtv-biggest-pop-ca">
+  <programme start="20261223133000 +0200" stop="20261223140000 +0200" channel="mtv-biggest-pop-ca">
+    <title lang="en">MTV Biggest Pop</title>
+    <desc lang="en">Turn up with MTV BIGGEST POP. It’s your destination for today’s best music, brightest stars and most dance-able hits.</desc>
+  </programme>
+  <programme start="20261223140000 +0200" stop="20261223143000 +0200" channel="mtv-biggest-pop-ca">
+    <title lang="en">MTV Biggest Pop</title>
+    <desc lang="en">Turn up with MTV BIGGEST POP. It’s your destination for today’s best music, brightest stars and most dance-able hits.</desc>
+  </programme>
+  <programme start="20261223143000 +0200" stop="20261223150000 +0200" channel="mtv-biggest-pop-ca">
+    <title lang="en">MTV Biggest Pop</title>
+    <desc lang="en">Turn up with MTV BIGGEST POP. It’s your destination for today’s best music, brightest stars and most dance-able hits.</desc>
+  </programme>
+  <programme start="20261223150000 +0200" stop="20261223153000 +0200" channel="mtv-biggest-pop-ca">
+    <title lang="en">MTV Biggest Pop</title>
+    <desc lang="en">Turn up with MTV BIGGEST POP. It’s your destination for today’s best music, brightest stars and most dance-able hits.</desc>
+  </programme>
+  <programme start="20261223153000 +0200" stop="20261223210000 +0200" channel="mtv-biggest-pop-ca">
     <title lang="en">MTV Biggest Pop</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261223190000 +0200" stop="20261224070000 +0200" channel="mtv-biggest-pop-ca">
+  <programme start="20261223210000 +0200" stop="20261224090000 +0200" channel="mtv-biggest-pop-ca">
     <title lang="en">MTV Biggest Pop</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261224070000 +0200" stop="20261224130000 +0200" channel="mtv-biggest-pop-ca">
+  <programme start="20261224090000 +0200" stop="20261224150000 +0200" channel="mtv-biggest-pop-ca">
     <title lang="en">MTV Biggest Pop</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261222070000 +0200" stop="20261222114100 +0200" channel="mtv-rocks-br">
+  <programme start="20261222090000 +0200" stop="20261222123700 +0200" channel="mtv-rocks-br">
     <title lang="en">MTV Rocks</title>
     <desc lang="en">no info available</desc>
-  </programme>
-  <programme start="20261222114100 +0200" stop="20261222120600 +0200" channel="mtv-rocks-br">
-    <title lang="en">80s Rock Anthems</title>
-    <desc lang="en">Jump (Van Halen) / Master Of Puppets (Metallica) / Welcome To The Jungle (Guns N' Roses) / Bad Medicine (Bon Jovi)</desc>
-  </programme>
-  <programme start="20261222120600 +0200" stop="20261222123700 +0200" channel="mtv-rocks-br">
-    <title lang="en">80s Rock Anthems</title>
-    <desc lang="en">Mony Mony (Billy Idol) / Another One Bites The Dust (Queen) / Call Me (Blondie) / I Fought The Law (The Clash) / Burning Heart (Survivor) / With Or Without You (U2) / Carrie (Europe)</desc>
   </programme>
   <programme start="20261222123700 +0200" stop="20261222130300 +0200" channel="mtv-rocks-br">
     <title lang="en">80s Rock Anthems</title>
@@ -1524,33 +1540,33 @@
     <title lang="en">Rock Anthems of the Century</title>
     <desc lang="en">Beverley Hills (Weezer) / Way Down We Go (Kaleo) / My Immortal (Evanescence) / Thunder (Imagine Dragons) / Kings And Queens (30 Seconds To Mars)</desc>
   </programme>
-  <programme start="20261223130200 +0200" stop="20261223190000 +0200" channel="mtv-rocks-br">
+  <programme start="20261223130200 +0200" stop="20261223132500 +0200" channel="mtv-rocks-br">
+    <title lang="en">Rock Anthems of the Century</title>
+    <desc lang="en">Figure It Out (Royal Blood) / All The Small Things (Blink 182) / I Want You So Hard (Bad Boy's News) (Eagles Of Death Metal) / Tribute (Tenacious D) / Stressed Out (Twenty One Pilots) / The Middle (Jimmy Eat World)</desc>
+  </programme>
+  <programme start="20261223132500 +0200" stop="20261223135000 +0200" channel="mtv-rocks-br">
+    <title lang="en">Rock Anthems of the Century</title>
+    <desc lang="en">Waste A Moment (Kings Of Leon) / Yellow (Coldplay) / Cochise (Audioslave) / Drown (Bring Me The Horizon) / I'm Not Ok (I Promise) (My Chemical Romance) / Misery Business (Paramore)</desc>
+  </programme>
+  <programme start="20261223135000 +0200" stop="20261223141700 +0200" channel="mtv-rocks-br">
+    <title lang="en">Rock Anthems of the Century</title>
+    <desc lang="en">When You Were Young (The Killers) / Living Is A Problem Because Everything Dies (Biffy Clyro) / Fat Lip (Sum 41) / Centuries (Fall Out Boy) / Buck Rogers (Feeder) / Wish you were here (Incubus)</desc>
+  </programme>
+  <programme start="20261223141700 +0200" stop="20261223210000 +0200" channel="mtv-rocks-br">
     <title lang="en">MTV Rocks</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261223190000 +0200" stop="20261224070000 +0200" channel="mtv-rocks-br">
+  <programme start="20261223210000 +0200" stop="20261224090000 +0200" channel="mtv-rocks-br">
     <title lang="en">MTV Rocks</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261224070000 +0200" stop="20261224130000 +0200" channel="mtv-rocks-br">
+  <programme start="20261224090000 +0200" stop="20261224150000 +0200" channel="mtv-rocks-br">
     <title lang="en">MTV Rocks</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261222070000 +0200" stop="20261222114900 +0200" channel="mtv-classic-br">
+  <programme start="20261222090000 +0200" stop="20261222125900 +0200" channel="mtv-classic-br">
     <title lang="en">MTV Classic</title>
     <desc lang="en">no info available</desc>
-  </programme>
-  <programme start="20261222114900 +0200" stop="20261222121400 +0200" channel="mtv-classic-br">
-    <title lang="en">MTV's Summer Hits</title>
-    <desc lang="en">No Letting Go (Wayne Wonder) / All Summer Long (Kid Rock) / Livin' La Vida Loca (Ricky Martin) / Rio (Duran Duran) / Sweat (A La La La La Long) (Inner Circle)</desc>
-  </programme>
-  <programme start="20261222121400 +0200" stop="20261222123800 +0200" channel="mtv-classic-br">
-    <title lang="en">MTV's Summer Hits: Omi / Girls Aloud / Elton John / Los Del Rio / Modjo / Kungs Vs Cookin On 3 Burners</title>
-    <desc lang="en">Cheerleader (Felix Jaehn Mix) (Omi) / Long Hot Summer (Girls Aloud) / I'm Still Standing (Elton John) / Macarena (Los Del Rio) / Lady (Hear Me Tonight) (Modjo) / This Girl (Kungs Vs Cookin On 3 Burners)</desc>
-  </programme>
-  <programme start="20261222123800 +0200" stop="20261222125900 +0200" channel="mtv-classic-br">
-    <title lang="en">MTV's Summer Hits</title>
-    <desc lang="en">Cool For The Summer (Demi Lovato) / Sexy Chick (David Guetta Ft. Akon) / Sunroof (Nicky Youre) / Summer Girls (LFO) / Savage Love (Jawsh 685 x Jason Derulo)</desc>
   </programme>
   <programme start="20261222125900 +0200" stop="20261222132600 +0200" channel="mtv-classic-br">
     <title lang="en">MTV's Summer Hits: Katrina &amp; The Waves/ Bob Marley Vs Funkstar De Luxe/ Nelly/ Harry Styles/ Calvin Harris</title>
@@ -1789,29 +1805,38 @@ Shakira - Empire</desc>
     <title lang="en">O Melhor de Madonna</title>
     <desc lang="en">American Life | Don't Tell Me | Popular | Live To Tell | American Pie</desc>
   </programme>
-  <programme start="20261223131100 +0200" stop="20261223190000 +0200" channel="mtv-classic-br">
+  <programme start="20261223131100 +0200" stop="20261223133800 +0200" channel="mtv-classic-br">
+    <title lang="en">Shakira EP 4</title>
+    <desc lang="en">Shakira Ft. Pitbull - Get It Started 
+Shakira - Don't Wait Up 
+Black Eyed Peas, Shakira &amp; David Guetta - DON'T YOU WORRY 
+Shakira, Manuel Turizo - Copa Vacía 
+Karol G Ft. Shakira - TQG 
+Black Eyed Peas X Shakira - GIRL LIKE ME</desc>
+  </programme>
+  <programme start="20261223133800 +0200" stop="20261223135500 +0200" channel="mtv-classic-br">
+    <title lang="en">Taylor Swift (1989 Era - Parte 2)</title>
+    <desc lang="en">1989 Era: Bad Blood (Taylor Swift Ft. Kendrick Lamar) / Wildest Dreams / This Love / Out Of The Woods</desc>
+  </programme>
+  <programme start="20261223135500 +0200" stop="20261223142700 +0200" channel="mtv-classic-br">
+    <title lang="en">O Melhor de Michael Jackson</title>
+    <desc lang="en">Hold My Hand | Wanna Be Startin' Somethin' 2008 | REMEMBER THE TIME | BAD | Smooth Criminal | Say Say Say</desc>
+  </programme>
+  <programme start="20261223142700 +0200" stop="20261223210000 +0200" channel="mtv-classic-br">
     <title lang="en">MTV Classic</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261223190000 +0200" stop="20261224070000 +0200" channel="mtv-classic-br">
+  <programme start="20261223210000 +0200" stop="20261224090000 +0200" channel="mtv-classic-br">
     <title lang="en">MTV Classic</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261224070000 +0200" stop="20261224130000 +0200" channel="mtv-classic-br">
+  <programme start="20261224090000 +0200" stop="20261224150000 +0200" channel="mtv-classic-br">
     <title lang="en">MTV Classic</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261222070000 +0200" stop="20261222113000 +0200" channel="that-s-60s">
+  <programme start="20261222090000 +0200" stop="20261222123000 +0200" channel="that-s-60s">
     <title lang="en">That's 60s</title>
     <desc lang="en">no info available</desc>
-  </programme>
-  <programme start="20261222113000 +0200" stop="20261222120000 +0200" channel="that-s-60s">
-    <title lang="en">That's 60s</title>
-    <desc lang="en">Your premier hub for the timeless legends of the swinging sixties. Includes classics from The Beatles, Elvis Presley, Aretha Franklin, The Rolling Stones, Bob Dylan, James Brown, and many more.</desc>
-  </programme>
-  <programme start="20261222120000 +0200" stop="20261222123000 +0200" channel="that-s-60s">
-    <title lang="en">That's 60s</title>
-    <desc lang="en">Your premier hub for the timeless legends of the swinging sixties. Includes classics from The Beatles, Elvis Presley, Aretha Franklin, The Rolling Stones, Bob Dylan, James Brown, and many more.</desc>
   </programme>
   <programme start="20261222123000 +0200" stop="20261222130000 +0200" channel="that-s-60s">
     <title lang="en">That's 60s</title>
@@ -2013,25 +2038,37 @@ Shakira - Empire</desc>
     <title lang="en">That's 60s</title>
     <desc lang="en">Your premier hub for the timeless legends of the swinging sixties. Includes classics from The Beatles, Elvis Presley, Aretha Franklin, The Rolling Stones, Bob Dylan, James Brown, and many more.</desc>
   </programme>
-  <programme start="20261223133000 +0200" stop="20261223190000 +0200" channel="that-s-60s">
+  <programme start="20261223133000 +0200" stop="20261223140000 +0200" channel="that-s-60s">
+    <title lang="en">That's 60s</title>
+    <desc lang="en">Your premier hub for the timeless legends of the swinging sixties. Includes classics from The Beatles, Elvis Presley, Aretha Franklin, The Rolling Stones, Bob Dylan, James Brown, and many more.</desc>
+  </programme>
+  <programme start="20261223140000 +0200" stop="20261223143000 +0200" channel="that-s-60s">
+    <title lang="en">That's 60s</title>
+    <desc lang="en">Your premier hub for the timeless legends of the swinging sixties. Includes classics from The Beatles, Elvis Presley, Aretha Franklin, The Rolling Stones, Bob Dylan, James Brown, and many more.</desc>
+  </programme>
+  <programme start="20261223143000 +0200" stop="20261223150000 +0200" channel="that-s-60s">
+    <title lang="en">That's 60s</title>
+    <desc lang="en">Your premier hub for the timeless legends of the swinging sixties. Includes classics from The Beatles, Elvis Presley, Aretha Franklin, The Rolling Stones, Bob Dylan, James Brown, and many more.</desc>
+  </programme>
+  <programme start="20261223150000 +0200" stop="20261223153000 +0200" channel="that-s-60s">
+    <title lang="en">That's 60s</title>
+    <desc lang="en">Your premier hub for the timeless legends of the swinging sixties. Includes classics from The Beatles, Elvis Presley, Aretha Franklin, The Rolling Stones, Bob Dylan, James Brown, and many more.</desc>
+  </programme>
+  <programme start="20261223153000 +0200" stop="20261223210000 +0200" channel="that-s-60s">
     <title lang="en">That's 60s</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261223190000 +0200" stop="20261224070000 +0200" channel="that-s-60s">
+  <programme start="20261223210000 +0200" stop="20261224090000 +0200" channel="that-s-60s">
     <title lang="en">That's 60s</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261224070000 +0200" stop="20261224130000 +0200" channel="that-s-60s">
+  <programme start="20261224090000 +0200" stop="20261224150000 +0200" channel="that-s-60s">
     <title lang="en">That's 60s</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261222070000 +0200" stop="20261222110000 +0200" channel="mtv-flow-latino-us">
+  <programme start="20261222090000 +0200" stop="20261222120000 +0200" channel="mtv-flow-latino-us">
     <title lang="en">MTV Flow Latino</title>
     <desc lang="en">no info available</desc>
-  </programme>
-  <programme start="20261222110000 +0200" stop="20261222120000 +0200" channel="mtv-flow-latino-us">
-    <title lang="en">MTV Flow Latino</title>
-    <desc lang="en">Your stop for all the latin pop hits, reggaeton and more!</desc>
   </programme>
   <programme start="20261222120000 +0200" stop="20261222130000 +0200" channel="mtv-flow-latino-us">
     <title lang="en">MTV Flow Latino</title>
@@ -2137,25 +2174,25 @@ Shakira - Empire</desc>
     <title lang="en">MTV Flow Latino</title>
     <desc lang="en">Your stop for all the latin pop hits, reggaeton and more!</desc>
   </programme>
-  <programme start="20261223140000 +0200" stop="20261223190000 +0200" channel="mtv-flow-latino-us">
+  <programme start="20261223140000 +0200" stop="20261223150000 +0200" channel="mtv-flow-latino-us">
+    <title lang="en">MTV Flow Latino</title>
+    <desc lang="en">Your stop for all the latin pop hits, reggaeton and more!</desc>
+  </programme>
+  <programme start="20261223150000 +0200" stop="20261223210000 +0200" channel="mtv-flow-latino-us">
     <title lang="en">MTV Flow Latino</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261223190000 +0200" stop="20261224070000 +0200" channel="mtv-flow-latino-us">
+  <programme start="20261223210000 +0200" stop="20261224090000 +0200" channel="mtv-flow-latino-us">
     <title lang="en">MTV Flow Latino</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261224070000 +0200" stop="20261224130000 +0200" channel="mtv-flow-latino-us">
+  <programme start="20261224090000 +0200" stop="20261224150000 +0200" channel="mtv-flow-latino-us">
     <title lang="en">MTV Flow Latino</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261222070000 +0200" stop="20261222110000 +0200" channel="mtv-yo!-us">
+  <programme start="20261222090000 +0200" stop="20261222120000 +0200" channel="mtv-yo!-us">
     <title lang="en">Yo! MTV</title>
     <desc lang="en">no info available</desc>
-  </programme>
-  <programme start="20261222110000 +0200" stop="20261222120000 +0200" channel="mtv-yo!-us">
-    <title lang="en">Yo! MTV</title>
-    <desc lang="en">The biggest jams from your favorite hip-hop heads.</desc>
   </programme>
   <programme start="20261222120000 +0200" stop="20261222130000 +0200" channel="mtv-yo!-us">
     <title lang="en">Yo! MTV</title>
@@ -2261,15 +2298,19 @@ Shakira - Empire</desc>
     <title lang="en">Yo! MTV</title>
     <desc lang="en">The biggest jams from your favorite hip-hop heads.</desc>
   </programme>
-  <programme start="20261223140000 +0200" stop="20261223190000 +0200" channel="mtv-yo!-us">
+  <programme start="20261223140000 +0200" stop="20261223150000 +0200" channel="mtv-yo!-us">
+    <title lang="en">Yo! MTV</title>
+    <desc lang="en">The biggest jams from your favorite hip-hop heads.</desc>
+  </programme>
+  <programme start="20261223150000 +0200" stop="20261223210000 +0200" channel="mtv-yo!-us">
     <title lang="en">Yo! MTV</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261223190000 +0200" stop="20261224070000 +0200" channel="mtv-yo!-us">
+  <programme start="20261223210000 +0200" stop="20261224090000 +0200" channel="mtv-yo!-us">
     <title lang="en">Yo! MTV</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261224070000 +0200" stop="20261224130000 +0200" channel="mtv-yo!-us">
+  <programme start="20261224090000 +0200" stop="20261224150000 +0200" channel="mtv-yo!-us">
     <title lang="en">Yo! MTV</title>
     <desc lang="en">no info available</desc>
   </programme>
@@ -43681,14 +43722,6 @@ Shakira - Empire</desc>
     <desc lang="de">Lollapalooza Berlin hat sich seit seiner Premiere 2015 als eines der aufregendsten Festivals in Deutschland etabliert. Im Jahr 2026 verwandelte es die Hauptstadt erneut in einen Hotspot für Musik und Kultur. Das Festival präsentierte ein breites Spektrum an internationalen Künstlern und bot den Besuchern ein einzigartiges Erlebnis mit Kunstinstallationen und nachhaltigen Initiativen. Lollapalooza Berlin bleibt ein Highlight im Veranstaltungskalender und zieht weiterhin ein internationales Publikum an.</desc>
     <category lang="de">Musik / Festival</category>
   </programme>
-  <programme channel="Cool Summer Channel" start="20261222102616 +0000" stop="20261222113922 +0000">
-    <title>Gracie Abrams Radio Vol.1</title>
-    <desc>The best of Gracie Abrams plus similar artists.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/DE_USQT620324A_2124938263_6_20260821T171331933Z_83_imageprocessorclient-tvplus-linear-b5879c6c6-zphrx.jpeg" />
-    <rating>
-      <value>5</value>
-    </rating>
-  </programme>
   <programme channel="Cool Summer Channel" start="20261222113922 +0000" stop="20261222125907 +0000">
     <title>Hot Pop Hits Vol.2</title>
     <desc>All of the hottest pop hits from Sabrina Carpenter, Olivia Dean, Gracie Abrams and more.</desc>
@@ -43729,10 +43762,13 @@ Shakira - Empire</desc>
       <value>5</value>
     </rating>
   </programme>
-  <programme channel="Vevo Latino [ES]" start="20261222110000 +0000" stop="20261222120000 +0000">
-    <title>Latino Esencial</title>
-    <desc>Las canciones latinas que han marcado a una generación y que seguro no podrás dejar de cantar.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2162732628_1_20260903T193608688Z_59_imageprocessorclient-tvplus-linear-b5879c6c6-mlmfp.png" />
+  <programme channel="Cool Summer Channel" start="20261222173037 +0000" stop="20261222183735 +0000">
+    <title>Lady Gaga: Greatest Hits Vol.1</title>
+    <desc>Lady Gaga's defining tracks, from iconic hits to new-era anthems.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/DE_USQT620324A_2326577502_0_20261028T200525052Z_143_imageprocessorclient-tvplus-linear-b5879c6c6-d8qch.jpeg" />
+    <rating>
+      <value>5</value>
+    </rating>
   </programme>
   <programme channel="Vevo Latino [ES]" start="20261222120000 +0000" stop="20261222130000 +0000">
     <title>Lo Más Pegao</title>
@@ -43764,10 +43800,10 @@ Shakira - Empire</desc>
     <desc>Las canciones latinas que han marcado a una generación y que seguro no podrás dejar de cantar.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2162732628_1_20260903T193608688Z_59_imageprocessorclient-tvplus-linear-b5879c6c6-mlmfp.png" />
   </programme>
-  <programme channel="Vevo Retro [ES]" start="20261222110000 +0000" stop="20261222120000 +0000">
-    <title>Clasicos Navideños</title>
-    <desc>Vive la magia de la Navidad con los clásicos de siempre.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2436963669_0_20261208T132110743Z_36_imageprocessorclient-tvplus-linear-8768d9877-fp9kr.png" />
+  <programme channel="Vevo Latino [ES]" start="20261222180000 +0000" stop="20261222190000 +0000">
+    <title>Lo Más Pegao</title>
+    <desc>Los mayores éxitos de la música latina. Todo lo que suena en la radio, en las discotecas y ahora también en el salón de tu casa!</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2162732558_0_20260903T193609154Z_34_imageprocessorclient-tvplus-linear-b5879c6c6-ldnh6.png" />
   </programme>
   <programme channel="Vevo Retro [ES]" start="20261222120000 +0000" stop="20261222130000 +0000">
     <title>Todo Éxitos</title>
@@ -43799,10 +43835,10 @@ Shakira - Empire</desc>
     <desc>Disfruta con los artistas legendarios dándolo todo en el escenario en su momento más hot.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2162732975_1_20260903T193608687Z_1_imageprocessorclient-tvplus-linear-b5879c6c6-mlmfp.png" />
   </programme>
-  <programme channel="Vevo Pop [ES]" start="20261222110000 +0000" stop="20261222120000 +0000">
-    <title>DSCVR Artists To Watch 2027</title>
-    <desc>Te presentamos la selección DSCVR Artists To Watch 2027 de Vevo.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2350431760_0_20261105T160054431Z_1_imageprocessorclient-tvplus-linear-b5879c6c6-zkq88.png" />
+  <programme channel="Vevo Retro [ES]" start="20261222180000 +0000" stop="20261222190000 +0000">
+    <title>Generación Pop</title>
+    <desc>Los videoclips de artistas pop que marcaron a toda una generación.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2162733041_0_20260903T193608708Z_136_imageprocessorclient-tvplus-linear-b5879c6c6-ldnh6.png" />
   </programme>
   <programme channel="Vevo Pop [ES]" start="20261222120000 +0000" stop="20261222130000 +0000">
     <title>Top Éxitos España</title>
@@ -43834,10 +43870,10 @@ Shakira - Empire</desc>
     <desc>Actuaciones en directo desde los Vevo Studios.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2162732460_2_20260903T193612817Z_19_imageprocessorclient-tvplus-linear-b5879c6c6-k4qt8.png" />
   </programme>
-  <programme channel="Vevo Pop [FR]" start="20261222110000 +0000" stop="20261222120000 +0000">
-    <title>Top Hits France</title>
-    <desc>Les hits du moment !</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/FR_USQT620324A_2162734151_0_20260903T193613516Z_67_imageprocessorclient-tvplus-linear-b5879c6c6-tnmp9.png" />
+  <programme channel="Vevo Pop [ES]" start="20261222180000 +0000" stop="20261222190000 +0000">
+    <title>Top Éxitos España</title>
+    <desc>¡Los mayores éxitos del momento! Canciones que lo rompen en la radio, en las discotecas y ahora, también, en el salón de tu casa.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2162732377_2_20260903T193610813Z_102_imageprocessorclient-tvplus-linear-b5879c6c6-k4qt8.png" />
   </programme>
   <programme channel="Vevo Pop [FR]" start="20261222120000 +0000" stop="20261222130000 +0000">
     <title>Tubes Incontournables</title>
@@ -43869,10 +43905,10 @@ Shakira - Empire</desc>
     <desc>Les hits du moment !</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/FR_USQT620324A_2162734151_0_20260903T193613516Z_67_imageprocessorclient-tvplus-linear-b5879c6c6-tnmp9.png" />
   </programme>
-  <programme channel="Vevo Hip Hop-R-B [FR]" start="20261222110000 +0000" stop="20261222120000 +0000">
-    <title>Fresh Hits</title>
-    <desc>Les sons les plus chauds du moment.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/FR_USQT620324A_2162734250_1_20260903T193608827Z_91_imageprocessorclient-tvplus-linear-b5879c6c6-29zn8.png" />
+  <programme channel="Vevo Pop [FR]" start="20261222180000 +0000" stop="20261222190000 +0000">
+    <title>100% Pop Française</title>
+    <desc>La crème de la pop made in France.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/FR_USQT620324A_2162734160_3_20260903T193609045Z_96_imageprocessorclient-tvplus-linear-b5879c6c6-v2dgk.png" />
   </programme>
   <programme channel="Vevo Hip Hop-R-B [FR]" start="20261222120000 +0000" stop="20261222130000 +0000">
     <title>100% Rap Français</title>
@@ -43904,10 +43940,10 @@ Shakira - Empire</desc>
     <desc>Les sons les plus chauds du moment.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/FR_USQT620324A_2162734250_1_20260903T193608827Z_91_imageprocessorclient-tvplus-linear-b5879c6c6-29zn8.png" />
   </programme>
-  <programme channel="Vevo Rétro [FR]" start="20261222110000 +0000" stop="20261222120000 +0000">
-    <title>Hits Français</title>
-    <desc>Les meilleurs hits francophones des années 70 aux années 2000.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/FR_USQT620324A_2162735100_1_20260903T193608828Z_31_imageprocessorclient-tvplus-linear-b5879c6c6-29zn8.png" />
+  <programme channel="Vevo Hip Hop-R-B [FR]" start="20261222180000 +0000" stop="20261222190000 +0000">
+    <title>Essentiels Rap Français</title>
+    <desc>Tous les essentiels du rap français.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/FR_USQT620324A_2162734324_0_20260903T193608857Z_139_imageprocessorclient-tvplus-linear-b5879c6c6-tnmp9.png" />
   </programme>
   <programme channel="Vevo Rétro [FR]" start="20261222120000 +0000" stop="20261222130000 +0000">
     <title>Concerts Live</title>
@@ -43939,10 +43975,10 @@ Shakira - Empire</desc>
     <desc>Une sélection des titres emblématiques qui ont fait vibrer l'Hexagone.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/FR_USQT620324A_2162735008_1_20260903T193608837Z_45_imageprocessorclient-tvplus-linear-b5879c6c6-29zn8.png" />
   </programme>
-  <programme channel="Vevo Pop [UK]" start="20261222110000 +0000" stop="20261222120000 +0000">
-    <title>Good Vibes</title>
-    <desc>Feel-good music videos to boost your serotonin levels!</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQT620324A_2162737036_2_20260903T193613641Z_100_imageprocessorclient-tvplus-linear-b5879c6c6-d8qch.png" />
+  <programme channel="Vevo Rétro [FR]" start="20261222180000 +0000" stop="20261222190000 +0000">
+    <title>Hits Français</title>
+    <desc>Les meilleurs hits francophones des années 70 aux années 2000.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/FR_USQT620324A_2162735100_1_20260903T193608828Z_31_imageprocessorclient-tvplus-linear-b5879c6c6-29zn8.png" />
   </programme>
   <programme channel="Vevo Pop [UK]" start="20261222120000 +0000" stop="20261222130000 +0000">
     <title>Top Hits UK</title>
@@ -43974,10 +44010,10 @@ Shakira - Empire</desc>
     <desc>The best videos in pop music.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQT620324A_2162737025_4_20260903T193614918Z_74_imageprocessorclient-tvplus-linear-b5879c6c6-sldrc.png" />
   </programme>
-  <programme channel="Vevo 70s-80s [UK]" start="20261222110000 +0000" stop="20261222120000 +0000">
-    <title>Ultimate Hits</title>
-    <desc>Unforgettable hits from the '70s &amp; '80s.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQT620324A_2162736983_3_20260903T193609471Z_27_imageprocessorclient-tvplus-linear-b5879c6c6-rgz62.png" />
+  <programme channel="Vevo Pop [UK]" start="20261222180000 +0000" stop="20261222190000 +0000">
+    <title>DSCVR Artists To Watch 2027</title>
+    <desc>Presenting Vevo's DSCVR Artists To Watch for 2027.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQT620324A_2351019991_0_20261105T203748099Z_15_imageprocessorclient-tvplus-linear-b5879c6c6-pcrmw.png" />
   </programme>
   <programme channel="Vevo 70s-80s [UK]" start="20261222120000 +0000" stop="20261222130000 +0000">
     <title>Feel-Good Classics</title>
@@ -44009,10 +44045,10 @@ Shakira - Empire</desc>
     <desc>Channel your inner diva with those icons from the 70s &amp; 80s.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQT620324A_2162736901_0_20260903T193609299Z_59_imageprocessorclient-tvplus-linear-b5879c6c6-pm2wd.png" />
   </programme>
-  <programme channel="Vevo 90s-00s [UK]" start="20261222110000 +0000" stop="20261222120000 +0000">
-    <title>Non-Stop Hits</title>
-    <desc>Biggest hits from both decades.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQT620324A_2162737207_5_20260903T193609568Z_40_imageprocessorclient-tvplus-linear-b5879c6c6-ln68x.png" />
+  <programme channel="Vevo 70s-80s [UK]" start="20261222180000 +0000" stop="20261222190000 +0000">
+    <title>'80s Black Icons</title>
+    <desc>Celebrate Black History Month with videos from Black artists whose music helped shape an entire generation.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQT620324A_2235955809_0_20260928T124412776Z_97_imageprocessorclient-tvplus-linear-b5879c6c6-626r6.png" />
   </programme>
   <programme channel="Vevo 90s-00s [UK]" start="20261222120000 +0000" stop="20261222130000 +0000">
     <title>Live from the '90s</title>
@@ -44044,10 +44080,10 @@ Shakira - Empire</desc>
     <desc>Every UK Number 1 from the '90s.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQT620324A_2162735984_4_20260903T193609544Z_96_imageprocessorclient-tvplus-linear-b5879c6c6-sldrc.png" />
   </programme>
-  <programme channel="Vevo Hip Hop-R-B [UK]" start="20261222110000 +0000" stop="20261222120000 +0000">
-    <title>DSCVR New Music</title>
-    <desc>Emerging artists that you need to know about.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQT620324A_2162737054_3_20260903T193614470Z_63_imageprocessorclient-tvplus-linear-b5879c6c6-rgz62.png" />
+  <programme channel="Vevo 90s-00s [UK]" start="20261222180000 +0000" stop="20261222190000 +0000">
+    <title>'00s UK Number Ones</title>
+    <desc>Every UK Number 1 from the '00s.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQT620324A_2162737204_3_20260903T193609472Z_92_imageprocessorclient-tvplus-linear-b5879c6c6-rgz62.png" />
   </programme>
   <programme channel="Vevo Hip Hop-R-B [UK]" start="20261222120000 +0000" stop="20261222130000 +0000">
     <title>R&amp;B Christmas</title>
@@ -44079,14 +44115,10 @@ Shakira - Empire</desc>
     <desc>All your favourite R&amp;B Christmas Hits!</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQT620324A_2434422683_0_20261207T134504481Z_141_imageprocessorclient-tvplus-linear-8768d9877-mwpx5.png" />
   </programme>
-  <programme channel="Def Jam" start="20261222103057 +0000" stop="20261222113258 +0000">
-    <title>Def Jam</title>
-    <sub-title>Vol.2</sub-title>
-    <desc>The definitive collection of 2 Chainz's biggest hits, standout collaborations and career-defining anthems.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQT620324A_2122963976_1_20260821T024751469Z_1_imageprocessorclient-tvplus-linear-b5879c6c6-lhwgt.jpeg" />
-    <rating>
-      <value>5</value>
-    </rating>
+  <programme channel="Vevo Hip Hop-R-B [UK]" start="20261222180000 +0000" stop="20261222190000 +0000">
+    <title>UK Represent</title>
+    <desc>Check out this selection of the hottest MCs from the UK.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQT620324A_2162737135_4_20260903T193609648Z_93_imageprocessorclient-tvplus-linear-b5879c6c6-sldrc.png" />
   </programme>
   <programme channel="Def Jam" start="20261222113258 +0000" stop="20261222123446 +0000">
     <title>Def Jam</title>
@@ -44140,10 +44172,14 @@ Shakira - Empire</desc>
       <value>5</value>
     </rating>
   </programme>
-  <programme channel="Vevo Pop [IT]" start="20261222110000 +0000" stop="20261222120000 +0000">
-    <title>Pop Essentials</title>
-    <desc>Un tuffo nel passato con i video musicali più iconici della scorsa decade.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IT_USQT620324A_2162739691_0_20260903T193610106Z_1_imageprocessorclient-tvplus-linear-b5879c6c6-csll5.png" />
+  <programme channel="Def Jam" start="20261222174037 +0000" stop="20261222184136 +0000">
+    <title>Def Jam</title>
+    <sub-title>Vol.3</sub-title>
+    <desc>The Women of Def Jam</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQT620324A_2121197878_2_20260820T115408107Z_110_imageprocessorclient-tvplus-linear-b5879c6c6-pjh7n.jpeg" />
+    <rating>
+      <value>5</value>
+    </rating>
   </programme>
   <programme channel="Vevo Pop [IT]" start="20261222120000 +0000" stop="20261222130000 +0000">
     <title>Live From Vevo Studios</title>
@@ -44175,10 +44211,10 @@ Shakira - Empire</desc>
     <desc>Un tuffo nel passato con i video musicali più iconici della scorsa decade.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IT_USQT620324A_2162739691_0_20260903T193610106Z_1_imageprocessorclient-tvplus-linear-b5879c6c6-csll5.png" />
   </programme>
-  <programme channel="Vevo 70s-80s [IT]" start="20261222110000 +0000" stop="20261222120000 +0000">
-    <title>Anni 70 Hit Parade</title>
-    <desc>I migliori video musicali degli anni Settanta.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IT_USQT620324A_2162738525_2_20260903T193615504Z_66_imageprocessorclient-tvplus-linear-b5879c6c6-zkq88.png" />
+  <programme channel="Vevo Pop [IT]" start="20261222180000 +0000" stop="20261222190000 +0000">
+    <title>Aperitivo Pop</title>
+    <desc>La colonna sonora del tuo aperitivo.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IT_USQT620324A_2162739781_2_20260903T193615506Z_33_imageprocessorclient-tvplus-linear-b5879c6c6-zkq88.png" />
   </programme>
   <programme channel="Vevo 70s-80s [IT]" start="20261222120000 +0000" stop="20261222130000 +0000">
     <title>Vevo dal Vivo: 70s &amp; 80s</title>
@@ -44210,10 +44246,10 @@ Shakira - Empire</desc>
     <desc>Rivivi i video musicali delle leggende della musica anni 70 e 80.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IT_USQT620324A_2162738515_0_20260903T193614158Z_92_imageprocessorclient-tvplus-linear-b5879c6c6-csll5.png" />
   </programme>
-  <programme channel="Vevo 90s-00s [IT]" start="20261222110000 +0000" stop="20261222120000 +0000">
-    <title>Vevo dal Vivo</title>
-    <desc>Le leggende delle due decadi dal vivo direttamente a casa tua!</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IT_USQT620324A_2162739873_0_20260903T193610423Z_19_imageprocessorclient-tvplus-linear-b5879c6c6-csll5.png" />
+  <programme channel="Vevo 70s-80s [IT]" start="20261222180000 +0000" stop="20261222190000 +0000">
+    <title>Dive Anni 70 &amp; 80</title>
+    <desc>I video musicali delle dive che hanno riempito le due decadi di magia.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IT_USQT620324A_2162738510_1_20260903T193610238Z_74_imageprocessorclient-tvplus-linear-b5879c6c6-669wl.png" />
   </programme>
   <programme channel="Vevo 90s-00s [IT]" start="20261222120000 +0000" stop="20261222130000 +0000">
     <title>Pop Hits</title>
@@ -44244,6 +44280,11 @@ Shakira - Empire</desc>
     <title>Rap &amp; Hip-Hop Classics</title>
     <desc>I video musicali che hanno rivoluzionato il Rap e l'Hip-Hop di oggi.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IT_USQT620324A_2162739869_2_20260903T193610339Z_1_imageprocessorclient-tvplus-linear-b5879c6c6-zkq88.png" />
+  </programme>
+  <programme channel="Vevo 90s-00s [IT]" start="20261222180000 +0000" stop="20261222190000 +0000">
+    <title>Hit Italiane</title>
+    <desc>Un mix di video ufficiali dei migliori artisti italiani nelle due decadi.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IT_USQT620324A_2162753468_1_20260903T193610238Z_125_imageprocessorclient-tvplus-linear-b5879c6c6-669wl.png" />
   </programme>
   <programme channel="70-80.it" start="20261222110000 +0000" stop="20261222170000 +0000">
     <title>70-80.it</title>
