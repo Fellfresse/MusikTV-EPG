@@ -8,17 +8,9 @@
     <display-name lang="en">MTV Classic</display-name>
     <icon src="https://images.pluto.tv/channels/66a01dcb8561260008b0a41d/colorLogoPNG.png"></icon>
   </channel>
-  <programme start="20261222170000 +0200" stop="20261222215000 +0200" channel="mtv-rocks-br">
+  <programme start="20261222190000 +0200" stop="20261222224000 +0200" channel="mtv-rocks-br">
     <title lang="en">MTV Rocks</title>
     <desc lang="en">no info available</desc>
-  </programme>
-  <programme start="20261222215000 +0200" stop="20261222221500 +0200" channel="mtv-rocks-br">
-    <title lang="en">80s Rock Anthems</title>
-    <desc lang="en">Gimme All Your Lovin' (ZZ Top) / Baby, I Don't Care (Transvision Vamp) / The Boys Of Summer (Don Henley) / Wanted Dead or Alive (Bon Jovi) / Any Way You Want It (Journey)</desc>
-  </programme>
-  <programme start="20261222221500 +0200" stop="20261222224000 +0200" channel="mtv-rocks-br">
-    <title lang="en">80s Rock Anthems</title>
-    <desc lang="en">Run To You (Bryan Adams) / White Wedding (Billy Idol) / This Charming Man (The Smiths) / Atomic (Blondie) / Going Underground (The Jam) / You Shook Me All Night Long (AC/DC)</desc>
   </programme>
   <programme start="20261222224000 +0200" stop="20261222230500 +0200" channel="mtv-rocks-br">
     <title lang="en">80s Rock Anthems</title>
@@ -248,33 +240,29 @@
     <title lang="en">Rock Anthems of the Century</title>
     <desc lang="en">Radioactive (Imagine Dragons) / Thks Fr Th Mmrs (Fall Out Boy) / Dani California (Red Hot Chili Peppers) / Chop Suey (System Of A Down) / Before I Forget (Slipknot)</desc>
   </programme>
-  <programme start="20261223231200 +0200" stop="20261224050000 +0200" channel="mtv-rocks-br">
+  <programme start="20261223231200 +0200" stop="20261223233600 +0200" channel="mtv-rocks-br">
+    <title lang="en">Rock Anthems of the Century</title>
+    <desc lang="en">Just A Day (Feeder) / Your Betrayal (Bullet For My Valentine) / Change (In The House Of Flies) (Deftones) / Rollin' (Limp Bizkit) / In Too Deep (Sum 41)</desc>
+  </programme>
+  <programme start="20261223233600 +0200" stop="20261224000200 +0200" channel="mtv-rocks-br">
+    <title lang="en">80s Rock Anthems</title>
+    <desc lang="en">Sweet Child O' Mine (Guns N' Roses) / (You Gotta) Fight For Your Right (To Party) (Beastie Boys) / Back In Black (AC/DC) / Born To Run (Bruce Springsteen) / Alone (Heart)</desc>
+  </programme>
+  <programme start="20261224000200 +0200" stop="20261224070000 +0200" channel="mtv-rocks-br">
     <title lang="en">MTV Rocks</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261224050000 +0200" stop="20261224170000 +0200" channel="mtv-rocks-br">
+  <programme start="20261224070000 +0200" stop="20261224190000 +0200" channel="mtv-rocks-br">
     <title lang="en">MTV Rocks</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261224170000 +0200" stop="20261224230000 +0200" channel="mtv-rocks-br">
+  <programme start="20261224190000 +0200" stop="20261225010000 +0200" channel="mtv-rocks-br">
     <title lang="en">MTV Rocks</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261222170000 +0200" stop="20261222214300 +0200" channel="mtv-classic-br">
+  <programme start="20261222190000 +0200" stop="20261222225300 +0200" channel="mtv-classic-br">
     <title lang="en">MTV Classic</title>
     <desc lang="en">no info available</desc>
-  </programme>
-  <programme start="20261222214300 +0200" stop="20261222220800 +0200" channel="mtv-classic-br">
-    <title lang="en">MTV's Summer Hits</title>
-    <desc lang="en">No Letting Go (Wayne Wonder) / All Summer Long (Kid Rock) / Livin' La Vida Loca (Ricky Martin) / Rio (Duran Duran) / Sweat (A La La La La Long) (Inner Circle)</desc>
-  </programme>
-  <programme start="20261222220800 +0200" stop="20261222223200 +0200" channel="mtv-classic-br">
-    <title lang="en">MTV's Summer Hits: Omi / Girls Aloud / Elton John / Los Del Rio / Modjo / Kungs Vs Cookin On 3 Burners</title>
-    <desc lang="en">Cheerleader (Felix Jaehn Mix) (Omi) / Long Hot Summer (Girls Aloud) / I'm Still Standing (Elton John) / Macarena (Los Del Rio) / Lady (Hear Me Tonight) (Modjo) / This Girl (Kungs Vs Cookin On 3 Burners)</desc>
-  </programme>
-  <programme start="20261222223200 +0200" stop="20261222225300 +0200" channel="mtv-classic-br">
-    <title lang="en">MTV's Summer Hits</title>
-    <desc lang="en">Cool For The Summer (Demi Lovato) / Sexy Chick (David Guetta Ft. Akon) / Sunroof (Nicky Youre) / Summer Girls (LFO) / Savage Love (Jawsh 685 x Jason Derulo)</desc>
   </programme>
   <programme start="20261222225300 +0200" stop="20261222232000 +0200" channel="mtv-classic-br">
     <title lang="en">MTV's Summer Hits: Katrina &amp; The Waves/ Bob Marley Vs Funkstar De Luxe/ Nelly/ Harry Styles/ Calvin Harris</title>
@@ -513,15 +501,27 @@ Shakira - The One</desc>
     <title lang="en">O Melhor de Shakira</title>
     <desc lang="en">Shakira On Tour Playlist</desc>
   </programme>
-  <programme start="20261223230500 +0200" stop="20261224050000 +0200" channel="mtv-classic-br">
+  <programme start="20261223230500 +0200" stop="20261223232700 +0200" channel="mtv-classic-br">
+    <title lang="en">Taylor Swift (Lover Era)</title>
+    <desc lang="en">Lover Era: ME! (Taylor Swift f. Brendan Urie) /  You Need To Calm Down /  Lover /  The Man /  All Of the Girls You've Loved Before</desc>
+  </programme>
+  <programme start="20261223232700 +0200" stop="20261223234900 +0200" channel="mtv-classic-br">
+    <title lang="en">10's Hits</title>
+    <desc lang="en">Cake By The Ocean (DNCE) / Shake It Off (Taylor Swift) / Want To Want Me (Jason Derulo) / X (Equis) (Nicky Jam ft. J Balvin) / Castle On The Hill (Ed Sheeran)</desc>
+  </programme>
+  <programme start="20261223234900 +0200" stop="20261224000700 +0200" channel="mtv-classic-br">
+    <title lang="en">10's Hits</title>
+    <desc lang="en">Stay With Me (Sam Smith) / Con Altura (Rosalía &amp; J Balvin feat. El Guincho) / Feel It Still (Portugal The Man) / Airplanes (B.o.B Ft. Hayley Williams) / Get Lucky (Daft Punk Ft. Pharrell Williams)</desc>
+  </programme>
+  <programme start="20261224000700 +0200" stop="20261224070000 +0200" channel="mtv-classic-br">
     <title lang="en">MTV Classic</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261224050000 +0200" stop="20261224170000 +0200" channel="mtv-classic-br">
+  <programme start="20261224070000 +0200" stop="20261224190000 +0200" channel="mtv-classic-br">
     <title lang="en">MTV Classic</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261224170000 +0200" stop="20261224230000 +0200" channel="mtv-classic-br">
+  <programme start="20261224190000 +0200" stop="20261225010000 +0200" channel="mtv-classic-br">
     <title lang="en">MTV Classic</title>
     <desc lang="en">no info available</desc>
   </programme>
