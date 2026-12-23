@@ -8,17 +8,9 @@
     <display-name lang="en">MTV Classic</display-name>
     <icon src="https://images.pluto.tv/channels/66a01dcb8561260008b0a41d/colorLogoPNG.png"></icon>
   </channel>
-  <programme start="20261223170000 +0200" stop="20261223215700 +0200" channel="mtv-rocks-br">
+  <programme start="20261223190000 +0200" stop="20261223224900 +0200" channel="mtv-rocks-br">
     <title lang="en">MTV Rocks</title>
     <desc lang="en">no info available</desc>
-  </programme>
-  <programme start="20261223215700 +0200" stop="20261223222400 +0200" channel="mtv-rocks-br">
-    <title lang="en">80s Rock Anthems</title>
-    <desc lang="en">You Give Love A Bad Name (Bon Jovi) / Heaven (Bryan Adams) / The Final Countdown (Europe) / Run To The Hills (Iron Maiden) / For Those About To Rock (We Salute You) (AC/DC)</desc>
-  </programme>
-  <programme start="20261223222400 +0200" stop="20261223224900 +0200" channel="mtv-rocks-br">
-    <title lang="en">80s Rock Anthems</title>
-    <desc lang="en">Run To You (Bryan Adams) / White Wedding (Billy Idol) / This Charming Man (The Smiths) / Atomic (Blondie) / Going Underground (The Jam) / You Shook Me All Night Long (AC/DC)</desc>
   </programme>
   <programme start="20261223224900 +0200" stop="20261223231200 +0200" channel="mtv-rocks-br">
     <title lang="en">Rock Anthems of the Century</title>
@@ -248,29 +240,29 @@
     <title lang="en">80s Rock Anthems</title>
     <desc lang="en">Is This Love (Whitesnake) / Rosanna (Toto) / Poison (Alice Cooper) / Start Me Up (Rolling Stones) / Love Is A Battlefield (Pat Benatar)</desc>
   </programme>
-  <programme start="20261224232400 +0200" stop="20261225050000 +0200" channel="mtv-rocks-br">
+  <programme start="20261224232400 +0200" stop="20261224235100 +0200" channel="mtv-rocks-br">
+    <title lang="en">80s Rock Anthems</title>
+    <desc lang="en">You Give Love A Bad Name (Bon Jovi) / Heaven (Bryan Adams) / The Final Countdown (Europe) / Run To The Hills (Iron Maiden) / For Those About To Rock (We Salute You) (AC/DC)</desc>
+  </programme>
+  <programme start="20261224235100 +0200" stop="20261225001600 +0200" channel="mtv-rocks-br">
+    <title lang="en">80s Rock Anthems</title>
+    <desc lang="en">Run To You (Bryan Adams) / White Wedding (Billy Idol) / This Charming Man (The Smiths) / Atomic (Blondie) / Going Underground (The Jam) / You Shook Me All Night Long (AC/DC)</desc>
+  </programme>
+  <programme start="20261225001600 +0200" stop="20261225070000 +0200" channel="mtv-rocks-br">
     <title lang="en">MTV Rocks</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261225050000 +0200" stop="20261225170000 +0200" channel="mtv-rocks-br">
+  <programme start="20261225070000 +0200" stop="20261225190000 +0200" channel="mtv-rocks-br">
     <title lang="en">MTV Rocks</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261225170000 +0200" stop="20261225230000 +0200" channel="mtv-rocks-br">
+  <programme start="20261225190000 +0200" stop="20261226010000 +0200" channel="mtv-rocks-br">
     <title lang="en">MTV Rocks</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261223170000 +0200" stop="20261223215500 +0200" channel="mtv-classic-br">
+  <programme start="20261223190000 +0200" stop="20261223223800 +0200" channel="mtv-classic-br">
     <title lang="en">MTV Classic</title>
     <desc lang="en">no info available</desc>
-  </programme>
-  <programme start="20261223215500 +0200" stop="20261223221600 +0200" channel="mtv-classic-br">
-    <title lang="en">Best of The Weeknd</title>
-    <desc lang="en">Hawái (Remix) (Maluma feat. The Weeknd), Take My Breath, Often, Low Life (Future Ft. The Weeknd</desc>
-  </programme>
-  <programme start="20261223221600 +0200" stop="20261223223800 +0200" channel="mtv-classic-br">
-    <title lang="en">O Melhor de Beyoncé</title>
-    <desc lang="en">XO /Beautiful Liar / Naughty Girl / Love On Top / Hymn For The Weekend</desc>
   </programme>
   <programme start="20261223223800 +0200" stop="20261223230500 +0200" channel="mtv-classic-br">
     <title lang="en">O Melhor de Shakira</title>
@@ -522,15 +514,23 @@ Shakira - Empire</desc>
     <title lang="en">Best of The Weeknd</title>
     <desc lang="en">PARTY MONSTER, Heartless, One Of The Girls, Popular</desc>
   </programme>
-  <programme start="20261224231200 +0200" stop="20261225050000 +0200" channel="mtv-classic-br">
+  <programme start="20261224231200 +0200" stop="20261224233600 +0200" channel="mtv-classic-br">
+    <title lang="en">90s Hits</title>
+    <desc lang="en">Waiting For Tonight (Jennifer Lopez) / Ice Ice Baby (Vanilla Ice) / Fantasy (Mariah Carey) / I Want It That Way (Backstreet Boys) / Bitter Sweet Symphony (The Verve)</desc>
+  </programme>
+  <programme start="20261224233600 +0200" stop="20261225000100 +0200" channel="mtv-classic-br">
+    <title lang="en">Taylor Swift (Speak Now Era - Parte 1)</title>
+    <desc lang="en">Speak Now Era: Mine / Back to December / Story Of Us / Sparks Fly / Ours</desc>
+  </programme>
+  <programme start="20261225000100 +0200" stop="20261225070000 +0200" channel="mtv-classic-br">
     <title lang="en">MTV Classic</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261225050000 +0200" stop="20261225170000 +0200" channel="mtv-classic-br">
+  <programme start="20261225070000 +0200" stop="20261225190000 +0200" channel="mtv-classic-br">
     <title lang="en">MTV Classic</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261225170000 +0200" stop="20261225230000 +0200" channel="mtv-classic-br">
+  <programme start="20261225190000 +0200" stop="20261226010000 +0200" channel="mtv-classic-br">
     <title lang="en">MTV Classic</title>
     <desc lang="en">no info available</desc>
   </programme>
