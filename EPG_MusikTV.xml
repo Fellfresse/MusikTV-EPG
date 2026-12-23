@@ -43677,14 +43677,6 @@
     <desc lang="de">Lollapalooza Berlin hat sich seit seiner Premiere 2015 als eines der aufregendsten Festivals in Deutschland etabliert. Im Jahr 2026 verwandelte es die Hauptstadt erneut in einen Hotspot für Musik und Kultur. Das Festival präsentierte ein breites Spektrum an internationalen Künstlern und bot den Besuchern ein einzigartiges Erlebnis mit Kunstinstallationen und nachhaltigen Initiativen. Lollapalooza Berlin bleibt ein Highlight im Veranstaltungskalender und zieht weiterhin ein internationales Publikum an.</desc>
     <category lang="de">Musik / Festival</category>
   </programme>
-  <programme channel="Cool Summer Channel" start="20261223094302 +0000" stop="20261223104330 +0000">
-    <title>A Very Pop Christmas Vol.3</title>
-    <desc>The biggest names in pop, with a festive twist from Sabrina Carpenter, Justin Bieber, Ariana Grande and more</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/DE_USQT620324A_2385387909_0_20261118T200408468Z_58_imageprocessorclient-tvplus-linear-b5879c6c6-k4qt8.jpeg" />
-    <rating>
-      <value>5</value>
-    </rating>
-  </programme>
   <programme channel="Cool Summer Channel" start="20261223104330 +0000" stop="20261223114020 +0000">
     <title>Christmas Classics Vol.2</title>
     <desc>The Christmas songs you know and love, all in one place from Paul McCartney, Jackson 5, Ella Fitzgerald and more</desc>
@@ -43694,7 +43686,8 @@
     </rating>
   </programme>
   <programme channel="Cool Summer Channel" start="20261223114020 +0000" stop="20261223124127 +0000">
-    <title>Taylor Swift: Lover</title>
+    <title>Taylor Swift</title>
+    <sub-title>Lover</sub-title>
     <desc>Taylor Swift's most iconic, feel-good love songs</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/DE_USQT620324A_2105080308_0_20260814T160528149Z_1_imageprocessorclient-tvplus-linear-648598f6b5-jpz4z.jpeg" />
     <rating>
@@ -43741,10 +43734,14 @@
       <value>5</value>
     </rating>
   </programme>
-  <programme channel="Vevo Latino [ES]" start="20261223100000 +0000" stop="20261223110000 +0000">
-    <title>DSCVR New Music Latino</title>
-    <desc>Tu canal para descubrir nuevo talento.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2162732697_0_20260903T193608607Z_134_imageprocessorclient-tvplus-linear-b5879c6c6-ldnh6.png" />
+  <programme channel="Cool Summer Channel" start="20261223170409 +0000" stop="20261223180656 +0000">
+    <title>Taylor Swift</title>
+    <sub-title>1989</sub-title>
+    <desc>Celebrating 8 years of 1989 - revisit Taylor Swift's iconic album that defined an era.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/DE_USQT620324A_2320477937_0_20261026T193256195Z_1_imageprocessorclient-tvplus-linear-b5879c6c6-q5mpw.jpeg" />
+    <rating>
+      <value>5</value>
+    </rating>
   </programme>
   <programme channel="Vevo Latino [ES]" start="20261223110000 +0000" stop="20261223120000 +0000">
     <title>Latino Esencial</title>
@@ -43776,10 +43773,10 @@
     <desc>Contenido exclusivo desde los estudios de Vevo.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2162732539_1_20260903T193608687Z_45_imageprocessorclient-tvplus-linear-b5879c6c6-mlmfp.png" />
   </programme>
-  <programme channel="Vevo Retro [ES]" start="20261223100000 +0000" stop="20261223110000 +0000">
-    <title>Generación Pop</title>
-    <desc>Los videoclips de artistas pop que marcaron a toda una generación.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2162733041_0_20260903T193608708Z_136_imageprocessorclient-tvplus-linear-b5879c6c6-ldnh6.png" />
+  <programme channel="Vevo Latino [ES]" start="20261223170000 +0000" stop="20261223180000 +0000">
+    <title>Latino Esencial</title>
+    <desc>Las canciones latinas que han marcado a una generación y que seguro no podrás dejar de cantar.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2162732628_1_20260903T193608688Z_59_imageprocessorclient-tvplus-linear-b5879c6c6-mlmfp.png" />
   </programme>
   <programme channel="Vevo Retro [ES]" start="20261223110000 +0000" stop="20261223120000 +0000">
     <title>Clasicos Navideños</title>
@@ -43811,10 +43808,10 @@
     <desc>Las baladas clásicas más poderosas y emotivas, para relajarte, sentir y dejarte llevar.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2162733044_2_20260903T193612817Z_132_imageprocessorclient-tvplus-linear-b5879c6c6-k4qt8.png" />
   </programme>
-  <programme channel="Vevo Pop [ES]" start="20261223100000 +0000" stop="20261223110000 +0000">
-    <title>Live From Vevo Studios</title>
-    <desc>Actuaciones en directo desde los Vevo Studios.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2162732460_2_20260903T193612817Z_19_imageprocessorclient-tvplus-linear-b5879c6c6-k4qt8.png" />
+  <programme channel="Vevo Retro [ES]" start="20261223170000 +0000" stop="20261223180000 +0000">
+    <title>Vevo en Vivo</title>
+    <desc>Disfruta con los artistas legendarios dándolo todo en el escenario en su momento más hot.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2162732975_1_20260903T193608687Z_1_imageprocessorclient-tvplus-linear-b5879c6c6-mlmfp.png" />
   </programme>
   <programme channel="Vevo Pop [ES]" start="20261223110000 +0000" stop="20261223120000 +0000">
     <title>DSCVR Artists To Watch 2027</title>
@@ -43846,10 +43843,10 @@
     <desc>¡La mejor música hecha en España! Disfruta de las mejores voces del país de la mano de decenas de artistas nacionales.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2162732458_2_20260903T193611826Z_18_imageprocessorclient-tvplus-linear-b5879c6c6-k4qt8.png" />
   </programme>
-  <programme channel="Vevo Pop [FR]" start="20261223100000 +0000" stop="20261223110000 +0000">
-    <title>Essentiels Pop</title>
-    <desc>Le meilleur de la pop sur la dernière décennie.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/FR_USQT620324A_2162734075_2_20260903T193609037Z_105_imageprocessorclient-tvplus-linear-b5879c6c6-9dm2m.png" />
+  <programme channel="Vevo Pop [ES]" start="20261223170000 +0000" stop="20261223180000 +0000">
+    <title>Live From Vevo Studios</title>
+    <desc>Actuaciones en directo desde los Vevo Studios.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2162732460_2_20260903T193612817Z_19_imageprocessorclient-tvplus-linear-b5879c6c6-k4qt8.png" />
   </programme>
   <programme channel="Vevo Pop [FR]" start="20261223110000 +0000" stop="20261223120000 +0000">
     <title>Top Hits France</title>
@@ -43881,15 +43878,10 @@
     <desc>Pour profiter en famille ou entre amis voici les meilleurs clips et hits de Noël.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/FR_USQT620324A_2427363591_0_20261204T181138785Z_104_imageprocessorclient-tvplus-linear-8768d9877-fgmlm.png" />
   </programme>
-  <programme channel="Vevo Hip Hop-R-B [FR]" start="20261223100000 +0000" stop="20261223103000 +0000">
-    <title>Noël R&amp;B</title>
-    <desc>Toutes les meilleurs vidéos R&amp;B de Noël pour les prochaines 30 minutes !</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/FR_USQT620324A_2426557749_0_20261204T124448013Z_89_imageprocessorclient-tvplus-linear-8768d9877-9jw6f.png" />
-  </programme>
-  <programme channel="Vevo Hip Hop-R-B [FR]" start="20261223103000 +0000" stop="20261223110000 +0000">
-    <title>100% Pop Urbaine</title>
-    <desc>Le meilleur de la pop urbaine !</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/FR_USQT620324A_2162734317_2_20260903T193608882Z_34_imageprocessorclient-tvplus-linear-b5879c6c6-9dm2m.png" />
+  <programme channel="Vevo Pop [FR]" start="20261223170000 +0000" stop="20261223180000 +0000">
+    <title>Top Hits France</title>
+    <desc>Les hits du moment !</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/FR_USQT620324A_2162734151_0_20260903T193613516Z_67_imageprocessorclient-tvplus-linear-b5879c6c6-tnmp9.png" />
   </programme>
   <programme channel="Vevo Hip Hop-R-B [FR]" start="20261223110000 +0000" stop="20261223120000 +0000">
     <title>Fresh Hits</title>
@@ -43921,10 +43913,10 @@
     <desc>Les hits incontournables des années 2000 et 2010.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/FR_USQT620324A_2162749469_0_20260903T193608826Z_1_imageprocessorclient-tvplus-linear-b5879c6c6-tnmp9.png" />
   </programme>
-  <programme channel="Vevo Rétro [FR]" start="20261223100000 +0000" stop="20261223110000 +0000">
-    <title>Hits Incontournables</title>
-    <desc>Une sélection des titres emblématiques qui ont fait vibrer l'Hexagone.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/FR_USQT620324A_2162735008_1_20260903T193608837Z_45_imageprocessorclient-tvplus-linear-b5879c6c6-29zn8.png" />
+  <programme channel="Vevo Hip Hop-R-B [FR]" start="20261223170000 +0000" stop="20261223180000 +0000">
+    <title>Fresh Hits</title>
+    <desc>Les sons les plus chauds du moment.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/FR_USQT620324A_2162734250_1_20260903T193608827Z_91_imageprocessorclient-tvplus-linear-b5879c6c6-29zn8.png" />
   </programme>
   <programme channel="Vevo Rétro [FR]" start="20261223110000 +0000" stop="20261223120000 +0000">
     <title>Hits Français</title>
@@ -43956,10 +43948,10 @@
     <desc>Le meilleur des années 2000 !</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/FR_USQT620324A_2162735093_4_20260903T193609072Z_100_imageprocessorclient-tvplus-linear-b5879c6c6-626r6.png" />
   </programme>
-  <programme channel="Vevo Pop [UK]" start="20261223100000 +0000" stop="20261223110000 +0000">
-    <title>Pop Christmas</title>
-    <desc>Season's greetings from the biggest pop stars around.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQT620324A_2434672773_0_20261207T153709241Z_1_imageprocessorclient-tvplus-linear-8768d9877-4xtx6.png" />
+  <programme channel="Vevo Rétro [FR]" start="20261223170000 +0000" stop="20261223180000 +0000">
+    <title>Hits Incontournables</title>
+    <desc>Une sélection des titres emblématiques qui ont fait vibrer l'Hexagone.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/FR_USQT620324A_2162735008_1_20260903T193608837Z_45_imageprocessorclient-tvplus-linear-b5879c6c6-29zn8.png" />
   </programme>
   <programme channel="Vevo Pop [UK]" start="20261223110000 +0000" stop="20261223120000 +0000">
     <title>Good Vibes</title>
@@ -43991,10 +43983,10 @@
     <desc>Season's greetings from the biggest pop stars around.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQT620324A_2434672773_0_20261207T153709241Z_1_imageprocessorclient-tvplus-linear-8768d9877-4xtx6.png" />
   </programme>
-  <programme channel="Vevo 70s-80s [UK]" start="20261223100000 +0000" stop="20261223110000 +0000">
-    <title>Love it Live: '70s &amp; '80s</title>
-    <desc>Watch legendary artists on stage during their hottest moment.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQT620324A_2162736965_3_20260903T193609471Z_34_imageprocessorclient-tvplus-linear-b5879c6c6-rgz62.png" />
+  <programme channel="Vevo Pop [UK]" start="20261223170000 +0000" stop="20261223180000 +0000">
+    <title>Pure Pop Videos</title>
+    <desc>The best videos in pop music.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQT620324A_2162737025_4_20260903T193614918Z_74_imageprocessorclient-tvplus-linear-b5879c6c6-sldrc.png" />
   </programme>
   <programme channel="Vevo 70s-80s [UK]" start="20261223110000 +0000" stop="20261223120000 +0000">
     <title>Ultimate Hits</title>
@@ -44026,10 +44018,10 @@
     <desc>Artists that had everyone movin' and groovin' in the '70s &amp; '80s.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQT620324A_2162736916_1_20260903T193609184Z_77_imageprocessorclient-tvplus-linear-b5879c6c6-75n7d.png" />
   </programme>
-  <programme channel="Vevo 90s-00s [UK]" start="20261223100000 +0000" stop="20261223110000 +0000">
-    <title>'00s UK Number Ones</title>
-    <desc>Every UK Number 1 from the '00s.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQT620324A_2162737204_3_20260903T193609472Z_92_imageprocessorclient-tvplus-linear-b5879c6c6-rgz62.png" />
+  <programme channel="Vevo 70s-80s [UK]" start="20261223170000 +0000" stop="20261223180000 +0000">
+    <title>Classic Divas</title>
+    <desc>Channel your inner diva with those icons from the 70s &amp; 80s.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQT620324A_2162736901_0_20260903T193609299Z_59_imageprocessorclient-tvplus-linear-b5879c6c6-pm2wd.png" />
   </programme>
   <programme channel="Vevo 90s-00s [UK]" start="20261223110000 +0000" stop="20261223120000 +0000">
     <title>Non-Stop Hits</title>
@@ -44061,10 +44053,10 @@
     <desc>Your finest R&amp;B videos.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQT620324A_2162735982_1_20260903T193609186Z_75_imageprocessorclient-tvplus-linear-b5879c6c6-75n7d.png" />
   </programme>
-  <programme channel="Vevo Hip Hop-R-B [UK]" start="20261223100000 +0000" stop="20261223110000 +0000">
-    <title>Soulful Energy</title>
-    <desc>100% Soul to unwind to.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQT620324A_2162737052_2_20260903T193609218Z_132_imageprocessorclient-tvplus-linear-b5879c6c6-d8qch.png" />
+  <programme channel="Vevo 90s-00s [UK]" start="20261223170000 +0000" stop="20261223180000 +0000">
+    <title>'90s UK Number Ones</title>
+    <desc>Every UK Number 1 from the '90s.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQT620324A_2162735984_4_20260903T193609544Z_96_imageprocessorclient-tvplus-linear-b5879c6c6-sldrc.png" />
   </programme>
   <programme channel="Vevo Hip Hop-R-B [UK]" start="20261223110000 +0000" stop="20261223120000 +0000">
     <title>DSCVR New Music</title>
@@ -44096,14 +44088,10 @@
     <desc>Your feel good soundtrack.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQT620324A_2162737136_1_20260903T193609185Z_83_imageprocessorclient-tvplus-linear-b5879c6c6-75n7d.png" />
   </programme>
-  <programme channel="Def Jam" start="20261223095338 +0000" stop="20261223105347 +0000">
-    <title>Def Jam</title>
-    <sub-title>Vol.2</sub-title>
-    <desc>Jeezy's greatest hits and timeless trap anthems.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQT620324A_2079146643_8_20260805T145118938Z_1_imageprocessorclient-tvplus-linear-648598f6b5-9g2xj.jpeg" />
-    <rating>
-      <value>5</value>
-    </rating>
+  <programme channel="Vevo Hip Hop-R-B [UK]" start="20261223170000 +0000" stop="20261223180000 +0000">
+    <title>R&amp;B Christmas</title>
+    <desc>All your favourite R&amp;B Christmas Hits!</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQT620324A_2434422683_0_20261207T134504481Z_141_imageprocessorclient-tvplus-linear-8768d9877-mwpx5.png" />
   </programme>
   <programme channel="Def Jam" start="20261223105347 +0000" stop="20261223115532 +0000">
     <title>Def Jam</title>
@@ -44159,10 +44147,14 @@
       <value>5</value>
     </rating>
   </programme>
-  <programme channel="Vevo Pop [IT]" start="20261223100000 +0000" stop="20261223110000 +0000">
-    <title>Top Hits</title>
-    <desc>Scopri i video ufficiali delle hit pop del momento!</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IT_USQT620324A_2162739769_0_20260903T193614158Z_28_imageprocessorclient-tvplus-linear-b5879c6c6-csll5.png" />
+  <programme channel="Def Jam" start="20261223170203 +0000" stop="20261223180347 +0000">
+    <title>Def Jam</title>
+    <sub-title>Pioneers Vol.3</sub-title>
+    <desc>Def Jam Pioneers Vol.3</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQT620324A_2266220356_0_20261008T164227912Z_63_imageprocessorclient-tvplus-linear-b5879c6c6-2h2xg.jpeg" />
+    <rating>
+      <value>5</value>
+    </rating>
   </programme>
   <programme channel="Vevo Pop [IT]" start="20261223110000 +0000" stop="20261223120000 +0000">
     <title>Pop Essentials</title>
@@ -44199,10 +44191,10 @@
     <desc>Scopri i video ufficiali delle hit pop del momento!</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IT_USQT620324A_2162739769_0_20260903T193614158Z_28_imageprocessorclient-tvplus-linear-b5879c6c6-csll5.png" />
   </programme>
-  <programme channel="Vevo 70s-80s [IT]" start="20261223100000 +0000" stop="20261223110000 +0000">
-    <title>Leggende del Rock</title>
-    <desc>Dalle chitarre dei Guns N' Roses alla magia di David Bowie: i video delle più grandi rockstar sono qui!</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IT_USQT620324A_2162738697_2_20260903T193610339Z_119_imageprocessorclient-tvplus-linear-b5879c6c6-zkq88.png" />
+  <programme channel="Vevo Pop [IT]" start="20261223170000 +0000" stop="20261223180000 +0000">
+    <title>Pop Essentials</title>
+    <desc>Un tuffo nel passato con i video musicali più iconici della scorsa decade.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IT_USQT620324A_2162739691_0_20260903T193610106Z_1_imageprocessorclient-tvplus-linear-b5879c6c6-csll5.png" />
   </programme>
   <programme channel="Vevo 70s-80s [IT]" start="20261223110000 +0000" stop="20261223120000 +0000">
     <title>Anni 70 Hit Parade</title>
@@ -44234,10 +44226,10 @@
     <desc>I migliori video musicali per migliore il tuo umore!</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IT_USQT620324A_2162738616_1_20260903T193610239Z_59_imageprocessorclient-tvplus-linear-b5879c6c6-669wl.png" />
   </programme>
-  <programme channel="Vevo 90s-00s [IT]" start="20261223100000 +0000" stop="20261223110000 +0000">
-    <title>Rock Italiano</title>
-    <desc>Tutta la carica del rock italiano anni 90 e 2000 è qui!</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IT_USQT620324A_2162739877_3_20260903T193610699Z_1_imageprocessorclient-tvplus-linear-b5879c6c6-n5jz9.png" />
+  <programme channel="Vevo 70s-80s [IT]" start="20261223170000 +0000" stop="20261223180000 +0000">
+    <title>Top Hits</title>
+    <desc>Rivivi i video musicali delle leggende della musica anni 70 e 80.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IT_USQT620324A_2162738515_0_20260903T193614158Z_92_imageprocessorclient-tvplus-linear-b5879c6c6-csll5.png" />
   </programme>
   <programme channel="Vevo 90s-00s [IT]" start="20261223110000 +0000" stop="20261223120000 +0000">
     <title>Vevo dal Vivo</title>
@@ -44269,7 +44261,12 @@
     <desc>Alza il volume e scatenati con le hit delle leggende del rock.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IT_USQT620324A_2162739789_1_20260903T193610239Z_103_imageprocessorclient-tvplus-linear-b5879c6c6-669wl.png" />
   </programme>
-  <programme channel="70-80.it" start="20261223050000 +0000" stop="20261223110000 +0000">
+  <programme channel="Vevo 90s-00s [IT]" start="20261223170000 +0000" stop="20261223180000 +0000">
+    <title>Rap &amp; Hip-Hop Classics</title>
+    <desc>I video musicali che hanno rivoluzionato il Rap e l'Hip-Hop di oggi.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IT_USQT620324A_2162739869_2_20260903T193610339Z_1_imageprocessorclient-tvplus-linear-b5879c6c6-zkq88.png" />
+  </programme>
+  <programme channel="70-80.it" start="20261223110000 +0000" stop="20261223170000 +0000">
     <title>70-80.it</title>
     <desc>70-80.it ogni giorno un nuovo ricordo, non perderlo!</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IT_USQT620324A_497805505_5_20240708T063832178Z_1.png" />
@@ -44277,7 +44274,7 @@
       <value>3</value>
     </rating>
   </programme>
-  <programme channel="70-80.it" start="20261223110000 +0000" stop="20261223170000 +0000">
+  <programme channel="70-80.it" start="20261223170000 +0000" stop="20261223230000 +0000">
     <title>70-80.it</title>
     <desc>70-80.it ogni giorno un nuovo ricordo, non perderlo!</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IT_USQT620324A_497805505_5_20240708T063832178Z_1.png" />
