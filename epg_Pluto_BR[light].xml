@@ -8,17 +8,9 @@
     <display-name lang="en">MTV Classic</display-name>
     <icon src="https://images.pluto.tv/channels/66a01dcb8561260008b0a41d/colorLogoPNG.png"></icon>
   </channel>
-  <programme start="20261223070000 +0200" stop="20261223115100 +0200" channel="mtv-rocks-br">
+  <programme start="20261223090000 +0200" stop="20261223124300 +0200" channel="mtv-rocks-br">
     <title lang="en">MTV Rocks</title>
     <desc lang="en">no info available</desc>
-  </programme>
-  <programme start="20261223115100 +0200" stop="20261223121800 +0200" channel="mtv-rocks-br">
-    <title lang="en">Rock Anthems of the Century</title>
-    <desc lang="en">Shoot The Runner (Kasabian) / No One Knows (Queens Of The Stone Age) / Hysteria (Muse) / Pork And Beans (Weezer) / Believer (Imagine Dragons) / Use Somebody (Kings Of Leon)</desc>
-  </programme>
-  <programme start="20261223121800 +0200" stop="20261223124300 +0200" channel="mtv-rocks-br">
-    <title lang="en">80s Rock Anthems</title>
-    <desc lang="en">Real Wild Child (Iggy Pop) / Rock The Casbah (The Clash) / Purple Rain (Prince &amp; The Revolution) / Keep On Loving You (Reo Speedwagon) / Panama (Van Halen)</desc>
   </programme>
   <programme start="20261223124300 +0200" stop="20261223131500 +0200" channel="mtv-rocks-br">
     <title lang="en">O Melhor de Green Day</title>
@@ -248,29 +240,29 @@
     <title lang="en">90s Rock Anthems</title>
     <desc lang="en">You Oughta Know (Alanis Morissette) / No Rain (Blind Melon) / Lust For Life (Iggy Pop) / Hush (Kula Shaker) / Learn To Fly (Foo Fighters) / Shiny Happy People (R.E.M.)</desc>
   </programme>
-  <programme start="20261224131800 +0200" stop="20261224190000 +0200" channel="mtv-rocks-br">
+  <programme start="20261224131800 +0200" stop="20261224134500 +0200" channel="mtv-rocks-br">
+    <title lang="en">Rock Anthems of the Century</title>
+    <desc lang="en">Shoot The Runner (Kasabian) / No One Knows (Queens Of The Stone Age) / Hysteria (Muse) / Pork And Beans (Weezer) / Believer (Imagine Dragons) / Use Somebody (Kings Of Leon)</desc>
+  </programme>
+  <programme start="20261224134500 +0200" stop="20261224141000 +0200" channel="mtv-rocks-br">
+    <title lang="en">80s Rock Anthems</title>
+    <desc lang="en">Real Wild Child (Iggy Pop) / Rock The Casbah (The Clash) / Purple Rain (Prince &amp; The Revolution) / Keep On Loving You (Reo Speedwagon) / Panama (Van Halen)</desc>
+  </programme>
+  <programme start="20261224141000 +0200" stop="20261224210000 +0200" channel="mtv-rocks-br">
     <title lang="en">MTV Rocks</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261224190000 +0200" stop="20261225070000 +0200" channel="mtv-rocks-br">
+  <programme start="20261224210000 +0200" stop="20261225090000 +0200" channel="mtv-rocks-br">
     <title lang="en">MTV Rocks</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261225070000 +0200" stop="20261225130000 +0200" channel="mtv-rocks-br">
+  <programme start="20261225090000 +0200" stop="20261225150000 +0200" channel="mtv-rocks-br">
     <title lang="en">MTV Rocks</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261223070000 +0200" stop="20261223115800 +0200" channel="mtv-classic-br">
+  <programme start="20261223090000 +0200" stop="20261223125100 +0200" channel="mtv-classic-br">
     <title lang="en">MTV Classic</title>
     <desc lang="en">no info available</desc>
-  </programme>
-  <programme start="20261223115800 +0200" stop="20261223122800 +0200" channel="mtv-classic-br">
-    <title lang="en">Best of Billie Eilish</title>
-    <desc lang="en">Best of Billie Eilish</desc>
-  </programme>
-  <programme start="20261223122800 +0200" stop="20261223125100 +0200" channel="mtv-classic-br">
-    <title lang="en">10's Hits</title>
-    <desc lang="en">Treat You Better (Shawn Mendes), Taki Taki (DJ Snake ft. Selena Gomez, Ozuna &amp; Cardi B), Stressed Out (Twenty One Pilots), The Hills (The Weeknd)</desc>
   </programme>
   <programme start="20261223125100 +0200" stop="20261223131400 +0200" channel="mtv-classic-br">
     <title lang="en">O Melhor de Beyoncé</title>
@@ -512,15 +504,23 @@
     <title lang="en">10's Hits</title>
     <desc lang="en">Faded (Alan Walker), Party Rock Anthem (LMFAO Ft. Lauren Bennett &amp; Goonrock), Moment 4 Life (Nicki Minaj Ft. Drake), Don't Let Me Down (The Chainsmokers Ft. Daya), Story Of My Life (One Direction)</desc>
   </programme>
-  <programme start="20261224131900 +0200" stop="20261224190000 +0200" channel="mtv-classic-br">
+  <programme start="20261224131900 +0200" stop="20261224134300 +0200" channel="mtv-classic-br">
+    <title lang="en">10's Hits</title>
+    <desc lang="en">Sugar (Maroon 5) / Sorry (Justin Bieber) / One Kiss (Calvin Harris &amp; Dua Lipa) / Back To You (Selena Gomez) / Style (Taylor Swift)</desc>
+  </programme>
+  <programme start="20261224134300 +0200" stop="20261224141000 +0200" channel="mtv-classic-br">
+    <title lang="en">Taylor Swift (Red Era - Parte 1)</title>
+    <desc lang="en">Red Era: All Too Well: The Short Film / We Are Never Ever Getting Back Together / I Knew You Were Trouble / 22</desc>
+  </programme>
+  <programme start="20261224141000 +0200" stop="20261224210000 +0200" channel="mtv-classic-br">
     <title lang="en">MTV Classic</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261224190000 +0200" stop="20261225070000 +0200" channel="mtv-classic-br">
+  <programme start="20261224210000 +0200" stop="20261225090000 +0200" channel="mtv-classic-br">
     <title lang="en">MTV Classic</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261225070000 +0200" stop="20261225130000 +0200" channel="mtv-classic-br">
+  <programme start="20261225090000 +0200" stop="20261225150000 +0200" channel="mtv-classic-br">
     <title lang="en">MTV Classic</title>
     <desc lang="en">no info available</desc>
   </programme>
