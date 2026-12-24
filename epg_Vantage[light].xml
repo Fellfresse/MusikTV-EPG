@@ -356,11 +356,18 @@
     <category lang="en">Music</category>
     <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/the20s.png" />
   </programme>
-  <programme start="20261224140000 +0000" stop="20261224170000 +0000" channel="vantage-music">
+  <programme start="20261224140000 +0000" stop="20261224150000 +0000" channel="vantage-music">
+    <title>music special - xmas</title>
+    <sub-title lang="en">Episode #0007</sub-title>
+    <desc>Exploring "music" and their videos.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://vantage-resources.lulzy.eu/epg_thumbs/musictheshow.png" />
+    <previously-shown />
+  </programme>
+  <programme start="20261224150000 +0000" stop="20261224170000 +0000" channel="vantage-music">
     <title>Christmas with Vantage Music</title>
     <desc>Join us for festive tunes this Christmas eve.</desc>
     <category lang="en">Music</category>
-    <previously-shown />
   </programme>
   <programme start="20261224170000 +0000" stop="20261224180000 +0000" channel="vantage-music">
     <title>The 80's</title>
