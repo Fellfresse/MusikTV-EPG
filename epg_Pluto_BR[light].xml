@@ -8,17 +8,9 @@
     <display-name lang="en">MTV Classic</display-name>
     <icon src="https://images.pluto.tv/channels/66a01dcb8561260008b0a41d/colorLogoPNG.png"></icon>
   </channel>
-  <programme start="20261224210000 +0200" stop="20261225015300 +0200" channel="mtv-rocks-br">
+  <programme start="20261224230000 +0200" stop="20261225024700 +0200" channel="mtv-rocks-br">
     <title lang="en">MTV Rocks</title>
     <desc lang="en">no info available</desc>
-  </programme>
-  <programme start="20261225015300 +0200" stop="20261225022000 +0200" channel="mtv-rocks-br">
-    <title lang="en">O Melhor de Green Day</title>
-    <desc lang="en">Know Your Enemy | Redundant | East Jesus Nowhere | Working Class Hero | Waiting | Father Of All</desc>
-  </programme>
-  <programme start="20261225022000 +0200" stop="20261225024700 +0200" channel="mtv-rocks-br">
-    <title lang="en">Rock Anthems of the Century</title>
-    <desc lang="en">Girl All The Bad Guys Want (Bowling For Soup) / Still Into You (Paramore) / I Write Sins Not Tragedies (Panic At The Disco) / Show Me How To Live (Audioslave) / Wait And Bleed (Slipknot) / Out Of The Black (Royal Blood)</desc>
   </programme>
   <programme start="20261225024700 +0200" stop="20261225031200 +0200" channel="mtv-rocks-br">
     <title lang="en">Rock Anthems of the Century</title>
@@ -248,29 +240,37 @@
     <title lang="en">80s Rock Anthems</title>
     <desc lang="en">Never Tear Us Apart (INXS) / Love Will Tear Us Apart (Joy Division) / Don't Get Me Wrong (The Pretenders) / Every Rose Has It's Thorn (Poison) / Don't Stand So Close To Me (The Police)</desc>
   </programme>
-  <programme start="20261226032000 +0200" stop="20261226090000 +0200" channel="mtv-rocks-br">
+  <programme start="20261226032000 +0200" stop="20261226034700 +0200" channel="mtv-rocks-br">
+    <title lang="en">O Melhor de Green Day</title>
+    <desc lang="en">Know Your Enemy | Redundant | East Jesus Nowhere | Working Class Hero | Waiting | Father Of All</desc>
+  </programme>
+  <programme start="20261226034700 +0200" stop="20261226041400 +0200" channel="mtv-rocks-br">
+    <title lang="en">Rock Anthems of the Century</title>
+    <desc lang="en">Girl All The Bad Guys Want (Bowling For Soup) / Still Into You (Paramore) / I Write Sins Not Tragedies (Panic At The Disco) / Show Me How To Live (Audioslave) / Wait And Bleed (Slipknot) / Out Of The Black (Royal Blood)</desc>
+  </programme>
+  <programme start="20261226041400 +0200" stop="20261226043900 +0200" channel="mtv-rocks-br">
+    <title lang="en">Rock Anthems of the Century</title>
+    <desc lang="en">The Funeral (Yungblud) / Helena (My Chemical Romance) / Mantra (Bring Me The Horizon) / Numb (Linkin Park) / She Hates Me (Puddle Of Mudd) / Original Prankster (The Offspring Ft. Redman)</desc>
+  </programme>
+  <programme start="20261226043900 +0200" stop="20261226050700 +0200" channel="mtv-rocks-br">
+    <title lang="en">90s Rock Anthems</title>
+    <desc lang="en">The Day We Caught The Train (Ocean Colour Scene) / She Said (Longpigs) / Breakfast At Tiffany's (Deep Blue Something) / Innuendo (Queen) / Spiderwebs (No Doubt)</desc>
+  </programme>
+  <programme start="20261226050700 +0200" stop="20261226110000 +0200" channel="mtv-rocks-br">
     <title lang="en">MTV Rocks</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261226090000 +0200" stop="20261226210000 +0200" channel="mtv-rocks-br">
+  <programme start="20261226110000 +0200" stop="20261226230000 +0200" channel="mtv-rocks-br">
     <title lang="en">MTV Rocks</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261226210000 +0200" stop="20261227030000 +0200" channel="mtv-rocks-br">
+  <programme start="20261226230000 +0200" stop="20261227050000 +0200" channel="mtv-rocks-br">
     <title lang="en">MTV Rocks</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261224210000 +0200" stop="20261225014900 +0200" channel="mtv-classic-br">
+  <programme start="20261224230000 +0200" stop="20261225024300 +0200" channel="mtv-classic-br">
     <title lang="en">MTV Classic</title>
     <desc lang="en">no info available</desc>
-  </programme>
-  <programme start="20261225014900 +0200" stop="20261225021400 +0200" channel="mtv-classic-br">
-    <title lang="en">MTV's Summer Hits: Sisqo / DNCE / Don Henley / Spiller Ft. Sophie Ellis-Bextor / Rema &amp; Selena Gomez</title>
-    <desc lang="en">Thong Song (Sisqo) / Cake By The Ocean (DNCE) / The Boys Of Summer (Don Henley) / Groovejet (If This Ain't Love) (Spiller Ft. Sophie Ellis-Bextor) / Calm Down (Rema &amp; Selena Gomez)</desc>
-  </programme>
-  <programme start="20261225021400 +0200" stop="20261225024300 +0200" channel="mtv-classic-br">
-    <title lang="en">O Melhor de Madonna</title>
-    <desc lang="en">Bedtime Story | Hanky Panky | Jump | Borderline | Ray Of Light | Open Your Heart</desc>
   </programme>
   <programme start="20261225024300 +0200" stop="20261225030800 +0200" channel="mtv-classic-br">
     <title lang="en">MTV's Summer Hits</title>
@@ -513,15 +513,39 @@ Shakira - The One</desc>
     <title lang="en">10's Hits</title>
     <desc lang="en">We Don't Talk Anymore (Charlie Puth Ft. Selena Gomez), I like it (Cardi B ft. Bad Bunny x J Balvin), Mirrors (Justin Timberlake), A Thousand Years (Christina Perri), Uptown Funk(Mark Ronson Ft. Bruno Mars)</desc>
   </programme>
-  <programme start="20261226030700 +0200" stop="20261226090000 +0200" channel="mtv-classic-br">
+  <programme start="20261226030700 +0200" stop="20261226033000 +0200" channel="mtv-classic-br">
+    <title lang="en">10's Hits</title>
+    <desc lang="en">Black Magic (Little Mix) / Prayer In C (Robin Schulz &amp; Lilly Wood) / 7 Years (Lukas Graham) / Royals (Lorde) / Scream &amp; Shout (Will.i.am Ft.Britney Spears )</desc>
+  </programme>
+  <programme start="20261226033000 +0200" stop="20261226035500 +0200" channel="mtv-classic-br">
+    <title lang="en">90s Hits: 4 Non Blondes / Take That / Nirvana / Boyz II Men / Macy Gray</title>
+    <desc lang="en">What's Up? (4 Non Blondes) / Back For Good (Take That) / Smells Like Teen Spirit (Nirvana) / End Of The Road (Boyz II Men) / I Try (Macy Gray)</desc>
+  </programme>
+  <programme start="20261226035500 +0200" stop="20261226041500 +0200" channel="mtv-classic-br">
+    <title lang="en">Best of The Weeknd</title>
+    <desc lang="en">Open Hearts, Drive, Lost in the Fire,  You Right</desc>
+  </programme>
+  <programme start="20261226041500 +0200" stop="20261226043700 +0200" channel="mtv-classic-br">
+    <title lang="en">10's Hits</title>
+    <desc lang="en">Firestone (Kygo Ft. Conrad Sewell), This is Me (The Greatest Showman), Chandelier (Sia), Cool Kids (Echosmith), Lush Life (Zara Larsson)</desc>
+  </programme>
+  <programme start="20261226043700 +0200" stop="20261226045800 +0200" channel="mtv-classic-br">
+    <title lang="en">Taylor Swift (1989 Era - Parte 1)</title>
+    <desc lang="en">1989 Era: State Of Grace (Taylor's Version) / Shake It Off / Blank Space / Style</desc>
+  </programme>
+  <programme start="20261226045800 +0200" stop="20261226052000 +0200" channel="mtv-classic-br">
+    <title lang="en">Taylor Swift (1989 Era - Parte 3)</title>
+    <desc lang="en">1989 Era: New Romantics / Style (Taylor's Version) / S***! (Taylor's Version) / Now That We Don't Talk / Is It Over Now? (Taylor's Version)</desc>
+  </programme>
+  <programme start="20261226052000 +0200" stop="20261226110000 +0200" channel="mtv-classic-br">
     <title lang="en">MTV Classic</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261226090000 +0200" stop="20261226210000 +0200" channel="mtv-classic-br">
+  <programme start="20261226110000 +0200" stop="20261226230000 +0200" channel="mtv-classic-br">
     <title lang="en">MTV Classic</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261226210000 +0200" stop="20261227030000 +0200" channel="mtv-classic-br">
+  <programme start="20261226230000 +0200" stop="20261227050000 +0200" channel="mtv-classic-br">
     <title lang="en">MTV Classic</title>
     <desc lang="en">no info available</desc>
   </programme>
