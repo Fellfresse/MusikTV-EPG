@@ -8,17 +8,9 @@
     <display-name lang="en">MTV Classic</display-name>
     <icon src="https://images.pluto.tv/channels/66a01dcb8561260008b0a41d/colorLogoPNG.png"></icon>
   </channel>
-  <programme start="20261225230000 +0200" stop="20261226034700 +0200" channel="mtv-rocks-br">
+  <programme start="20261226010000 +0200" stop="20261226043900 +0200" channel="mtv-rocks-br">
     <title lang="en">MTV Rocks</title>
     <desc lang="en">no info available</desc>
-  </programme>
-  <programme start="20261226034700 +0200" stop="20261226041400 +0200" channel="mtv-rocks-br">
-    <title lang="en">Rock Anthems of the Century</title>
-    <desc lang="en">Girl All The Bad Guys Want (Bowling For Soup) / Still Into You (Paramore) / I Write Sins Not Tragedies (Panic At The Disco) / Show Me How To Live (Audioslave) / Wait And Bleed (Slipknot) / Out Of The Black (Royal Blood)</desc>
-  </programme>
-  <programme start="20261226041400 +0200" stop="20261226043900 +0200" channel="mtv-rocks-br">
-    <title lang="en">Rock Anthems of the Century</title>
-    <desc lang="en">The Funeral (Yungblud) / Helena (My Chemical Romance) / Mantra (Bring Me The Horizon) / Numb (Linkin Park) / She Hates Me (Puddle Of Mudd) / Original Prankster (The Offspring Ft. Redman)</desc>
   </programme>
   <programme start="20261226043900 +0200" stop="20261226050700 +0200" channel="mtv-rocks-br">
     <title lang="en">90s Rock Anthems</title>
@@ -248,33 +240,29 @@
     <title lang="en">O Melhor de Green Day</title>
     <desc lang="en">Know Your Enemy | Redundant | East Jesus Nowhere | Working Class Hero | Waiting | Father Of All</desc>
   </programme>
-  <programme start="20261227051400 +0200" stop="20261227110000 +0200" channel="mtv-rocks-br">
+  <programme start="20261227051400 +0200" stop="20261227054100 +0200" channel="mtv-rocks-br">
+    <title lang="en">Rock Anthems of the Century</title>
+    <desc lang="en">Girl All The Bad Guys Want (Bowling For Soup) / Still Into You (Paramore) / I Write Sins Not Tragedies (Panic At The Disco) / Show Me How To Live (Audioslave) / Wait And Bleed (Slipknot) / Out Of The Black (Royal Blood)</desc>
+  </programme>
+  <programme start="20261227054100 +0200" stop="20261227060600 +0200" channel="mtv-rocks-br">
+    <title lang="en">Rock Anthems of the Century</title>
+    <desc lang="en">The Funeral (Yungblud) / Helena (My Chemical Romance) / Mantra (Bring Me The Horizon) / Numb (Linkin Park) / She Hates Me (Puddle Of Mudd) / Original Prankster (The Offspring Ft. Redman)</desc>
+  </programme>
+  <programme start="20261227060600 +0200" stop="20261227130000 +0200" channel="mtv-rocks-br">
     <title lang="en">MTV Rocks</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261227110000 +0200" stop="20261227230000 +0200" channel="mtv-rocks-br">
+  <programme start="20261227130000 +0200" stop="20261228010000 +0200" channel="mtv-rocks-br">
     <title lang="en">MTV Rocks</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261227230000 +0200" stop="20261228050000 +0200" channel="mtv-rocks-br">
+  <programme start="20261228010000 +0200" stop="20261228070000 +0200" channel="mtv-rocks-br">
     <title lang="en">MTV Rocks</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261225230000 +0200" stop="20261226035500 +0200" channel="mtv-classic-br">
+  <programme start="20261226010000 +0200" stop="20261226045800 +0200" channel="mtv-classic-br">
     <title lang="en">MTV Classic</title>
     <desc lang="en">no info available</desc>
-  </programme>
-  <programme start="20261226035500 +0200" stop="20261226041500 +0200" channel="mtv-classic-br">
-    <title lang="en">Best of The Weeknd</title>
-    <desc lang="en">Open Hearts, Drive, Lost in the Fire,  You Right</desc>
-  </programme>
-  <programme start="20261226041500 +0200" stop="20261226043700 +0200" channel="mtv-classic-br">
-    <title lang="en">10's Hits</title>
-    <desc lang="en">Firestone (Kygo Ft. Conrad Sewell), This is Me (The Greatest Showman), Chandelier (Sia), Cool Kids (Echosmith), Lush Life (Zara Larsson)</desc>
-  </programme>
-  <programme start="20261226043700 +0200" stop="20261226045800 +0200" channel="mtv-classic-br">
-    <title lang="en">Taylor Swift (1989 Era - Parte 1)</title>
-    <desc lang="en">1989 Era: State Of Grace (Taylor's Version) / Shake It Off / Blank Space / Style</desc>
   </programme>
   <programme start="20261226045800 +0200" stop="20261226052000 +0200" channel="mtv-classic-br">
     <title lang="en">Taylor Swift (1989 Era - Parte 3)</title>
@@ -519,15 +507,27 @@ Shakira - The One</desc>
     <title lang="en">10's Hits</title>
     <desc lang="en">2U (David Guetta ft. Justin Bieber), What About Us (P!nk), Be The One (Dua Lipa), Take Care (Drake Ft. Rihanna), Into You (Ariana Grande)</desc>
   </programme>
-  <programme start="20261227050600 +0200" stop="20261227110000 +0200" channel="mtv-classic-br">
+  <programme start="20261227050600 +0200" stop="20261227053300 +0200" channel="mtv-classic-br">
+    <title lang="en">MTV's Summer Hits: Cardi B Featuring...</title>
+    <desc lang="en">I like it (Cardi B Ft. Bad Bunny x J Balvin) / Hips Don't Lie (Shakira Ft. Wyclef Jean) / Steal My Sunshine (Len) / Summer of '69 (Bryan Adams) / Mysterious Girl (Peter Andre Ft. Bubbler Ranx) / Shotgun (George Ezra)</desc>
+  </programme>
+  <programme start="20261227053300 +0200" stop="20261227055600 +0200" channel="mtv-classic-br">
+    <title lang="en">10's Hits</title>
+    <desc lang="en">All Of Me (John Legend)</desc>
+  </programme>
+  <programme start="20261227055600 +0200" stop="20261227061400 +0200" channel="mtv-classic-br">
+    <title lang="en">Best of The Weeknd</title>
+    <desc lang="en">São Paulo, Pray For Me, I Feel It Coming, Starboy</desc>
+  </programme>
+  <programme start="20261227061400 +0200" stop="20261227130000 +0200" channel="mtv-classic-br">
     <title lang="en">MTV Classic</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261227110000 +0200" stop="20261227230000 +0200" channel="mtv-classic-br">
+  <programme start="20261227130000 +0200" stop="20261228010000 +0200" channel="mtv-classic-br">
     <title lang="en">MTV Classic</title>
     <desc lang="en">no info available</desc>
   </programme>
-  <programme start="20261227230000 +0200" stop="20261228050000 +0200" channel="mtv-classic-br">
+  <programme start="20261228010000 +0200" stop="20261228070000 +0200" channel="mtv-classic-br">
     <title lang="en">MTV Classic</title>
     <desc lang="en">no info available</desc>
   </programme>
